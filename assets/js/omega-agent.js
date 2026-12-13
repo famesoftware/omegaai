@@ -538,8 +538,15 @@
         b.addEventListener("click", function () { decideApproval(b.getAttribute("data-refuse"), false); });
       });
     }
-    function renderResult(html) {
+    var resultObjectUrls = [];
+    function renderResult(html, objectUrls) {
       var n = el("omega-agent-result");
+      resultObjectUrls.forEach(function (url) {
+        try { URL.revokeObjectURL(url); } catch (e) {}
+      });
+      resultObjectUrls = Array.isArray(objectUrls) ? objectUrls.filter(function (url) {
+        return typeof url === "string" && url.indexOf("blob:") === 0;
+      }) : [];
       if (n) n.innerHTML = html;
     }
 
@@ -609,7 +616,7 @@
         busy("OMEGA génère l'image (serveur)…");
         enqueueTask("agent-image", "Image : " + p.slice(0, 60), { prompt: p });
         createImageReal(defaultFetch(), p).then(function (r) {
-          if (r.ok && r.imageUrl) renderResult("<p><b>Image (" + esc(r.via) + ") :</b></p><img src=\"" + esc(r.imageUrl) + "\" alt=\"Image générée par OMEGA AI\" style=\"max-width:100%\">");
+          if (r.ok && r.imageUrl) renderResult("<p><b>Image (" + esc(r.via) + ") :</b></p><img src=\"" + esc(r.imageUrl) + "\" alt=\"Image générée par OMEGA AI\" style=\"max-width:100%\">", [r.imageUrl]);
           else if (r.ok) renderResult("<p>" + esc(r.note || "Image créée.") + "</p>");
           else renderResult("<p>Image impossible pour l'instant — " + esc(r.error || ("HTTP " + r.status)) + ".</p>");
         }).catch(function () { renderResult("<p>Serveur injoignable — aucune image simulée.</p>"); });
@@ -621,7 +628,7 @@
         if (sing) { renderResult("<p>" + esc(singingRefusalMessage(lang(), sing)) + "</p>"); return; }
         busy("OMEGA génère la voix parlée (serveur)…");
         createVoiceReal(defaultFetch(), text).then(function (r) {
-          if (r.ok && r.audioUrl) renderResult("<p><b>Voix parlée (" + esc(r.via) + ") :</b></p><audio controls src=\"" + esc(r.audioUrl) + "\"></audio>");
+          if (r.ok && r.audioUrl) renderResult("<p><b>Voix parlée (" + esc(r.via) + ") :</b></p><audio controls src=\"" + esc(r.audioUrl) + "\"></audio>", [r.audioUrl]);
           else if (r.ok) renderResult("<p>" + esc(r.note || "Voix générée.") + "</p>");
           else renderResult("<p>" + esc(r.message || r.error || "Voix impossible pour l'instant.") + "</p>");
         }).catch(function () { renderResult("<p>Serveur injoignable — aucune voix simulée.</p>"); });

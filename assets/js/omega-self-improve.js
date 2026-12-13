@@ -509,8 +509,9 @@
         detail: "proposes=" + proposals.length + " appliques=" + applied.length +
           " refuses=" + refused.length + " modules=" + measurements.moduleCount });
       addJournalEntry(cycleEntry);
-      /* L'envoi Drive ne bloque pas le rapport : il part en arrière-plan. */
-      uploadJournalToDrive();
+      /* Les cycles automatiques peuvent conserver le journal local sans
+         créer un fichier Drive à chaque passage. */
+      if (options.uploadJournal !== false) uploadJournalToDrive();
       return report;
     });
   }

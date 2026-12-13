@@ -45,6 +45,7 @@
     cover: { maxPx: 1600, quality: 0.80, skipUnderBytes: 200 * 1024 },
     post: { maxPx: 1600, quality: 0.80, skipUnderBytes: 200 * 1024 }
   };
+  var NETWORK_PROFILE = "normal";
   var VIDEO_MAX_W = 1280;
   var VIDEO_MAX_H = 720;
   var VIDEO_BITRATE = 2500000;   /* 2,5 Mb/s : ~19 Mo par minute */
@@ -53,6 +54,24 @@
   var TEXT_MIME = /^(text\/|application\/(json|xml|csv|javascript|.*\+json))/;
 
   var _webpSupported = null; /* Promise<bool> | null */
+
+  function presetFor(name) {
+    var preset = PRESETS[name] || PRESETS.creation;
+    if (NETWORK_PROFILE !== "conserve") return preset;
+    return {
+      maxPx: Math.min(preset.maxPx, 1024),
+      quality: Math.max(0.5, Math.min(preset.quality, 0.65)),
+      skipUnderBytes: preset.skipUnderBytes
+    };
+  }
+  function setNetworkProfile(profile) {
+    if (profile !== "normal" && profile !== "conserve") {
+      return { ok: false, reason: "profil-invalide", profile: NETWORK_PROFILE };
+    }
+    var previous = NETWORK_PROFILE;
+    NETWORK_PROFILE = profile;
+    return { ok: true, previous: previous, profile: NETWORK_PROFILE };
+  }
 
   function formatBytes(n) {
     n = Number(n) || 0;
@@ -107,7 +126,7 @@
   }
   function qualityLabel(kind, presetName) {
     if (kind === "image") {
-      var p = PRESETS[presetName] || PRESETS.creation;
+      var p = presetFor(presetName);
       return "bonne (WebP/JPEG q" + p.quality.toFixed(2) + ", " + p.maxPx + " px max)";
     }
     if (kind === "video") return "bonne (720p max, 2,5 Mb/s + 128 kb/s audio)";
@@ -119,7 +138,7 @@
     if (!a) return 0;
     if (a.kind === "image") {
       var dims = targetDimensions(a.width || 0, a.height || 0,
-        (PRESETS[a.preset] || PRESETS.creation).maxPx);
+        presetFor(a.preset).maxPx);
       return Math.max(20 * 1024, Math.round(dims.width * dims.height * 0.18));
     }
     if (a.kind === "video" && a.duration) {
@@ -298,7 +317,7 @@
 
   /* --- Images : redimensionnement + WebP/JPEG. --- */
   function compressImage(blob, presetName) {
-    var preset = PRESETS[presetName] || PRESETS.creation;
+    var preset = presetFor(presetName);
     var originalBytes = blob ? blob.size : 0;
     if (!blob || !/^image\//.test(blob.type || "")) {
       return Promise.resolve(originalResult(blob, "pas-une-image"));
@@ -592,6 +611,8 @@
   var api = {
     VERSION: VERSION,
     PRESETS: PRESETS,
+    setNetworkProfile: setNetworkProfile,
+    networkProfile: function () { return NETWORK_PROFILE; },
     VIDEO_MAX_W: VIDEO_MAX_W,
     VIDEO_MAX_H: VIDEO_MAX_H,
     VIDEO_BITRATE: VIDEO_BITRATE,
