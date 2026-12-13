@@ -1,5 +1,5 @@
 /* fame-a07 service worker — staging, ordre Steve 2026-12-12. Aucun cache API/auth. */
-const CACHE='fame-a07-omega-ai-v3';
+const CACHE='fame-a07-omega-ai-v5';
 const SHELL=[
  './','./manifest.webmanifest','./service-worker.js','./assets/omega.css',
  './assets/a07-connect.js','./assets/fame-creator-direct.js','./assets/fame-core.js',
@@ -10,7 +10,8 @@ const SHELL=[
  './assets/omega-assistant-menu.js','./assets/js/omega-agent.js','./assets/js/omega-autonomy-loop.js',
  './assets/js/fame-ultra-nano-store.js','./assets/js/fame-visitors.js','./assets/js/omega-visitors.js',
  './assets/js/omega-media.js','./assets/js/omega-compression.js','./assets/js/fame-hot-cold.js',
- './assets/js/omega-memory.js','./assets/js/omega-task-queue.js',
+ './assets/js/omega-memory.js','./assets/js/omega-memory-endpoint.js',
+ './assets/js/omega-memory-sync.js','./assets/js/omega-task-queue.js',
  './assets/js/omega-drive.js','./assets/js/fame-zip.js',
  './assets/js/fame-autogestion/routeur-v2.js','./assets/js/fame-autogestion/file-taches.js',
  './assets/js/fame-autogestion/omega-conducteur.js','./assets/js/fame-autogestion/assistants-gratuits.js',

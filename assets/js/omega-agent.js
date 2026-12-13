@@ -569,18 +569,76 @@
         "</div></div>" +
         "<div id=\"omega-agent-result\" role=\"status\" style=\"margin-top:10px\"></div>" +
         "<h3>Tâches multi-étapes</h3><div id=\"omega-agent-tasks\"></div>" +
+        "<div id=\"omega-memory-sync\"><button type=\"button\" id=\"omega-memory-sync-button\">Synchroniser la mémoire</button> <span id=\"omega-memory-sync-status\" role=\"status\" aria-live=\"polite\"></span></div>" +
         "<h3>Approbations (actions sensibles)</h3><div id=\"omega-agent-approvals\"></div>" +
         "<h3>Outils — branché ou manquant</h3><div id=\"omega-agent-tools\"></div>" +
         "<p class=\"hint\">Gouvernance : toute modification passe par Steve seul (sauf bug en staging, testé, signalé après). Auto-évolution journalisée, réversible, mesurée, retour auto si régression. Jamais de secret exposé, jamais d'argent dépensé sans approbation d'achat. Poussées GitHub via cartes d'approbation. OMEGA AI ne chante pas ; seule la voix enregistrée du client peut être mixée / masterisée / exportée ; imitation de voix = permission explicite de l'artiste seulement. Mots de passe et PIN jamais en clair.</p>";
       renderTools(); renderTasks(); renderApprovals(); renderStatus();
       registerQueueHandlers();
       probe();
-      try {
-        if (window.OmegaMemory && typeof window.OmegaMemory.init === "function") {
-          window.OmegaMemory.init({ userId: "steve-createur" });
-          state.memoryNote = "OmegaMemory v3 initialisée (locale).";
+      function initializeMemoryForAccount() {
+        var memory = window.OmegaMemory;
+        var pin = window.FamePin;
+        var accountEmail = pin && typeof pin.getEmail === "function" ? pin.getEmail() : "";
+        var status = el("omega-memory-sync-status");
+        if (!memory || !accountEmail) {
+          if (status) status.textContent = "Connectez-vous pour charger votre mémoire personnelle.";
+          return;
         }
-      } catch (e) {}
+        var initialized = memory.init({ userId: accountEmail.toLowerCase() });
+        if (!initialized.ok) {
+          if (status) status.textContent = "Impossible d'initialiser la mémoire : " + initialized.reason + ".";
+          return;
+        }
+        memory.restore().then(function (result) {
+          if (status) status.textContent = result.source === "sync"
+            ? "Mémoire synchronisée." : "Mémoire locale restaurée; synchronisation serveur indisponible.";
+        }).catch(function () {
+          if (status) status.textContent = "Échec de restauration de la mémoire.";
+        });
+        memory.startAutosave();
+      }
+      if (window.OmegaMemory && typeof window.OmegaMemory.init === "function") {
+        try {
+          initializeMemoryForAccount();
+        } catch (error) {
+          var memoryStatus = el("omega-memory-sync-status");
+          if (memoryStatus) memoryStatus.textContent = "Erreur mémoire : " + (error.message || "initialisation impossible") + ".";
+        }
+      }
+      document.addEventListener("fame-pin:login", initializeMemoryForAccount);
+      document.addEventListener("fame-pin:logout", function () {
+        if (window.OmegaMemory && typeof window.OmegaMemory.clearActiveSession === "function") {
+          window.OmegaMemory.clearActiveSession();
+        }
+        var status = el("omega-memory-sync-status");
+        if (status) status.textContent = "Mémoire locale déconnectée.";
+      });
+      var memorySyncButton = el("omega-memory-sync-button");
+      if (memorySyncButton) memorySyncButton.addEventListener("click", function () {
+        var status = el("omega-memory-sync-status");
+        if (!window.OmegaMemorySync || typeof window.OmegaMemorySync.sync !== "function") {
+          if (status) status.textContent = "Module de synchronisation indisponible.";
+          return;
+        }
+        memorySyncButton.disabled = true;
+        if (status) status.textContent = "Synchronisation en cours…";
+        window.OmegaMemorySync.sync().then(function (result) {
+          if (status) status.textContent = result.ok
+            ? "Mémoire synchronisée (version " + result.version + ")."
+            : "Échec de synchronisation : " + result.reason + ".";
+        }).catch(function () {
+          if (status) status.textContent = "Erreur inattendue pendant la synchronisation.";
+        }).then(function () {
+          memorySyncButton.disabled = false;
+        });
+      });
+      window.addEventListener("omega-memory-sync", function (event) {
+        var status = el("omega-memory-sync-status");
+        if (status && event.detail && !event.detail.ok) {
+          status.textContent = "Échec de synchronisation : " + event.detail.reason + ".";
+        }
+      });
       var input = el("omega-agent-input");
       function val() { return input ? input.value : ""; }
       function busy(msg) { renderResult("<p><i>" + esc(msg) + "</i></p>"); }

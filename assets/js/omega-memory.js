@@ -82,6 +82,7 @@
   var _keyB64 = null;     /* clé AES-256-GCM (base64, 32 octets), mémoire seulement */
   var _memory = null;     /* snapshot courant */
   var _dirty = false;
+  var _syncDirty = false;
   var _autosaveTimer = null;
   var _lastDriveFile = null; /* { id, name, date } du dernier ZIP envoyé */
 
@@ -302,6 +303,7 @@
   function touch() {
     ensureMemory().updatedAt = nowIso();
     _dirty = true;
+    _syncDirty = true;
   }
   function prune(list, max) {
     if (list.length > max) list.splice(0, list.length - max);
@@ -536,6 +538,7 @@
       if (snap && snap.ok) {
         _lastDriveFile = { id: snap.id || null, name: snap.zipName || snap.name || zipName, date: nowIso() };
         _dirty = false;
+        _syncDirty = false;
         saveLocal();
         return { ok: true, id: snap.id || null, name: _lastDriveFile.name,
           compressed: snap.compressed !== false, indexOk: !!(results[0] && results[0].ok),
@@ -619,13 +622,56 @@
     _memory = mergeMemories(ensureMemory(), parsed);
     _lastDriveFile = { id: file ? file.id : null, name: file ? file.name : null, date: nowIso() };
     _dirty = true;
+    _syncDirty = true;
     saveLocal();
     return { ok: true, name: file ? file.name : null, updatedAt: parsed.updatedAt || null };
+  }
+
+  function applySyncedSnapshot(parsed) {
+    if (!isObject(parsed) || !Array.isArray(parsed.conversations)) {
+      return { ok: false, reason: "memoire-distante-invalide" };
+    }
+    var invalid = false;
+    parsed.conversations.forEach(function (conversation) {
+      if (!isObject(conversation) || "text" in conversation ||
+          "messages" in conversation || "entries" in conversation) {
+        invalid = true;
+      }
+    });
+    if (invalid) return { ok: false, reason: "texte-brut-refuse" };
+    Object.keys(parsed.preferences || {}).forEach(function (key) {
+      var preference = parsed.preferences[key];
+      if (preference && preference.personal === true &&
+          (preference.encrypted !== true || !isEncryptedValue(preference.value))) invalid = true;
+    });
+    if (invalid) return { ok: false, reason: "preference-personnelle-non-chiffree" };
+    _memory = mergeMemories(ensureMemory(), parsed);
+    _memory.userId = _userId;
+    _dirty = true;
+    _syncDirty = true;
+    var saved = saveLocal();
+    return saved.ok ? { ok: true, updatedAt: parsed.updatedAt || null } :
+      { ok: false, reason: "stockage-local-impossible" };
   }
 
   /* --- Restauration au démarrage : local d'abord, puis Drive. --- */
   function restore() {
     var local = loadLocal();
+    var memorySync = typeof globalThis !== "undefined" ? globalThis.OmegaMemorySync : null;
+    if (memorySync && typeof memorySync.isConfigured === "function" &&
+        memorySync.isConfigured() && typeof memorySync.sync === "function") {
+      return memorySync.sync().then(function (remote) {
+        if (remote.ok) {
+          return { ok: true, source: "sync", local: local, remote: remote };
+        }
+        return {
+          ok: !!local.ok,
+          source: "local",
+          local: local,
+          remote: remote
+        };
+      });
+    }
     var drive = driveApi();
     if (!drive || typeof drive.isConnected !== "function" || !drive.isConnected()) {
       return Promise.resolve({ ok: local.ok, source: "local", local: local });
@@ -643,9 +689,32 @@
     var ms = Number(intervalMs) > 0 ? Number(intervalMs) : AUTOSAVE_DEFAULT_MS;
     _autosaveTimer = setInterval(function () {
       saveLocal();
+      var memorySync = typeof globalThis !== "undefined" ? globalThis.OmegaMemorySync : null;
+      if (_syncDirty && memorySync && typeof memorySync.isConfigured === "function" &&
+          memorySync.isConfigured() && typeof memorySync.sync === "function") {
+        memorySync.sync().then(function (result) {
+          if (!result.ok && typeof globalThis.dispatchEvent === "function" &&
+              typeof globalThis.CustomEvent === "function") {
+            globalThis.dispatchEvent(new CustomEvent("omega-memory-sync", { detail: result }));
+          }
+        }).catch(function () {
+          if (typeof globalThis.dispatchEvent === "function" &&
+              typeof globalThis.CustomEvent === "function") {
+            globalThis.dispatchEvent(new CustomEvent("omega-memory-sync", {
+              detail: { ok: false, reason: "sync-unexpected-error" }
+            }));
+          }
+        });
+        return;
+      }
       var drive = driveApi();
-      if (_dirty && drive && typeof drive.isConnected === "function" && drive.isConnected()) {
-        saveToDrive().catch(function () {});
+      if (_syncDirty && drive && typeof drive.isConnected === "function" && drive.isConnected()) {
+        saveToDrive().then(function (result) {
+          if (!result.ok && typeof globalThis.dispatchEvent === "function" &&
+              typeof globalThis.CustomEvent === "function") {
+            globalThis.dispatchEvent(new CustomEvent("omega-memory-sync", { detail: result }));
+          }
+        });
       }
     }, ms);
     if (_autosaveTimer && typeof _autosaveTimer.unref === "function") _autosaveTimer.unref();
@@ -653,6 +722,16 @@
   }
   function stopAutosave() {
     if (_autosaveTimer) { clearInterval(_autosaveTimer); _autosaveTimer = null; }
+    return { ok: true };
+  }
+  function clearActiveSession() {
+    stopAutosave();
+    _userId = "local";
+    _keyB64 = null;
+    _memory = null;
+    _dirty = false;
+    _syncDirty = false;
+    _lastDriveFile = null;
     return { ok: true };
   }
 
@@ -679,6 +758,8 @@
       if (!r.ok) return { ok: false, reason: r.reason };
     }
     _memory = null;
+    _dirty = false;
+    _syncDirty = false;
     loadLocal();
     return { ok: true, userId: _userId, restoredLocal: !!(_memory && _memory.conversations) };
   }
@@ -689,6 +770,7 @@
     _keyB64 = null;
     _memory = null;
     _dirty = false;
+    _syncDirty = false;
     _lastDriveFile = null;
     stopAutosave();
   }
@@ -713,6 +795,7 @@
     recordAnalysis: recordAnalysis,
     recordLesson: recordLesson,
     getMemory: getMemory,
+    applySyncedSnapshot: applySyncedSnapshot,
     getSection: getSection,
     buildIndex: buildIndex,
     mergeMemories: mergeMemories,
@@ -723,6 +806,7 @@
     restore: restore,
     startAutosave: startAutosave,
     stopAutosave: stopAutosave,
+    clearActiveSession: clearActiveSession,
     quotaStatus: quotaStatus,
     generateKey: generateKey,
     setEncryptionKey: setEncryptionKey,
@@ -734,6 +818,8 @@
     latestMemoryFile: latestMemoryFile,
     memoryZipName: memoryZipName,
     isDirty: function () { return _dirty; },
+    isSyncDirty: function () { return _syncDirty; },
+    markSynced: function () { _syncDirty = false; return { ok: true }; },
     resetForTests: resetForTests
   };
 

@@ -1,0 +1,14 @@
+name = "omega-memory-api"
+main = "src/index.js"
+compatibility_date = "2026-12-13"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "omega-memory"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[vars]
+AUTH_ORIGIN = "https://fame-server.thastevefame.workers.dev"
+ALLOWED_ORIGIN = "https://famesoftware.github.io"

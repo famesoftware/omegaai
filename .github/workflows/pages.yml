@@ -25,6 +25,41 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Configure OMEGA memory API
+        env:
+          OMEGA_MEMORY_API_BASE: ${{ vars.OMEGA_MEMORY_API_BASE }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib
+          import re
+          endpoint = os.environ.get("OMEGA_MEMORY_API_BASE", "").strip().rstrip("/")
+          if endpoint:
+              from urllib.parse import urlparse
+              parsed = urlparse(endpoint)
+              if (parsed.scheme != "https" or not parsed.netloc or parsed.path not in ("", "/") or
+                      parsed.query or parsed.fragment or parsed.username or parsed.password):
+                  raise SystemExit("OMEGA_MEMORY_API_BASE must be an HTTPS origin")
+          pathlib.Path("assets/js/omega-memory-endpoint.js").write_text(
+              "window.OMEGA_MEMORY_API_BASE = " + json.dumps(endpoint) + ";\n",
+              encoding="utf-8"
+          )
+          if endpoint:
+              page = pathlib.Path("index.html")
+              html = page.read_text(encoding="utf-8")
+              policy = re.search(r'(<meta http-equiv="Content-Security-Policy" content=")([^"]+)(")', html)
+              if not policy:
+                  raise SystemExit("Could not find the Content-Security-Policy meta tag")
+              origin = urlparse(endpoint).scheme + "://" + urlparse(endpoint).netloc
+              content = policy.group(2)
+              connect = re.search(r'connect-src ([^;]+)', content)
+              if not connect:
+                  raise SystemExit("Content-Security-Policy is missing connect-src")
+              sources = connect.group(1).split()
+              if origin not in sources:
+                  content = content[:connect.start(1)] + " ".join(sources + [origin]) + content[connect.end(1):]
+              html = html[:policy.start(2)] + content + html[policy.end(2):]
+              page.write_text(html, encoding="utf-8")
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .

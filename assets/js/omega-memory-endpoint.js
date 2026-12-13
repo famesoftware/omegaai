@@ -1,0 +1,1 @@
+window.OMEGA_MEMORY_API_BASE = "";
