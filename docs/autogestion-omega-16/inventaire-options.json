@@ -1,0 +1,1447 @@
+{
+  "version": "2.2",
+  "date": "2026-12-08",
+  "principe": "Chaque option disponible de l'ecosysteme est inventoriee une seule fois, rattachee a un seul site specialiste et a un seul type de tache du routeur v2. Aucune option sans specialiste, aucun doublon.",
+  "options": [
+    {
+      "id": "connexion-obligatoire",
+      "site": "omega-ai",
+      "option": "Boite de connexion obligatoire (courriel + mot de passe, sans skip)",
+      "type": "connexion-compte",
+      "mode": "local",
+      "frequence": "a-chaque-ouverture"
+    },
+    {
+      "id": "double-pin",
+      "site": "omega-ai",
+      "option": "Double PIN a 4 chiffres, re-verification serveur toutes les 60 s",
+      "type": "double-pin",
+      "mode": "serveur",
+      "frequence": "60s"
+    },
+    {
+      "id": "connexion-empreinte",
+      "site": "omega-ai",
+      "option": "Connexion par empreinte digitale (WebAuthn)",
+      "type": "connexion-compte",
+      "mode": "local",
+      "frequence": "a-chaque-ouverture"
+    },
+    {
+      "id": "session-1h",
+      "site": "omega-ai",
+      "option": "Deconnexion auto apres 1 h sans utilisation, sinon toujours connecte",
+      "type": "session-refresh",
+      "mode": "serveur",
+      "frequence": "1h"
+    },
+    {
+      "id": "session-refresh-15min",
+      "site": "omega-ai",
+      "option": "Sessions serveur 15 min, refresh manquant (route 404)",
+      "type": "session-refresh",
+      "mode": "serveur",
+      "frequence": "15min"
+    },
+    {
+      "id": "session-unique",
+      "site": "omega-ai",
+      "option": "Une seule connexion simultanee par compte et par application",
+      "type": "session-unique",
+      "mode": "serveur",
+      "frequence": "en-continu"
+    },
+    {
+      "id": "appareil-confiance",
+      "site": "omega-ai",
+      "option": "Cellulaire de Steve reconnu comme appareil de confiance (fame-trusted-device.js)",
+      "type": "appareil-confiance",
+      "mode": "serveur",
+      "frequence": "a-la-connexion"
+    },
+    {
+      "id": "role-owner",
+      "site": "omega-ai",
+      "option": "Role createur owner (serveur renvoie client : a corriger cote backend)",
+      "type": "role-owner",
+      "mode": "serveur",
+      "frequence": "a-la-connexion"
+    },
+    {
+      "id": "inscription-compte",
+      "site": "omega-ai",
+      "option": "Creation de compte (inscription repliee sous la connexion)",
+      "type": "connexion-compte",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "omega-ask",
+      "site": "omega-ai",
+      "option": "Chat OMEGA AI : question / reponse (POST /api/omega/ask, Workers AI)",
+      "type": "question-generale",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "omega-quotes",
+      "site": "omega-ai",
+      "option": "Citations OMEGA AI (/api/quotes)",
+      "type": "question-generale",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "omega-voice",
+      "site": "omega-ai",
+      "option": "Enregistrement vocal dans OMEGA AI",
+      "type": "question-generale",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "omega-image-beta",
+      "site": "omega-ai",
+      "option": "Image BETA en direct (/api/omega/image/generate, Workers AI, sans stockage)",
+      "type": "creation-image",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "omega-evaluations",
+      "site": "omega-ai",
+      "option": "Evaluations OMEGA AI",
+      "type": "synthese-rapport",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "omega-assistant-crossapp",
+      "site": "omega-ai",
+      "option": "OMEGA AI assistant / service client dans les 7 applications (bouton flottant)",
+      "type": "question-generale",
+      "mode": "local",
+      "frequence": "en-continu"
+    },
+    {
+      "id": "omega-medias",
+      "site": "omega-ai",
+      "option": "Affichage images / videos / audios dans la boite de reponse, avec telechargement",
+      "type": "question-generale",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "omega-fichiers",
+      "site": "omega-ai",
+      "option": "Envoi de fichiers / dossiers dans OMEGA AI",
+      "type": "question-generale",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "omega-escalade",
+      "site": "omega-ai",
+      "option": "Escalade automatique vers Steve (3 echecs serveur, Parler a un humain)",
+      "type": "question-generale",
+      "mode": "local",
+      "frequence": "en-continu"
+    },
+    {
+      "id": "generation-image-jpg",
+      "site": "omega-ai",
+      "option": "Creation image JPG produit (stockage R2, lien signe, prix)",
+      "type": "creation-image",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "generation-audio-mp3",
+      "site": "omega-ai",
+      "option": "Creation chanson / MP3 (Suno / ElevenLabs)",
+      "type": "creation-audio",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "generation-video-mp4",
+      "site": "omega-ai",
+      "option": "Creation video MP4",
+      "type": "creation-video",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "generation-combinee",
+      "site": "omega-ai",
+      "option": "Creation MP3 + JPG + MP4 en meme temps",
+      "type": "creation-combinee",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "hyper-mastering",
+      "site": "omega-ai",
+      "option": "Hyper-mastering de fichiers audio existants",
+      "type": "mastering-audio",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "bouton-telechargement",
+      "site": "omega-ai",
+      "option": "Bouton Telechargement des creations OMEGA AI",
+      "type": "creation-image",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "recherche-en-ligne",
+      "site": "bunkers-os-zeta",
+      "option": "Recherche en ligne securisee (Qwant, DuckDuckGo, Wikipedia, Archive.org)",
+      "type": "recherche-en-ligne",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "bouclier-lien",
+      "site": "bunkers-os-zeta",
+      "option": "Bouclier : analyse d'un lien avant de cliquer",
+      "type": "analyse-lien",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "verification-source",
+      "site": "bunkers-os-zeta",
+      "option": "Verification d'une source avant publication ou reprise",
+      "type": "verification-source",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "kill-switch",
+      "site": "bunkers-os-zeta",
+      "option": "Kill switch (lu a chaque chargement MarketPulse, jamais leve)",
+      "type": "analyse-lien",
+      "mode": "local",
+      "frequence": "en-continu"
+    },
+    {
+      "id": "surveillance-sites",
+      "site": "bunkers-os-zeta",
+      "option": "Verification quotidienne des 16 sites (200, liens, chiffres)",
+      "type": "surveillance-sites",
+      "mode": "local",
+      "frequence": "quotidien-09h"
+    },
+    {
+      "id": "google-safe-browsing",
+      "site": "bunkers-os-zeta",
+      "option": "Alerte Google site dangereux : verification Search Console, demande de revision",
+      "type": "verification-source",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "cours-direct",
+      "site": "marketpulse",
+      "option": "Cours en direct (cache 60 s)",
+      "type": "cours-marche",
+      "mode": "local",
+      "frequence": "60s"
+    },
+    {
+      "id": "simulation-trading",
+      "site": "marketpulse",
+      "option": "Simulation a 1 000 $ fictifs, separee du reel",
+      "type": "simulation-trading",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "ordre-test",
+      "site": "marketpulse",
+      "option": "Ordre test reel (max 10 $ par ordre, 5 ordres/jour)",
+      "type": "ordre-trading",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "ndax-statut",
+      "site": "marketpulse",
+      "option": "Statut connexion NDAX (contradiction a clarifier)",
+      "type": "cours-marche",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "ndax-retrait",
+      "site": "marketpulse",
+      "option": "Retrait NDAX (veto absolu, jamais leve)",
+      "type": "ordre-trading",
+      "mode": "serveur",
+      "frequence": "jamais"
+    },
+    {
+      "id": "wb1-compte",
+      "site": "wb1",
+      "option": "Compte WB1 : Personnel 4,99 $ CA / Entreprise 19,99 $ CA / Premium 24,99 $ CA par mois",
+      "type": "suivi-fonds",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "wb1-depot",
+      "site": "wb1",
+      "option": "Suivi d'un depot en attente de confirmation (verification manuelle Steve / PayPal)",
+      "type": "suivi-fonds",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "wb1-carte",
+      "site": "wb1",
+      "option": "Cartes VISA WB1 (a venir, aucun partenariat bancaire signe)",
+      "type": "suivi-fonds",
+      "mode": "serveur",
+      "frequence": "a-venir"
+    },
+    {
+      "id": "bu-devis-facture",
+      "site": "business-ultimum",
+      "option": "Devis, factures, projets, abonnements d'entreprise",
+      "type": "devis-facture",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "bu-clients",
+      "site": "business-ultimum",
+      "option": "Suivi clients et projets (tableau de bord)",
+      "type": "gestion-clients",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "bu-paiement",
+      "site": "business-ultimum",
+      "option": "Paiement abonnement Business Ultimum (149 $ / 499 $ US par mois, aucun parcours branche)",
+      "type": "paiement-abonnement",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "relay-messages",
+      "site": "relay",
+      "option": "Messages unifies : WhatsApp, Messenger, Instagram, Telegram, courriels, SMS",
+      "type": "message-client",
+      "mode": "local",
+      "frequence": "en-continu"
+    },
+    {
+      "id": "publication-quotidienne",
+      "site": "relay",
+      "option": "Publication organique quotidienne 10 h, alternance FR/EN (Facebook + Instagram)",
+      "type": "publication-sociale",
+      "mode": "local",
+      "frequence": "quotidien-10h"
+    },
+    {
+      "id": "publication-artistes",
+      "site": "r3rproduction",
+      "option": "Publications artistes en rotation (calendrier alterne)",
+      "type": "contenu-label",
+      "mode": "local",
+      "frequence": "quotidien-10h"
+    },
+    {
+      "id": "pub-meta",
+      "site": "relay",
+      "option": "Publicites Meta (3 concepts, organique seulement pour l'instant, rien lance)",
+      "type": "publicite-meta",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "pub-xchange",
+      "site": "xchange",
+      "option": "Publicites XchanGe : 16 produits x 5 images, rotation, une par minute",
+      "type": "publicite-xchange",
+      "mode": "local",
+      "frequence": "1min"
+    },
+    {
+      "id": "catalogue-apps",
+      "site": "famesoftware",
+      "option": "Catalogue des 6 applications : prix, versions, nouveautes",
+      "type": "catalogue-logiciels",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteurs-300",
+      "site": "famesoftware",
+      "option": "Registre des 300 connecteurs, section Multi-connecteurs (6/300)",
+      "type": "connecteur-statut",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "app-connect",
+      "site": "famesoftware",
+      "option": "App Connect (n 300 du registre, tableau de bord central, a venir)",
+      "type": "app-connect",
+      "mode": "serveur",
+      "frequence": "a-venir"
+    },
+    {
+      "id": "vitrine-groupe",
+      "site": "thefamecorporation",
+      "option": "Vitrine du groupe : identite, vision, feuille de route",
+      "type": "vitrine-groupe",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "coherence-prix",
+      "site": "thefamecorporation",
+      "option": "Arbitrage coherence prix / chiffres entre les 16 sites",
+      "type": "coherence-prix",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "version-auto",
+      "site": "famesoftware",
+      "option": "Date de version en ligne auto-mise a jour (fame-version.js)",
+      "type": "version-auto",
+      "mode": "local",
+      "frequence": "a-chaque-chargement"
+    },
+    {
+      "id": "auto-sync",
+      "site": "famesoftware",
+      "option": "Auto-sync des 9 portails (FameSync, site-data.json)",
+      "type": "auto-sync",
+      "mode": "local",
+      "frequence": "a-chaque-chargement"
+    },
+    {
+      "id": "hyperliaison",
+      "site": "famesoftware",
+      "option": "Hyper-liaison 16 sites (fame-panels.js, section Nos portails et applications)",
+      "type": "auto-sync",
+      "mode": "local",
+      "frequence": "a-chaque-chargement"
+    },
+    {
+      "id": "visiteurs",
+      "site": "omega-ai",
+      "option": "Compteurs visiteurs des 16 sites (+1 par chargement, 1 unique par jour)",
+      "type": "visiteurs-16-sites",
+      "mode": "local",
+      "frequence": "a-chaque-chargement"
+    },
+    {
+      "id": "sortie-label",
+      "site": "r3rproduction",
+      "option": "Sortie du label (plusieurs artistes, double sortie 4 dec. 2026)",
+      "type": "contenu-label",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "catalogue-mp3",
+      "site": "r3rproduction",
+      "option": "Catalogue MP3 collectif et grille MP3 (0,50 $ / 1,79 $ / 4,20 $ / forfaits)",
+      "type": "contenu-label",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "paiement-mp3",
+      "site": "r3rproduction",
+      "option": "Paiement MP3 PayPal (non branche, 0 $ encaisse)",
+      "type": "paiement-mp3",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "photos-profil-r3r",
+      "site": "r3rproduction",
+      "option": "Photos de profil des 6 artistes sur le portail R3R",
+      "type": "contenu-label",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "booking-stevefame",
+      "site": "stevefame",
+      "option": "Booking Steve Fame (750 $ / 1 500 $ / 2 500 $ / 5 000 $ CA, acompte 50 %)",
+      "type": "booking-artiste",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "show-joliette",
+      "site": "stevefame",
+      "option": "Spectacle 12 dec. 2026, Bar Hotel Victoria, Joliette",
+      "type": "booking-artiste",
+      "mode": "local",
+      "frequence": "quotidien-09h"
+    },
+    {
+      "id": "discographie-stevefame",
+      "site": "stevefame",
+      "option": "Discographie Steve Fame (504 chansons, 13 albums, Top 25)",
+      "type": "discographie-stevefame",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "pochettes-parental",
+      "site": "stevefame",
+      "option": "Pochettes Parental Advisory (63 avec logo, 15 %)",
+      "type": "pochette-album",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "lecteur-45tours",
+      "site": "chikas",
+      "option": "Lecteur 45 tours avec pochette en cercle sur le vinyle",
+      "type": "lecteur-45tours",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "paroles-chikas",
+      "site": "chikas",
+      "option": "Paroles des 5 titres de FUSION PURE (traduction incluse)",
+      "type": "paroles-titres",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "chiffres-famestyle",
+      "site": "famestyle",
+      "option": "Chiffres Fame Style (1 368 auditeurs/mois Spotify, 5 dec. 2026)",
+      "type": "chiffres-artiste",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "titres-elpadre",
+      "site": "elpadredelacornus",
+      "option": "16 titres manquants de Zone du Gourou (4 reperes sur YouTube)",
+      "type": "chiffres-artiste",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "singles-king",
+      "site": "kingcognacbear",
+      "option": "2 singles King Cognac Bear (MP3 2/2 verifies)",
+      "type": "chiffres-artiste",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "albums-ftn",
+      "site": "ftn",
+      "option": "3 albums / 31 titres F.T.N., formation du groupe",
+      "type": "chiffres-artiste",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "remix-famestyle",
+      "site": "famestyle",
+      "option": "Remixes et covers rock Fame Style (Faith to Black)",
+      "type": "remix-cover",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "ep-chikas",
+      "site": "chikas",
+      "option": "EP FUSION PURE Chikas (5 titres, 13 min 19 s)",
+      "type": "artiste-ia",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "album-elpadre",
+      "site": "elpadredelacornus",
+      "option": "Album Zone du Gourou (20 titres, 57:07, 20/20 MP3)",
+      "type": "rap-sans-explicite",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "rock-ftn",
+      "site": "ftn",
+      "option": "Rock/metal F.T.N. (formation, repertoire)",
+      "type": "rock-metal-groupe",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "badge-diamant",
+      "site": "xchange",
+      "option": "Badge diamant (49,99 $ CA/mois, gratuit produits Fame Corporation)",
+      "type": "compte-xchange",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "badge-or",
+      "site": "xchange",
+      "option": "Badge or (19,99 $ CA/mois, compagnies et celebrites verifiees)",
+      "type": "compte-xchange",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "badge-argent",
+      "site": "xchange",
+      "option": "Badge argent (9,99 $ CA/mois, utilisateurs verifies)",
+      "type": "compte-xchange",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "badge-bleu",
+      "site": "xchange",
+      "option": "Badge bleu (24,99 $ CA/mois, gouvernements et organisations mondiales)",
+      "type": "compte-xchange",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "badge-blanc",
+      "site": "xchange",
+      "option": "Badge blanc (gratuit, comptes standards)",
+      "type": "compte-xchange",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "badge-vert",
+      "site": "xchange",
+      "option": "Badge vert (gratuit, personnes historiques decedees, ~28 000 evaluees)",
+      "type": "compte-historique-vert",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "identifiants-bloques",
+      "site": "xchange",
+      "option": "Identifiants bloques (2 155 uniques : celebrites, compagnies, organisations, sport, politiciens, historiques)",
+      "type": "badge-verification",
+      "mode": "local",
+      "frequence": "en-continu"
+    },
+    {
+      "id": "verification-identifiant",
+      "site": "xchange",
+      "option": "Verification d'un identifiant bloque, remise avec badge apres approbation createur",
+      "type": "badge-verification",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "fil-badge",
+      "site": "xchange",
+      "option": "Fil XchanGe par badge (algorithme : diamant partout, or large, bleu, argent, blanc)",
+      "type": "fil-xchange",
+      "mode": "local",
+      "frequence": "a-chaque-chargement"
+    },
+    {
+      "id": "traduction-posts",
+      "site": "xchange",
+      "option": "Auto-traduction FR/EN, posts originaux toujours affiches",
+      "type": "traduction-xchange",
+      "mode": "local",
+      "frequence": "a-chaque-chargement"
+    },
+    {
+      "id": "profils-16-produits",
+      "site": "xchange",
+      "option": "Photos de profil officielles des 16 produits",
+      "type": "compte-xchange",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "comptes-historiques",
+      "site": "xchange",
+      "option": "Comptes historiques verts (Einstein, Tesla, Napoleon + 332 verifies, descriptions Petit Robert)",
+      "type": "compte-historique-vert",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "xchange-pubs",
+      "site": "xchange",
+      "option": "Publicites produits XchanGe (80 JPG, slogans FR/EN)",
+      "type": "publicite-xchange",
+      "mode": "local",
+      "frequence": "1min"
+    },
+    {
+      "id": "xchange-connexion",
+      "site": "xchange",
+      "option": "Connexion XchanGe (courriel + mot de passe, @SteveFame = nom d'affichage)",
+      "type": "compte-xchange",
+      "mode": "local",
+      "frequence": "a-chaque-ouverture"
+    },
+    {
+      "id": "idee-plan-omega",
+      "site": "omega-ai",
+      "option": "Idee / plan / brouillon de texte (OMEGA AI)",
+      "type": "idee-plan",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "singles-intimistes-king",
+      "site": "kingcognacbear",
+      "option": "Singles intimistes King Cognac Bear (King Cognac, C'qui se passe dehors)",
+      "type": "single-intimiste",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-airtable",
+      "site": "business-ultimum",
+      "option": "Airtable Web API (gratuit, clé/token côté serveur) — À OMEGA AI : tenir de petites bases de données (suivis, listes) quand 1 000 appels/mois suffisent",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-archive",
+      "site": "bunkers-os-zeta",
+      "option": "Internet Archive (gratuit, sans clé) — Concerts live, disques 78 tours, films du domaine public, archives : le fonds gratuit le plus profond, avec fichiers téléchargeables",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-artic",
+      "site": "r3rproduction",
+      "option": "Art Institute of Chicago (gratuit, sans clé) — Œuvres d’art (CC0) + images IIIF — visuels artistiques pour pochettes et design",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-arxiv",
+      "site": "bunkers-os-zeta",
+      "option": "arXiv (gratuit, sans clé) — Recherche de prépublications (titre, auteur, résumé, catégorie, date), fiche par ID arXiv, avec résumés complets",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-asana",
+      "site": "business-ultimum",
+      "option": "Asana REST API v1 (gratuit, clé/token côté serveur) — À OMEGA AI : gérer tâches et projets d'équipe, avec plus de structure que Todoist",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-audius",
+      "site": "xchange",
+      "option": "Audius (gratuit, sans clé) — Catalogue décentralisé avec STREAMING INTÉGRAL des titres (is_streamable) + tendances + playlists : le seul vrai lecteur complet gratuit",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-bluesky",
+      "site": "xchange",
+      "option": "Bluesky / AT Protocol (gratuit, sans clé) — À OMEGA AI : veille sur les comptes et fils publics Bluesky, sans clé, sans révision d'app",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-cleveland",
+      "site": "r3rproduction",
+      "option": "Cleveland Museum of Art (gratuit, sans clé) — Œuvres d’art CC0 + liens d’images directs (web/print) — visuels artistiques pour pochettes et design",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-cloudflare-workers-ai",
+      "site": "r3rproduction",
+      "option": "Cloudflare Workers AI (FLUX) (gratuit, clé/token côté serveur) — Génération d’images IA de qualité (FLUX",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-coingecko",
+      "site": "marketpulse",
+      "option": "CoinGecko (gratuit, sans clé) — Prix crypto en direct (BTC, ETH…), capitalisation, volume 24 h, variation 24 h, en USD/CAD/EUR",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-coverr",
+      "site": "xchange",
+      "option": "Coverr (gratuit, clé/token côté serveur) — Vidéos stock gratuites (HD/4K) — fonds vidéo, clips, posts",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-crossref",
+      "site": "bunkers-os-zeta",
+      "option": "Crossref (gratuit, sans clé) — Recherche d’articles scientifiques par mots-clés, fiche par DOI (titre, auteurs, revue, citations, éditeur)",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-dailymotion",
+      "site": "xchange",
+      "option": "Dailymotion (gratuit, sans clé) — Recherche vidéo et métadonnées (vues, durée, vignettes, URL d’intégration) sans clé Google ni quota journalier",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-datamuse",
+      "site": "bunkers-os-zeta",
+      "option": "Datamuse (gratuit, sans clé) — Synonymes, antonymes, mots associés, rimes (parfaites/approchées), mots qui sonnent pareil, autocomplétion — utile pour écrire (paroles, publications)",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-deezer",
+      "site": "famestyle",
+      "option": "Deezer (API publique) (gratuit, sans clé) — Catalogue de 90 M+ titres avec extraits 30 s, BPM, ISRC, contributeurs, pochettes HD : la recherche la plus riche sans clé",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-devto",
+      "site": "bunkers-os-zeta",
+      "option": "DEV.to (Forem) (gratuit, sans clé) — À OMEGA AI : veille développeurs / IA, articles, commentaires, profils publics",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-dicebear",
+      "site": "xchange",
+      "option": "DiceBear (gratuit, sans clé) — Avatars illustrés déterministes (même seed = même avatar), dizaines de styles, pour les profils XchanGe",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-dictionnaire",
+      "site": "bunkers-os-zeta",
+      "option": "Dictionnaire (Free Dictionary API + Wiktionary) (gratuit, sans clé) — Définitions anglaises (phonétique, audio, exemples, synonymes, antonymes) + définitions Wiktionary multilingues en repli",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-discogs",
+      "site": "ftn",
+      "option": "Discogs (gratuit, sans clé) — La plus profonde base de sorties physiques (vinyles, pressings, crédits, prix du marché) : discographies et pochettes de pressings",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-discord",
+      "site": "relay",
+      "option": "Discord (webhook entrant) (gratuit, clé/token côté serveur) — À OMEGA AI : envoyer alertes et résumés dans un canal Discord de l'équipe, sans héberger de bot",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-dummyimage",
+      "site": "famesoftware",
+      "option": "DummyImage (gratuit, sans clé) — Images de remplacement unies (couleur + texte) pour les maquettes et les tests visuels",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-frankfurter",
+      "site": "marketpulse",
+      "option": "Frankfurter (gratuit, sans clé) — Taux du jour, conversion de montants, liste des devises, historique par période — idéal pour afficher des prix en devise du visiteur",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-freesound",
+      "site": "relay",
+      "option": "Freesound (gratuit, clé/token côté serveur) — Millions d’effets sonores, samples et ambiances CC (avec analyse audio et recherche par similarité) pour habiller les vidéos",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-gdelt",
+      "site": "bunkers-os-zeta",
+      "option": "GDELT DOC 2.0 (gratuit, sans clé) — Recherche d’articles dans la presse de 100+ pays, 65+ langues, avec filtres (langue, pays source, domaine, thème, ton)",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-genius",
+      "site": "chikas",
+      "option": "Genius (gratuit, clé/token côté serveur) — Métadonnées de titres + annotations communautaires ligne par ligne + URL de la page paroles : le savoir autour des paroles",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-giphy",
+      "site": "relay",
+      "option": "GIPHY (gratuit, clé/token côté serveur) — GIFs et stickers animés pour les publications organiques et les posts",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-github",
+      "site": "famesoftware",
+      "option": "GitHub REST API publique (gratuit, sans clé) — À OMEGA AI : suivre les 16 dépôts de l'écosystème (commits, issues, versions), alimenter le registre des 300 connecteurs",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-gitlab",
+      "site": "famesoftware",
+      "option": "GitLab API v4 publique (gratuit, sans clé) — À OMEGA AI : miroir de GitHub pour les projets hébergés sur GitLab, même lecture publique",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-google-books",
+      "site": "bunkers-os-zeta",
+      "option": "Google Books (gratuit, sans clé) — Recherche de 40M+ volumes (titre, auteur, ISBN, sujet), fiches riches (description, pages, catégories, couvertures, aperçu)",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-google-fonts",
+      "site": "famesoftware",
+      "option": "Google Fonts (CSS2) (gratuit, sans clé) — Typographie libre pour les sites, les pochettes et les posts (feuille de style à coller, ou CSS récupéré côté serveur)",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-hacker-news",
+      "site": "bunkers-os-zeta",
+      "option": "Hacker News (gratuit, sans clé) — Actualités tech en temps réel (top, nouveautés, meilleures, Ask/Show), recherche plein texte, profils — aussi en social-productivite",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-internet-archive",
+      "site": "bunkers-os-zeta",
+      "option": "Internet Archive (gratuit, sans clé) — Films, audios, textes et images d’archive (souvent domaine public) — clips d’archive, samples, visuels rétro",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-ip-api",
+      "site": "bunkers-os-zeta",
+      "option": "ip-api.com (gratuit, clé/token côté serveur) — Géolocalisation d’une IP ou d’un domaine (pays, région, ville, coordonnées, fuseau, FAI, ASN) — utile au Bouclier pour situer un lien suspect",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-itunes",
+      "site": "r3rproduction",
+      "option": "iTunes Search API (gratuit, sans clé) — Recherche titres/albums/artistes/clips + extraits 30 s + pochettes + liens Apple Music, sans rien installer — aussi en savoir-utilitaires",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-jamendo",
+      "site": "r3rproduction",
+      "option": "Jamendo (gratuit, clé/token côté serveur) — ~500 000 titres indépendants sous Creative Commons, en STREAMING INTÉGRAL + téléchargement (si autorisé) : bandes-son libres pour les vidéos du label",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-lastfm",
+      "site": "chikas",
+      "option": "Last.fm (gratuit, clé/token côté serveur) — Historique d’écoute (scrobbles), stats artistes, artistes similaires, tags communautaires — SI Pro payé (BLOQUÉ nouvelle activation : bloque)",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-lemmy",
+      "site": "xchange",
+      "option": "Lemmy (fédéré, type Reddit libre) (gratuit, sans clé) — À OMEGA AI : l'alternative libre à Reddit — discussions et communautés lisibles sans clé, là où Reddit a fermé",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-listenbrainz",
+      "site": "kingcognacbear",
+      "option": "ListenBrainz (gratuit, sans clé) — Statistiques d’écoute publiques (top artistes/titres, titre en cours, total) sans clé — le remplaçant gratuit de Last",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-loremflickr",
+      "site": "xchange",
+      "option": "LoremFlickr (gratuit, sans clé) — Vraies photos par mot-clé (Flickr) pour une maquette, sans compte ni clé",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-lyricsovh",
+      "site": "elpadredelacornus",
+      "option": "Lyrics.ovh (gratuit, sans clé) — Paroles INTÉGRALES (texte brut) par artiste + titre — ce que Genius refuse de donner via son API",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-mastodon",
+      "site": "xchange",
+      "option": "Mastodon (fédéré) (gratuit, sans clé) — À OMEGA AI : veille sociale fédérée, tendances, timelines publiques par instance — sans clé",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-matrix",
+      "site": "relay",
+      "option": "Matrix (Client-Server API) (gratuit, clé/token côté serveur) — À OMEGA AI : messagerie ouverte et fédérée, salons publics lisibles sans compte",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-met",
+      "site": "r3rproduction",
+      "option": "The Met (gratuit, sans clé) — Œuvres d’art du Met en domaine public (CC0), haute résolution — visuels artistiques pour pochettes et design",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-musicbrainz",
+      "site": "r3rproduction",
+      "option": "MusicBrainz (gratuit, sans clé) — Identité canonique de la musique (MBID) : déduplique artistes/titres/albums et relie Cover Art Archive, ListenBrainz, TheAudioDB — aussi en savoir-utilitaires",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-musixmatch",
+      "site": "famestyle",
+      "option": "Musixmatch (gratuit, clé/token côté serveur) — La plus grande base de paroles LICENCIÉE au monde (Spotify, Apple Music l’utilisent) : la seule voie légale pour afficher des paroles en production",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-mymemory",
+      "site": "xchange",
+      "option": "MyMemory (gratuit, sans clé) — Traduction FR ↔ EN (et 100+ paires), avec alternatives classées par qualité — moteur de l’auto-traduction XchanGe",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-nager-date",
+      "site": "business-ultimum",
+      "option": "Nager.Date (gratuit, sans clé) — Jours fériés par pays et année (nom local + anglais, férié national ou régional), prochains fériés, test « aujourd’hui est-il férié ? »",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-nasa",
+      "site": "bunkers-os-zeta",
+      "option": "NASA Image and Video Library (gratuit, sans clé) — Photos, vidéos et audios de la NASA (espace, missions, histoire) — visuels spectaculaires pour posts et pochettes — aussi en savoir-utilitaires",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-nombres",
+      "site": "relay",
+      "option": "Numbers API (gratuit, clé/token côté serveur) — Faits trivia, mathématiques, historiques (année) et de date, en une phrase — parfait pour une publication du jour",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-nominatim",
+      "site": "bunkers-os-zeta",
+      "option": "OpenStreetMap Nominatim (gratuit, clé/token côté serveur) — Géocodage (adresse → coordonnées) et géocodage inverse (coordonnées → adresse détaillée), dans le monde entier",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-nostr",
+      "site": "relay",
+      "option": "Nostr (relais publics, WebSocket) (gratuit, clé/token côté serveur) — À OMEGA AI : veille sur un réseau social sans entreprise au milieu, sans compte, sans clé",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-notion",
+      "site": "business-ultimum",
+      "option": "Notion API (gratuit, clé/token côté serveur) — À OMEGA AI : lire / créer des pages et des bases (docs, suivis, tableaux) pour l'entreprise",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-open-library",
+      "site": "bunkers-os-zeta",
+      "option": "Open Library (gratuit, sans clé) — Recherche de livres (titre, auteur, sujet), fiche par ISBN, fiche d’œuvre, couvertures",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-open-meteo",
+      "site": "business-ultimum",
+      "option": "Open-Meteo (gratuit, sans clé) — Météo actuelle + 16 jours, géocodage de lieux, codes WMO traduits en français",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-open-notify",
+      "site": "bunkers-os-zeta",
+      "option": "Open Notify (ISS) (gratuit, clé/token côté serveur) — Position de l’ISS en direct (latitude, longitude) et liste des personnes dans l’espace (ISS + Tiangong)",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-open-trivia-db",
+      "site": "relay",
+      "option": "Open Trivia DB (gratuit, sans clé) — Questions de quiz (24 catégories, 3 difficultés, choix multiples ou vrai/faux), réponses décodées, jetons de session anti-répétition",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-openalex",
+      "site": "bunkers-os-zeta",
+      "option": "OpenAlex (gratuit, sans clé) — Recherche de 250M+ travaux scientifiques (titre, auteurs, année, revue, citations, libre accès), fiches par ID/DOI, recherche d’auteurs",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-openverse",
+      "site": "relay",
+      "option": "Openverse (gratuit, sans clé) — Images et audios libres de droits (Jamendo, Freesound, Flickr, NASA — aussi en images-design",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-peertube",
+      "site": "xchange",
+      "option": "PeerTube / SepiaSearch (gratuit, sans clé) — Recherche vidéo fédérée libre (PeerTube) : alternative décentralisée à YouTube, sans clé ni quota",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-pexels",
+      "site": "xchange",
+      "option": "Pexels (gratuit, clé/token côté serveur) — Photos + vidéos libres de droits, même clé — le meilleur rapport photos/vidéos si une clé existe déjà (BLOQUÉ nouvelle activation : bloque-nouvelle-cle)",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-picsum",
+      "site": "xchange",
+      "option": "Lorem Picsum (gratuit, sans clé) — Vraies photos de remplacement (aléatoires, par id ou par seed) pour illustrer un post ou une maquette sans chercher",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-piped",
+      "site": "elpadredelacornus",
+      "option": "Piped (gratuit, sans clé) — Recherche et métadonnées YouTube SANS clé Google et SANS quota de 10 000 unités/jour (via extraction NewPipe)",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-pixabay",
+      "site": "xchange",
+      "option": "Pixabay (gratuit, clé/token côté serveur) — Photos, illustrations, vecteurs + vidéos libres, une seule clé — le couteau suisse images/vidéos pour posts et pochettes",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-placehold",
+      "site": "famesoftware",
+      "option": "Placehold.co (gratuit, sans clé) — Images de remplacement unies (couleur + texte) pour les maquettes et les fiches en attente de vrais visuels",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-pollinations",
+      "site": "r3rproduction",
+      "option": "Pollinations (Classic API) (gratuit, sans clé) — Génération d’images par IA sans compte ni clé : pochettes, visuels, illustrations de posts",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-publication-organique",
+      "site": "relay",
+      "option": "Publication organique (via Muse) (gratuit, sans clé) — À OMEGA AI : préparer des publications organiques valides (Facebook, Instagram, Threads) sans recréer d'app Meta",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-radiobrowser",
+      "site": "relay",
+      "option": "Radio Browser (gratuit, sans clé) — Annuaire mondial de radios internet avec flux directs jouables dans <audio> : une radio intégrée sans clé",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-reddit",
+      "site": "xchange",
+      "option": "Reddit Data API (OAuth UNIQUEMENT) (gratuit, clé/token côté serveur) — À OMEGA AI : veille sur les communautés Reddit (musique, marketing, tech) — une fois l'OAuth en place",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-rest-countries",
+      "site": "bunkers-os-zeta",
+      "option": "REST Countries (gratuit, sans clé) — Fiches pays (noms, capitales, population, superficie, langues, monnaies, drapeaux), listes par région, 250 pays en un appel",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-rss",
+      "site": "bunkers-os-zeta",
+      "option": "RSS / Atom générique (gratuit, sans clé) — À OMEGA AI : veille sur n'importe quel blog / média / communiqué, sans compte",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-slack",
+      "site": "relay",
+      "option": "Slack (incoming webhook) (gratuit, clé/token côté serveur) — À OMEGA AI : envoyer alertes et résumés dans un canal Slack, sans bot à héberger",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-smk",
+      "site": "r3rproduction",
+      "option": "SMK (National Gallery of Denmark) (gratuit, sans clé) — Œuvres de la galerie nationale du Danemark (souvent domaine public) + images IIIF — visuels artistiques pour pochettes et design",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-spaceflight-news",
+      "site": "bunkers-os-zeta",
+      "option": "Spaceflight News (gratuit, sans clé) — Derniers articles, blogues et rapports spatiaux (NASA, ESA, SpaceX…), recherche plein texte, pagination",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-spotify",
+      "site": "stevefame",
+      "option": "Spotify Web API (gratuit, clé/token côté serveur) — Catalogue Spotify (100 M+ titres) : recherche, métadonnées publiques, extraits 30 s — la référence d’écoute du label",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-stackexchange",
+      "site": "bunkers-os-zeta",
+      "option": "Stack Exchange (Stack Overflow) (gratuit, sans clé) — À OMEGA AI : réponses techniques vérifiées (code, erreurs, outils) pour aider au développement des 16 sites",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-sunrise-sunset",
+      "site": "business-ultimum",
+      "option": "Sunrise-Sunset (gratuit, sans clé) — Lever/coucher du soleil, midi solaire, durée du jour, crépuscules (civil, nautique, astronomique) pour des coordonnées et une date",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-telegram",
+      "site": "relay",
+      "option": "Telegram Bot API (gratuit, clé/token côté serveur) — À OMEGA AI : envoyer des alertes et répondre aux utilisateurs Telegram ; lire les messages reçus (getUpdates)",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-theaudiodb",
+      "site": "stevefame",
+      "option": "TheAudioDB (gratuit, sans clé) — Bios d’artistes, pochettes, fanart, bannières, logos, discographies, clips : l’enrichissement visuel des fiches artistes",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-thecolorapi",
+      "site": "famesoftware",
+      "option": "The Color API (gratuit, sans clé) — Noms de couleurs, conversions (hex/RGB/HSL/CMYK…) et palettes harmonieuses pour le design des sites et des pochettes",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-themealdb",
+      "site": "relay",
+      "option": "TheMealDB (gratuit, sans clé) — Recettes complètes (ingrédients mesurés, instructions, photo, vidéo), recherche, hasard, filtres par catégorie/cuisine/ingrédient",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-todoist",
+      "site": "business-ultimum",
+      "option": "Todoist API v1 (gratuit, clé/token côté serveur) — À OMEGA AI : gérer les tâches de Steve et de l'équipe (créer, lister, fermer)",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-trello",
+      "site": "business-ultimum",
+      "option": "Trello REST API (gratuit, clé/token côté serveur) — À OMEGA AI : lire / créer des cartes sur les tableaux de suivi (sorties, tâches, publications)",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-tvmaze",
+      "site": "relay",
+      "option": "TVMaze (gratuit, sans clé) — Recherche de séries, fiches (genres, statut, note, image), épisodes, grille de diffusion par pays et date",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-ui-avatars",
+      "site": "xchange",
+      "option": "UI Avatars (gratuit, sans clé) — Avatars avec initiales pour les profils sans photo (comptes XchanGe, auteurs de posts)",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-unsplash",
+      "site": "r3rproduction",
+      "option": "Unsplash (gratuit, clé/token côté serveur) — Photos éditoriales haute qualité — les plus belles photos pour pochettes et visuels",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-vam",
+      "site": "thefamecorporation",
+      "option": "V&A (Victoria and Albert Museum) (gratuit, sans clé) — Objets de musée (1,4 M+) + images IIIF — visuels pour la vitrine du groupe",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-wayback",
+      "site": "bunkers-os-zeta",
+      "option": "Wayback Machine (gratuit, sans clé) — Capture archivée la plus proche d’une URL et d’une date ; liste complète des captures (CDX) pour vérifier un lien mort ou une ancienne version",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-wikimedia-commons",
+      "site": "bunkers-os-zeta",
+      "option": "Wikimedia Commons (gratuit, sans clé) — Images, vidéos et audios libres (Wikipédia) avec licence et auteur par fichier — visuels documentaires, clips d’archive",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-wikipedia",
+      "site": "bunkers-os-zeta",
+      "option": "Wikipédia + Wikidata SPARQL (gratuit, sans clé) — Résumés d’articles FR/EN, recherche plein texte, article au hasard, requêtes SPARQL structurées (faits, dates, entités Q — aussi en social-productivite",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-worldtimeapi",
+      "site": "business-ultimum",
+      "option": "WorldTimeAPI (gratuit, sans clé) — Heure actuelle par fuseau (décalage UTC, heure d’été, semaine, jour de l’année), liste des fuseaux, heure selon l’IP",
+      "type": "connecteur-gratuit",
+      "mode": "local",
+      "frequence": "a-la-demande"
+    },
+    {
+      "id": "connecteur-youtube",
+      "site": "ftn",
+      "option": "YouTube Data API v3 (gratuit, clé/token côté serveur) — Recherche vidéo, détails, chaînes, playlists, statistiques officielles YouTube : la source de référence pour les chiffres vidéo",
+      "type": "connecteur-gratuit",
+      "mode": "serveur",
+      "frequence": "a-la-demande"
+    }
+  ]
+}

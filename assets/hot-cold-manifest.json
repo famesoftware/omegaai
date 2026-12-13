@@ -1,0 +1,2074 @@
+{
+  "site": "OMEGA AI",
+  "repo": "thefamecorporation/omega-ai",
+  "head": "8274cf71936706bfd7dd0ac35510a4a0e82ca05b",
+  "generated": "2026-12-08",
+  "version": "1.0.0",
+  "regle": "chaud = Pages/R2 (affiche, compresse, dedup) ; froid = Drive (originaux, archives ZIP, sauvegardes)",
+  "totals": {
+    "hot": {
+      "files": 217,
+      "bytes": 2913098
+    },
+    "cold": {
+      "files": 0,
+      "bytes": 0
+    },
+    "duplicates": 15,
+    "wasteBytes": 204230
+  },
+  "hot": [
+    {
+      "path": "assets/omega-chat-simple.js",
+      "sha": "07d888ce5cf2f0948cfe0355702da787f95e0440",
+      "size": 196186,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-chat-simple.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/registre-global.json",
+      "sha": "df12ddeb54df6ce07196e1498f3173b1f65e0988",
+      "size": 106220,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/registre-global.json"
+    },
+    {
+      "path": "docs/autogestion-omega-16/connecteurs-gratuits.json",
+      "sha": "cd4f0e026ea01fc0110bc33e2f5796086351915c",
+      "size": 78992,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/connecteurs-gratuits.json"
+    },
+    {
+      "path": "assets/og-partage-bilingue.jpg",
+      "sha": "fb9609b46f9c2fb173bc089f4f30117f013ac287",
+      "size": 77967,
+      "kind": "media",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/og-partage-bilingue.jpg"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/tests/_harness-connecteurs.js",
+      "sha": "11210f0e23b515e68a50f5955997c9b3b56dd91f",
+      "size": 75027,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/tests/_harness-connecteurs.js"
+    },
+    {
+      "path": "index.html",
+      "sha": "9011eb300a2b35b23cef3110e9f98d35f6c80343",
+      "size": 65497,
+      "kind": "page",
+      "url": "https://thefamecorporation.github.io/omega-ai/index.html"
+    },
+    {
+      "path": "assets/fame-pin.js",
+      "sha": "9a2a5436725c74b20f1d6bab6993b8567956e0fe",
+      "size": 57809,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/fame-pin.js"
+    },
+    {
+      "path": "docs/omega-generation/plan-mp3-jpg-mp4-mastering.md",
+      "sha": "9eb6c4c87da4500520473a08e3f824ac707b446f",
+      "size": 57673,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-generation/plan-mp3-jpg-mp4-mastering.md"
+    },
+    {
+      "path": "docs/autogestion-omega-16/inventaire-options.json",
+      "sha": "2c95fda0cf3a38c43352d276e59eddf691d74e5e",
+      "size": 53656,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/inventaire-options.json"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/tests/test-savoir.js",
+      "sha": "b57b32cd101748cd31a70b2e9904a423aa3039fe",
+      "size": 52280,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/tests/test-savoir.js"
+    },
+    {
+      "path": "docs/ecosysteme/amelioration-totale-ecosysteme.md",
+      "sha": "164860a944592235289dec6c3e85ed55a263ae69",
+      "size": 51056,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme/amelioration-totale-ecosysteme.md"
+    },
+    {
+      "path": "assets/omega-access-gate.js",
+      "sha": "9fb24e5ce5b7be4591b9f82cb653e8091d61b994",
+      "size": 48248,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-access-gate.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/connecteurs-social.js",
+      "sha": "5e5904cbd25799c6d9f39721b858e30d73c8f99a",
+      "size": 47860,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/connecteurs-social.js"
+    },
+    {
+      "path": "docs/ecosysteme/deblocage-restrictions-ecosysteme.md",
+      "sha": "638316e6f6aac06d3423e3f67cd9addbd7ddef60",
+      "size": 46383,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme/deblocage-restrictions-ecosysteme.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/tests/test-images-design.js",
+      "sha": "a2005bda925759b8d3fbcaf88debe8eff9476558",
+      "size": 43557,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/tests/test-images-design.js"
+    },
+    {
+      "path": "assets/omega-chat.js",
+      "sha": "9f4cbfdc4bc507a04c2873d698792c08e33d5f12",
+      "size": 42501,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-chat.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/connecteurs-savoir.js",
+      "sha": "2f8371b9e0897804c9949ccfd9ad6037d718bf0b",
+      "size": 42208,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/connecteurs-savoir.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/connecteurs-musique-video.js",
+      "sha": "b9600eb1653d63376df74bde2653ef0ee1c770ac",
+      "size": 41913,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/connecteurs-musique-video.js"
+    },
+    {
+      "path": "assets/omega-creation.js",
+      "sha": "dd7b4db2edb004df2e08f01ff6452b48803ec85e",
+      "size": 40256,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-creation.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/connecteurs-images-design.js",
+      "sha": "4e93dd66a99cb071978e567226c7d7cb468c0f1f",
+      "size": 40048,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/connecteurs-images-design.js"
+    },
+    {
+      "path": "assets/js/fame-privacy-lockdown.js",
+      "sha": "ca03312e874e875346419ffd966a2d027781b16c",
+      "size": 39467,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-privacy-lockdown.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/tests/test-musique-video.js",
+      "sha": "926eaaa7af3a9c6da5f367f2c47cabbc7dcc0076",
+      "size": 38372,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/tests/test-musique-video.js"
+    },
+    {
+      "path": "docs/ecosysteme/calibration-300-connecteurs.md",
+      "sha": "496b48d07d72b232baf20c5329e14b5a1eed7eb7",
+      "size": 36520,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme/calibration-300-connecteurs.md"
+    },
+    {
+      "path": "assets/omega-knowledge.json",
+      "sha": "cbae56fe2b3a13d93eb805ca41225d8c6ebb3b8d",
+      "size": 34448,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-knowledge.json"
+    },
+    {
+      "path": "docs/ecosysteme/analyse-15-sites-2026-12-07.md",
+      "sha": "9fdc14dd4140a037519383e82f5740e95adb6753",
+      "size": 34412,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme/analyse-15-sites-2026-12-07.md"
+    },
+    {
+      "path": "assets/omega.css",
+      "sha": "6252436f5d38b3c118017162a9f265987a68bcc0",
+      "size": 34314,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega.css"
+    },
+    {
+      "path": "assets/omega-gestion.js",
+      "sha": "dc8b6847667d97b9de9b6f6c7fb105c85880c376",
+      "size": 33406,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-gestion.js"
+    },
+    {
+      "path": "assets/js/omega-drive.js",
+      "sha": "d178b454492953b352c153f24005f16ea8cc36b6",
+      "size": 31511,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/omega-drive.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/tests/test-social.js",
+      "sha": "807b1c9940e31f9bf142a19669643bf01db9a561",
+      "size": 30349,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/tests/test-social.js"
+    },
+    {
+      "path": "assets/js/omega-compression.js",
+      "sha": "2e15e9602dd572ed86862024341a886deabcbab8",
+      "size": 27262,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/omega-compression.js"
+    },
+    {
+      "path": "assets/js/omega-triangulation.js",
+      "sha": "e6f334b5b00a1f25f08676039af59811bb4d012e",
+      "size": 26034,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/omega-triangulation.js"
+    },
+    {
+      "path": "assets/js/fame-zip.js",
+      "sha": "2a8e2dbefa09d84e5bf10c1e7303e69a02b0ee2d",
+      "size": 25105,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-zip.js"
+    },
+    {
+      "path": "assets/omega-console.js",
+      "sha": "d5868fa59753c3092d3b81e5405153e4957077b0",
+      "size": 24520,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-console.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/README.md",
+      "sha": "08270a9e6d3b5d0f0ae1e91188f6fd714359fbfa",
+      "size": 24321,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/README.md"
+    },
+    {
+      "path": "docs/omega-drive/tests/test-omega-zip.js",
+      "sha": "7f03a32a01bc99173a09d97a39141fd24aecdab1",
+      "size": 21653,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-drive/tests/test-omega-zip.js"
+    },
+    {
+      "path": "assets/fame-trusted-device.js",
+      "sha": "b1b0e2c34479fd0e8582a639980b7bbaf62ef164",
+      "size": 20361,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/fame-trusted-device.js"
+    },
+    {
+      "path": "assets/omega-audio-studio.js",
+      "sha": "6e5015a8c720ed3f35f5f89246c84c41b35256a0",
+      "size": 20213,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-audio-studio.js"
+    },
+    {
+      "path": "docs/omega-generation/prototype/app.js",
+      "sha": "5d30ec99b64eb076ffe9a2ee510e7151e5b370c7",
+      "size": 20074,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-generation/prototype/app.js"
+    },
+    {
+      "path": "docs/ecosysteme-complet/registre-unifie-16-connecteurs.json",
+      "sha": "ae050016982f187f0ca6d2e3d2e62ab86ae5bc6b",
+      "size": 18952,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme-complet/registre-unifie-16-connecteurs.json"
+    },
+    {
+      "path": "docs/autogestion-omega-16/registre-16.json",
+      "sha": "eec9b3849bd4458d72a3c8c13a74ba4c1ca04bae",
+      "size": 18920,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/registre-16.json"
+    },
+    {
+      "path": "docs/omega-drive/tests/test-omega-drive.js",
+      "sha": "b3e566c8a0b0f919039c999c7871a1da3a50d894",
+      "size": 18881,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-drive/tests/test-omega-drive.js"
+    },
+    {
+      "path": "assets/js/omega-media.js",
+      "sha": "d3efcc3038db6f059aff1288b536f1d4f38111f3",
+      "size": 18642,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/omega-media.js"
+    },
+    {
+      "path": "assets/omega-login-template.js",
+      "sha": "3bb0f7bbc2e54144f8c6a8ef6453baed88e57951",
+      "size": 18064,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-login-template.js"
+    },
+    {
+      "path": "assets/js/fame-visitors.js",
+      "sha": "ab542c614ca1bcd2a2ebf739456eb5a8fc8b269e",
+      "size": 17859,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-visitors.js"
+    },
+    {
+      "path": "assets/js/omega-visitors.js",
+      "sha": "ace8eede45bf69db00125e05ca334671351fd0da",
+      "size": 17369,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/omega-visitors.js"
+    },
+    {
+      "path": "assets/js/fame-autogestion/routeur-v2.js",
+      "sha": "231498d9e5e98c7156e049212f3e75c6b9a51b68",
+      "size": 17127,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-autogestion/routeur-v2.js"
+    },
+    {
+      "path": "assets/js/fame-autogestion/omega-ultra-nano.js",
+      "sha": "ff7fcbd5598573d2c84a5239d03258f2a0a235e5",
+      "size": 16727,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-autogestion/omega-ultra-nano.js"
+    },
+    {
+      "path": "assets/js/fame-version.js",
+      "sha": "b11522abf45160e53d2388b74e1823da33ff91bf",
+      "size": 16615,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-version.js"
+    },
+    {
+      "path": "docs/omega-drive/tests/test-omega-triangulation.js",
+      "sha": "d0e170bb612a15b9b4ed25ced8e2af728261541a",
+      "size": 16574,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-drive/tests/test-omega-triangulation.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/README.md",
+      "sha": "c386af253da95ec8ddc0d3f864fd11b0c01bae4f",
+      "size": 15892,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/README.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/README.md",
+      "sha": "282101f189ce7978b182abdb4159ea87ea56d57d",
+      "size": 14714,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/README.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/README.md",
+      "sha": "da7431e0cc847e3a90ef0289ca085e7cd36b2384",
+      "size": 14585,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/README.md"
+    },
+    {
+      "path": "assets/js/fame-ultra-nano-store.js",
+      "sha": "4c31d92fca1e0c0ee8a33541805329e03eea4287",
+      "size": 14320,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-ultra-nano-store.js"
+    },
+    {
+      "path": "docs/omega-canva/canva-client.js",
+      "sha": "7128eb0eae9ea593d70e50b54d349cf930890be5",
+      "size": 13696,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-canva/canva-client.js"
+    },
+    {
+      "path": "assets/js/fame-generation-gratuite/hub-gratuit.js",
+      "sha": "922ea12c112c1d2020b58ca4da56827b9964b3af",
+      "size": 13470,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-generation-gratuite/hub-gratuit.js"
+    },
+    {
+      "path": "docs/omega-drive/SPEC-serveur-triangulation-omega.md",
+      "sha": "51e98d0664038fcf56d9ec010fb16de2729e8451",
+      "size": 13229,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-drive/SPEC-serveur-triangulation-omega.md"
+    },
+    {
+      "path": "docs/autogestion-omega-16/SPEC-autogestion-omega-16.md",
+      "sha": "d642efbb690afc4ecf30bba5d4d40d03f933a271",
+      "size": 12606,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/SPEC-autogestion-omega-16.md"
+    },
+    {
+      "path": "assets/js/fame-autogestion/file-taches.js",
+      "sha": "e3c246ab6c482256bbe75e4bb07d007ad566d4f2",
+      "size": 12570,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-autogestion/file-taches.js"
+    },
+    {
+      "path": "assets/fame-webauthn.js",
+      "sha": "ef0dd1dd0de32a601b3ad557cafa779e4ca550ad",
+      "size": 11270,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/fame-webauthn.js"
+    },
+    {
+      "path": "assets/js/fame-portails-applications.js",
+      "sha": "ea771df2d5912cf838f658eb6d2abfbaf7735e53",
+      "size": 11216,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-portails-applications.js"
+    },
+    {
+      "path": "docs/omega-canva/spec-serveur-canva.md",
+      "sha": "dcf3efc59a44f69aa59f1d2356d5e3326b7ea529",
+      "size": 11181,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-canva/spec-serveur-canva.md"
+    },
+    {
+      "path": "assets/js/fame-assistant-gratuit.js",
+      "sha": "b0d362d05668dac7112623ce707bd439a1f3a52c",
+      "size": 10850,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-assistant-gratuit.js"
+    },
+    {
+      "path": "assets/js/fame-autogestion/assistants-gratuits.js",
+      "sha": "b0d362d05668dac7112623ce707bd439a1f3a52c",
+      "size": 10850,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-autogestion/assistants-gratuits.js"
+    },
+    {
+      "path": "docs/omega-drive/tests/test-omega-compression.js",
+      "sha": "bfae9b244bb8072b583a23511675d0e1c3d23e8a",
+      "size": 10823,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-drive/tests/test-omega-compression.js"
+    },
+    {
+      "path": "assets/fame-owner-device.js",
+      "sha": "bc941d1bbdc78bb0e41df87fab8b1f0d89b1de22",
+      "size": 10689,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/fame-owner-device.js"
+    },
+    {
+      "path": "docs/omega-orshot/orshot-client.js",
+      "sha": "075fd0d4f24f7e9a3da6aa924f53926efb51f231",
+      "size": 10669,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-orshot/orshot-client.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/README.md",
+      "sha": "2bf3cbe916901ba2eab625b0ea92c7218c06bee1",
+      "size": 10585,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/README.md"
+    },
+    {
+      "path": "docs/ecosysteme-complet/scripts/integrer-connecteurs.js",
+      "sha": "2e1bee8cbc1b7642a6c12b881c55ee7cb246c86c",
+      "size": 10102,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme-complet/scripts/integrer-connecteurs.js"
+    },
+    {
+      "path": "assets/fame-cache.js",
+      "sha": "affd40fb471d4a032013bc371ae05d4d3c4e3e6d",
+      "size": 9711,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/fame-cache.js"
+    },
+    {
+      "path": "docs/omega-generation/prototype/index.html",
+      "sha": "6960945995c12ebcedb44eb9e746375b6ee0e005",
+      "size": 9497,
+      "kind": "page",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-generation/prototype/index.html"
+    },
+    {
+      "path": "docs/omega-orshot/tests/test-orshot-connector.js",
+      "sha": "82480fb30eb14364b4f18728c71642cd363f1f6e",
+      "size": 9484,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-orshot/tests/test-orshot-connector.js"
+    },
+    {
+      "path": "docs/autogestion-omega-16/README.md",
+      "sha": "018645da2f532e01f8f2f1a933c0299b258aa6e0",
+      "size": 9179,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/README.md"
+    },
+    {
+      "path": "docs/ecosysteme-complet/BUILD.md",
+      "sha": "8447d0741dc8800d817c38f99143c83350b9fc8b",
+      "size": 9049,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme-complet/BUILD.md"
+    },
+    {
+      "path": "docs/omega-orshot/omega-orshot-bridge.js",
+      "sha": "a9f8ef7004ef571c9aff97d63bf51a80e8c357f0",
+      "size": 8153,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-orshot/omega-orshot-bridge.js"
+    },
+    {
+      "path": "docs/session-persistante-owner.md",
+      "sha": "3be0a30cf9c08ceb2cf497fcd0c5cfaa2ca13567",
+      "size": 8125,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/session-persistante-owner.md"
+    },
+    {
+      "path": "assets/js/fame-generation-gratuite/optimiseur-calibration.js",
+      "sha": "102d08a59d023c0266ad3789a4eb5a861bb2d6e8",
+      "size": 7775,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-generation-gratuite/optimiseur-calibration.js"
+    },
+    {
+      "path": "assets/js/fame-generation-gratuite/jamjam-client.js",
+      "sha": "58bb08b933482a8db55e1441497408987d584f41",
+      "size": 7707,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-generation-gratuite/jamjam-client.js"
+    },
+    {
+      "path": "assets/js/fame-autogestion/omega-conducteur.js",
+      "sha": "476e9b8704938d6a1ae8af118e2917b6770ff772",
+      "size": 7460,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-autogestion/omega-conducteur.js"
+    },
+    {
+      "path": "assets/omega-visites.js",
+      "sha": "76472650a2c3d6903a458930b9a3afc0b528b80b",
+      "size": 7375,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-visites.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/_http.js",
+      "sha": "00b73cd557f3dec691c9429d9df0a52921166220",
+      "size": 7286,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/_http.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/youtube.js",
+      "sha": "eb30e9eb858908bf85743b6c7e0101f99fbd8a99",
+      "size": 7241,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/youtube.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/wikipedia.js",
+      "sha": "4ee048534fe2b7d882bdb32227d4f849b249461b",
+      "size": 7118,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/wikipedia.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/pexels.js",
+      "sha": "b062f5200da85518648d16752c133cd8d1bbc17d",
+      "size": 7036,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/pexels.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/frankfurter.js",
+      "sha": "9bfe1cc0219769312d8927424ff69afe5f3052c6",
+      "size": 6966,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/frankfurter.js"
+    },
+    {
+      "path": "assets/fame-panels.js",
+      "sha": "d1715460e17bdb750a1bcb3097808d248b538e41",
+      "size": 6924,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/fame-panels.js"
+    },
+    {
+      "path": "assets/js/fame-generation-gratuite/musicorb-client.js",
+      "sha": "32160005f4e1e77ac74da8f6dc19cab6db9f2b92",
+      "size": 6886,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-generation-gratuite/musicorb-client.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/pixabay.js",
+      "sha": "b5d84da75cf4b196de86d35cd27458f6fefe09b4",
+      "size": 6697,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/pixabay.js"
+    },
+    {
+      "path": "docs/omega-drive/SPEC-serveur-omega-drive.md",
+      "sha": "b38ed03ffd7b0277c7273533ca202e487b2369eb",
+      "size": 6626,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-drive/SPEC-serveur-omega-drive.md"
+    },
+    {
+      "path": "docs/ecosysteme-complet/scripts/generer-registre-unifie.js",
+      "sha": "e6ffdf43e7ca00035b6a4f7b8d961a0b9756b2d0",
+      "size": 6551,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme-complet/scripts/generer-registre-unifie.js"
+    },
+    {
+      "path": "docs/omega-canva/omega-canva-bridge.js",
+      "sha": "0a535cb5cca5759387cb6f1ce35459fe3bf49359",
+      "size": 6426,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-canva/omega-canva-bridge.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/spotify.js",
+      "sha": "1123baff96fd1fcf38969a3f4b49cca0e7228266",
+      "size": 6412,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/spotify.js"
+    },
+    {
+      "path": "docs/omega-canva/tests/test-canva-connector.js",
+      "sha": "79502e670179b9346ead71b1c1fa166737590e67",
+      "size": 6390,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-canva/tests/test-canva-connector.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/listenbrainz.js",
+      "sha": "a170af484e3b89c06e507ae3097df2b188098856",
+      "size": 6299,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/listenbrainz.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/arxiv.js",
+      "sha": "77d2e39b47dd5f4f72f2fadf0063e4337441163c",
+      "size": 6199,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/arxiv.js"
+    },
+    {
+      "path": "docs/autogestion-omega-16/ultra-nano/rapports/analyse-quotidienne-omega-2026-12-08.json",
+      "sha": "793668f50cb94e09ac11ac55e99c374f54a0304c",
+      "size": 6143,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/ultra-nano/rapports/analyse-quotidienne-omega-2026-12-08.json"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/spec-serveur-connecteurs-gratuits.md",
+      "sha": "a67a7b26d4d5fded6fb1010bd6703b8e72689828",
+      "size": 6038,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/spec-serveur-connecteurs-gratuits.md"
+    },
+    {
+      "path": "assets/omega-ecoutes.js",
+      "sha": "f798620cdb10c0b090420538693e2bd32ec0201d",
+      "size": 5953,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-ecoutes.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/bluesky.js",
+      "sha": "15c001c93096c0069a2bb4d5e78ee27197b5ca07",
+      "size": 5943,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/bluesky.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/openverse.js",
+      "sha": "9ae5568b94c900bee20bb2bc55555a2e8288dd87",
+      "size": 5844,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/openverse.js"
+    },
+    {
+      "path": "assets/js/kit2-bridge.js",
+      "sha": "ffa0755d97019fc5a9ca9cec13de575cd713d71b",
+      "size": 5798,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/kit2-bridge.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/musicbrainz.js",
+      "sha": "1dd58051fc0078251a99f2e6aef0dd39ff03bbba",
+      "size": 5797,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/musicbrainz.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/hacker-news.js",
+      "sha": "2462a669de5c85468873e6f0b7efa073780d2ca8",
+      "size": 5794,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/hacker-news.js"
+    },
+    {
+      "path": "docs/omega-generation-gratuite/spec-serveur-generation-gratuite.md",
+      "sha": "b22c380ffaa034cb0277799d2bbb0e219a96af62",
+      "size": 5779,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-generation-gratuite/spec-serveur-generation-gratuite.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/lastfm.js",
+      "sha": "1cc79f2a78766b375c2ec1fa2cf4472a848ca332",
+      "size": 5752,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/lastfm.js"
+    },
+    {
+      "path": "docs/autogestion-omega-16/ultra-nano/SPEC-analyse-quotidienne-ultra-nano.md",
+      "sha": "564d6348063b1ad36d69d2e8b17ddc399015d5b5",
+      "size": 5630,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/ultra-nano/SPEC-analyse-quotidienne-ultra-nano.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/musixmatch.js",
+      "sha": "0f3e341ce5b9927f7516088b369fa0a684cb3245",
+      "size": 5590,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/musixmatch.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/open-library.js",
+      "sha": "99b0e9a4180b511a5cfa4cc7aa8f311ce1ed8250",
+      "size": 5590,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/open-library.js"
+    },
+    {
+      "path": "docs/omega-orshot/README.md",
+      "sha": "4619d65c3b52e910f59c6c5d1f2c5013b91f6693",
+      "size": 5582,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-orshot/README.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/jamendo.js",
+      "sha": "6f76a30b1782e7f32b51427abd4df3f97f82188c",
+      "size": 5554,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/jamendo.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/radiobrowser.js",
+      "sha": "57534ef20a8e9932b30a7d25dff90fd8fa625e02",
+      "size": 5512,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/radiobrowser.js"
+    },
+    {
+      "path": "docs/autogestion-omega-16/spec-serveur-autogestion.md",
+      "sha": "7ddb9ca44bbe51164e83ace70fac815c25540144",
+      "size": 5504,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/spec-serveur-autogestion.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/musicbrainz.js",
+      "sha": "89f82561f640c936fe2b5b5796ac9a046565f06e",
+      "size": 5457,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/musicbrainz.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/dailymotion.js",
+      "sha": "4f1a8cb060e870bc6bae5768721ce74dca125376",
+      "size": 5432,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/dailymotion.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/internet-archive.js",
+      "sha": "c6ef5add9c57d223f13ee12498bda5ccd0cc991e",
+      "size": 5409,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/internet-archive.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/discogs.js",
+      "sha": "6793389b5eb0a90463dd375afe77166879851f03",
+      "size": 5395,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/discogs.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/open-meteo.js",
+      "sha": "5059af933a7c23585e6fdef917b537f86e91479c",
+      "size": 5351,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/open-meteo.js"
+    },
+    {
+      "path": "docs/omega-orshot/spec-serveur-orshot.md",
+      "sha": "2de32aad57a3df43e641cb5df955bdea89196634",
+      "size": 5336,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-orshot/spec-serveur-orshot.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/themealdb.js",
+      "sha": "8e1426179cfa85ea9c5805ecac126057f22de7b5",
+      "size": 5301,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/themealdb.js"
+    },
+    {
+      "path": "docs/omega-generation-gratuite/README.md",
+      "sha": "05ace8740449c5638fd8dc4d35a2f87d2ab2294e",
+      "size": 5258,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-generation-gratuite/README.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/deezer.js",
+      "sha": "306127bd0ef93d10cc93a7704a8beca0b18171aa",
+      "size": 5229,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/deezer.js"
+    },
+    {
+      "path": "assets/js/fame-autogestion/calibration.js",
+      "sha": "f11d6737c5cd7f8921f82739986a90f078230a5a",
+      "size": 5215,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/fame-autogestion/calibration.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/_commun.js",
+      "sha": "bd1659f61f83de64d2e610927d13d3a93dd3be5f",
+      "size": 5209,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/_commun.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/unsplash.js",
+      "sha": "6dc312ccf958b7c7e7c6b282950419e53ae34a47",
+      "size": 5188,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/unsplash.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/audius.js",
+      "sha": "815e7695f46918579c4cc9903cd4c96e4e4b1bb5",
+      "size": 5119,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/audius.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/coverr.js",
+      "sha": "20bbb3e65985bffc73d682c8751d1dc535451b45",
+      "size": 5071,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/coverr.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/nominatim.js",
+      "sha": "2a23ccbe7831cb514383178453db416c16bd3f8f",
+      "size": 5063,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/nominatim.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/wikimedia-commons.js",
+      "sha": "95f8bc0fa02d3516a2deda52a6885bc4a5182c6a",
+      "size": 5039,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/wikimedia-commons.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/rest-countries.js",
+      "sha": "7e02ed61b87df24d9d4fa64febcee8afe8eba7d2",
+      "size": 5038,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/rest-countries.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/openalex.js",
+      "sha": "b57f4ba6869f1d2e0395e60ea129bbba2c45e56f",
+      "size": 5031,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/openalex.js"
+    },
+    {
+      "path": "docs/omega-canva/README.md",
+      "sha": "4db8312d0e73466a3b672844e09da8cf4edcd176",
+      "size": 5015,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-canva/README.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/openverse.js",
+      "sha": "472682cf76236c4035d8e02266eb08f602472197",
+      "size": 5001,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/openverse.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/archive.js",
+      "sha": "d0ed55d386d9eff1b50cfc4c729ba469acb5e5d9",
+      "size": 4959,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/archive.js"
+    },
+    {
+      "path": "assets/omega-voice.js",
+      "sha": "d762c264317f7509de377bd4a4826038c562ea6b",
+      "size": 4947,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/omega-voice.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/itunes.js",
+      "sha": "410b260571984c20dfc701b29962788d81bab8d2",
+      "size": 4841,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/itunes.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/tvmaze.js",
+      "sha": "dfdf0987a6b72a703938af18944f780d6b656723",
+      "size": 4823,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/tvmaze.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/picsum.js",
+      "sha": "28060fd84449abe192e28dd42633c1662b1ff357",
+      "size": 4800,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/picsum.js"
+    },
+    {
+      "path": "docs/ecosysteme-complet/push-ready-r3r/SPEC-backend-kit1.md",
+      "sha": "aafb5afa9fa086c197cf9af7ac5bd7ac1207379e",
+      "size": 4791,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme-complet/push-ready-r3r/SPEC-backend-kit1.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/theaudiodb.js",
+      "sha": "63360acd0cbc968e8162ae3f7e62289394d1188b",
+      "size": 4691,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/theaudiodb.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/freesound.js",
+      "sha": "9c616dce51f23d14fb72ea119f9f12fea939a562",
+      "size": 4685,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/freesound.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/piped.js",
+      "sha": "84ca5cb83c1be7c2941a2bfd6c7fc1ae840e7c8b",
+      "size": 4660,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/piped.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/giphy.js",
+      "sha": "119d2502d3e0295d94443f629cddf221fd5d1951",
+      "size": 4634,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/giphy.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/matrix.js",
+      "sha": "48761d967e298759fb61c439ee222db30bbdcbdf",
+      "size": 4623,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/matrix.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/nasa.js",
+      "sha": "9b108f4303f9e0587c235182208dc4345dddaf8a",
+      "size": 4609,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/nasa.js"
+    },
+    {
+      "path": "docs/omega-generation/prototype/style.css",
+      "sha": "a63a83d917425b90b44b799ee45ea4b035084149",
+      "size": 4597,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-generation/prototype/style.css"
+    },
+    {
+      "path": "assets/fame-core.js",
+      "sha": "c9eb641fae3c6708728b07ab3fdb7e600440d185",
+      "size": 4555,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/fame-core.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/dictionnaire.js",
+      "sha": "99eb075a228ba869590f9b1b4daf3a39a206d989",
+      "size": 4475,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/dictionnaire.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/telegram.js",
+      "sha": "4570ceb51fb88c4c7fdd9dd05effa7d75c914985",
+      "size": 4469,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/telegram.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/reddit.js",
+      "sha": "784bdf794ff4bec114c4ea8aa5980885f0981bc0",
+      "size": 4445,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/reddit.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/open-trivia-db.js",
+      "sha": "4d7d591255712c8183c7511940979bae6df4f6c0",
+      "size": 4420,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/open-trivia-db.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/_commun.js",
+      "sha": "634b3d6adcdfe6948c6f01c40248972e860e5086",
+      "size": 4391,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/_commun.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/met.js",
+      "sha": "c661f6703c178ee3c1c98e8b8557f0c6cefef7e0",
+      "size": 4317,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/met.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/pollinations.js",
+      "sha": "ff0f92950a4d27322e6176dfb07235173c75015b",
+      "size": 4291,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/pollinations.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/rss.js",
+      "sha": "af0d40918ac590b0cbbdcb92a93bd4d4d918a8d5",
+      "size": 4288,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/rss.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/genius.js",
+      "sha": "e28bbb3b8d1f2d643229905b65fb1accec535629",
+      "size": 4233,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/genius.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/notion.js",
+      "sha": "242ec92a93b205070be86615d4d6ff128282d5eb",
+      "size": 4221,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/notion.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/mastodon.js",
+      "sha": "036ca7edb57280d4b3c26e8f59d2fe1568fb6b2c",
+      "size": 4212,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/mastodon.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/nostr.js",
+      "sha": "7e5969c970ce5d6d4ac40ab4b20fc09d17447f2b",
+      "size": 4203,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/nostr.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/cleveland.js",
+      "sha": "9e7a63a75901c7e8aa5c6fb60628810bd1602031",
+      "size": 4196,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/cleveland.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/artic.js",
+      "sha": "6f3eb310adca3808ac9885c7a8eeebe16926f8f1",
+      "size": 4133,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/artic.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/publication-organique.js",
+      "sha": "b1dea13620cc492378300eac7b35e48d56b3f678",
+      "size": 4057,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/publication-organique.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/nager-date.js",
+      "sha": "f1ccb7f425fc878f9c0bf50c9eb196f484612128",
+      "size": 4039,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/nager-date.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/cloudflare-workers-ai.js",
+      "sha": "481800a1e346cc82b226111593453000be341616",
+      "size": 3986,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/cloudflare-workers-ai.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/crossref.js",
+      "sha": "f3477beb9881a4b5e063e1fc95668eb76396b05f",
+      "size": 3969,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/crossref.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/vam.js",
+      "sha": "d5e6d364cc8e6f4908d84b1fee5e7f21ac92c7dd",
+      "size": 3956,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/vam.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/google-books.js",
+      "sha": "b49e8994d131530def1e79b578b77cf816c7d569",
+      "size": 3916,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/google-books.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/peertube.js",
+      "sha": "064843668a699f623991c864a40262e99655f13a",
+      "size": 3909,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/peertube.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/itunes-search.js",
+      "sha": "f19c496ed2256e4195e767e4592313fcc7cbfda4",
+      "size": 3888,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/itunes-search.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/discord.js",
+      "sha": "83b2844d66fc26b88f3238387ddd960d10b99d78",
+      "size": 3887,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/discord.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/smk.js",
+      "sha": "dbb476514aa308f3fceefc25546e05ad55e98dd8",
+      "size": 3884,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/smk.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/devto.js",
+      "sha": "64bdffbe226bcec72928d520fd46f87cc735638e",
+      "size": 3860,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/devto.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/lemmy.js",
+      "sha": "8e7672ab2ab04e6e61413a602e8231d193dd5724",
+      "size": 3838,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/lemmy.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/coingecko.js",
+      "sha": "2f5a508aa1fb17b5b11b43b4d184738fac9f4be9",
+      "size": 3738,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/coingecko.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/thecolorapi.js",
+      "sha": "3bc8c60291d80d7e0e52c978bda5781c388d610e",
+      "size": 3733,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/thecolorapi.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/airtable.js",
+      "sha": "9cee41375c6a21f1cc5a2854a1250e2be338d9fc",
+      "size": 3667,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/airtable.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/google-fonts.js",
+      "sha": "a75f413c50115489cf358ca4511c7e6d8bd54404",
+      "size": 3664,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/google-fonts.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/wayback.js",
+      "sha": "2a61d595c769fc842807026c2d65ce92891f18cf",
+      "size": 3524,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/wayback.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/nasa.js",
+      "sha": "bba4cc90768b9f4fcf21bbee915de05e3980b37e",
+      "size": 3476,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/nasa.js"
+    },
+    {
+      "path": "docs/omega-canva/etapes-steve.md",
+      "sha": "3ab1a5a74a4be821a174ddb07a098a335b593b14",
+      "size": 3451,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-canva/etapes-steve.md"
+    },
+    {
+      "path": "docs/ecosysteme-complet/README.md",
+      "sha": "1ff7eaaeb19b35cd4a6296e1d8d162d50d2a5c40",
+      "size": 3409,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme-complet/README.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/nombres.js",
+      "sha": "7e27dc9420f29b11207c9fbd1b4402c70f0a3247",
+      "size": 3389,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/nombres.js"
+    },
+    {
+      "path": "docs/autogestion-omega-16/ultra-nano/README.md",
+      "sha": "5964c035daaedba74781a5367914f1fab88c7962",
+      "size": 3355,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/ultra-nano/README.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/_common.js",
+      "sha": "29fac3f4e4d69d8128a7e3ba89180b93fdfd3340",
+      "size": 3332,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/_common.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/asana.js",
+      "sha": "2b3c3f54449e426b99d3ec0586a1a580b8536281",
+      "size": 3271,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/asana.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/mymemory.js",
+      "sha": "a0ff7c6b13a9fb39e6f056796d0864aca24e1c49",
+      "size": 3261,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/mymemory.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/spaceflight-news.js",
+      "sha": "6d2f75a65000bb61096217fe798dfd5591abf622",
+      "size": 3234,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/spaceflight-news.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/todoist.js",
+      "sha": "36b3e4296631c4aff3e6e73f1321df5cf685f891",
+      "size": 3233,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/todoist.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/gdelt.js",
+      "sha": "30b0c2aeb39e3fdb58e0a766a6dfa44807aa7c94",
+      "size": 3229,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/gdelt.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/github.js",
+      "sha": "cb01630ca0ff43ccacf604c840f7ca19d8cdebdd",
+      "size": 3187,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/github.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/musique-video/clients/lyricsovh.js",
+      "sha": "450bd52800e73264802a479d8b30bfeac9c35e4d",
+      "size": 3167,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/musique-video/clients/lyricsovh.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/hackernews.js",
+      "sha": "157d5bf2c0b490ab5bb858db944d07d3fd0c8b13",
+      "size": 3152,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/hackernews.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/datamuse.js",
+      "sha": "46fbe97993579a72f501cd5fa6f966d532c7b8f8",
+      "size": 3147,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/datamuse.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/stackexchange.js",
+      "sha": "5187a85985a648939df0120fd1c4da323f4eea1d",
+      "size": 3142,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/stackexchange.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/index.js",
+      "sha": "28b7dec1e8bf54ec6a3a9e3c243a8334e5416ed4",
+      "size": 3126,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/index.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/sunrise-sunset.js",
+      "sha": "7ae324b110109f7db188eef845bb92ed43901ca8",
+      "size": 3092,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/sunrise-sunset.js"
+    },
+    {
+      "path": "docs/ecosysteme-complet/push-ready-r3r/SPEC-push-r3r.md",
+      "sha": "2dccf6bb381cd77b284c06e319a45e345f6f5ef0",
+      "size": 2987,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme-complet/push-ready-r3r/SPEC-push-r3r.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/ui-avatars.js",
+      "sha": "66e0a00ca4a6a63e50083dd6a0695d95aa9a2527",
+      "size": 2901,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/ui-avatars.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/worldtimeapi.js",
+      "sha": "a5e0421829dd9ca6a40c1dc416a196d7af2c8bbe",
+      "size": 2897,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/worldtimeapi.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/slack.js",
+      "sha": "8d417b3f48a76cb07abd9ecd0b21ba24c69db20b",
+      "size": 2824,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/slack.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/wikipedia.js",
+      "sha": "bbf642ed52e8067e4d9c71d57236de347f532289",
+      "size": 2784,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/wikipedia.js"
+    },
+    {
+      "path": "docs/kit2-bridge/spec-serveur-kit2.md",
+      "sha": "4a2e00436d9810c9ac5654bcafa7a1cc01275fff",
+      "size": 2776,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/kit2-bridge/spec-serveur-kit2.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/gitlab.js",
+      "sha": "e77c1e259e8a0541bdd1fdc87a79d983b90a8359",
+      "size": 2757,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/gitlab.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/social-productivite/clients/trello.js",
+      "sha": "d0d4b41764293785d464e6c5f627a25312679139",
+      "size": 2655,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/social-productivite/clients/trello.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/dummyimage.js",
+      "sha": "bcd80fde26bbdf8d21fbb5940f2cfa39b99670c5",
+      "size": 2488,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/dummyimage.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/placehold.js",
+      "sha": "f8fe3351d7351dc650a6d83e03f43fc43cfa554f",
+      "size": 2485,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/placehold.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/ip-api.js",
+      "sha": "5f31629dc8a6739f6dfc54a9ec83c7326265b088",
+      "size": 2478,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/ip-api.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/dicebear.js",
+      "sha": "0c3f1c8dae0325ed39dd4206033d7cc1526e94bf",
+      "size": 2473,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/dicebear.js"
+    },
+    {
+      "path": "docs/omega-orshot/templates-a-creer.md",
+      "sha": "85fcbeab069231716b989d5543d42b70747a5899",
+      "size": 2276,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-orshot/templates-a-creer.md"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/open-notify.js",
+      "sha": "74f913d470761e80237a313c9b2a78f1ec8182ec",
+      "size": 2166,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/savoir-utilitaires/clients/open-notify.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/images-design/clients/loremflickr.js",
+      "sha": "a6edc683def5d77833257837e5b493ee6c8fe1b8",
+      "size": 2097,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/images-design/clients/loremflickr.js"
+    },
+    {
+      "path": "docs/autogestion-omega-16/ultra-nano/rapports/analyse-quotidienne-omega-2026-12-08.md",
+      "sha": "d885c2e7ddd4119b996abb82ec7fe9ddafa93d38",
+      "size": 1914,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/autogestion-omega-16/ultra-nano/rapports/analyse-quotidienne-omega-2026-12-08.md"
+    },
+    {
+      "path": "docs/ecosysteme-complet/test-global.sh",
+      "sha": "09f2009b1f20a04a1c806c788aa3d03b950596b9",
+      "size": 1897,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/ecosysteme-complet/test-global.sh"
+    },
+    {
+      "path": "docs/omega-canva/patch-autogestion-canva.json",
+      "sha": "c16cf378b61f9953d60f6bfe7b24db7889879f0d",
+      "size": 1771,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-canva/patch-autogestion-canva.json"
+    },
+    {
+      "path": "docs/omega-orshot/patch-autogestion-orshot.json",
+      "sha": "ae795dcb7d97e1923a6ef8d162565a7dba9c40f5",
+      "size": 1714,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-orshot/patch-autogestion-orshot.json"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/tests/test-harness-savoir-utilitaires.js",
+      "sha": "886337cfc7f6723e00129dd29dd3584dfe0bd995",
+      "size": 955,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/tests/test-harness-savoir-utilitaires.js"
+    },
+    {
+      "path": "docs/omega-connecteurs-gratuits/tests/test-harness-images-design.js",
+      "sha": "c880d20ad3c6717939759b917f9996f20c040a79",
+      "size": 938,
+      "kind": "code",
+      "url": "https://thefamecorporation.github.io/omega-ai/docs/omega-connecteurs-gratuits/tests/test-harness-images-design.js"
+    },
+    {
+      "path": "assets/js/site-data.json",
+      "sha": "4136ac9b3ef24b7c2634bdd50b17692b84100063",
+      "size": 930,
+      "kind": "donnees",
+      "url": "https://thefamecorporation.github.io/omega-ai/assets/js/site-data.json"
+    },
+    {
+      "path": "README.md",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "kind": "autre",
+      "url": "https://thefamecorporation.github.io/omega-ai/README.md"
+    }
+  ],
+  "cold": [],
+  "duplicates": [
+    {
+      "sha": "ab542c614ca1bcd2a2ebf739456eb5a8fc8b269e",
+      "size": 17859,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/js/fame-visitors.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/js/fame-visitors.js"
+        },
+        {
+          "site": "XchanGe",
+          "path": "assets/js/fame-visitors.js"
+        },
+        {
+          "site": "Relay",
+          "path": "assets/js/fame-visitors.js"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "assets/js/fame-visitors.js"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "assets/js/fame-visitors.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/js/fame-visitors.js"
+        },
+        {
+          "site": "Fame Software",
+          "path": "assets/js/fame-visitors.js"
+        },
+        {
+          "site": "The Fame Corporation",
+          "path": "assets/js/fame-visitors.js"
+        },
+        {
+          "site": "R3R Production",
+          "path": "assets/js/fame-visitors.js"
+        }
+      ]
+    },
+    {
+      "sha": "b11522abf45160e53d2388b74e1823da33ff91bf",
+      "size": 16615,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/js/fame-version.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/js/fame-version.js"
+        },
+        {
+          "site": "Relay",
+          "path": "assets/js/fame-version.js"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "assets/js/fame-version.js"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "assets/js/fame-version.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/js/fame-version.js"
+        },
+        {
+          "site": "Fame Software",
+          "path": "assets/js/fame-version.js"
+        },
+        {
+          "site": "The Fame Corporation",
+          "path": "assets/js/fame-version.js"
+        },
+        {
+          "site": "R3R Production",
+          "path": "assets/js/fame-version.js"
+        }
+      ]
+    },
+    {
+      "sha": "4c31d92fca1e0c0ee8a33541805329e03eea4287",
+      "size": 14320,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/js/fame-ultra-nano-store.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/js/fame-ultra-nano-store.js"
+        },
+        {
+          "site": "XchanGe",
+          "path": "assets/js/fame-ultra-nano-store.js"
+        },
+        {
+          "site": "Relay",
+          "path": "assets/js/fame-ultra-nano-store.js"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "assets/js/fame-ultra-nano-store.js"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "assets/js/fame-ultra-nano-store.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/js/fame-ultra-nano-store.js"
+        },
+        {
+          "site": "Fame Software",
+          "path": "assets/js/fame-ultra-nano-store.js"
+        },
+        {
+          "site": "The Fame Corporation",
+          "path": "assets/js/fame-ultra-nano-store.js"
+        },
+        {
+          "site": "R3R Production",
+          "path": "assets/js/fame-ultra-nano-store.js"
+        }
+      ]
+    },
+    {
+      "sha": "b0d362d05668dac7112623ce707bd439a1f3a52c",
+      "size": 10850,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/js/fame-assistant-gratuit.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/js/fame-assistant-gratuit.js"
+        },
+        {
+          "site": "OMEGA AI",
+          "path": "assets/js/fame-autogestion/assistants-gratuits.js"
+        },
+        {
+          "site": "XchanGe",
+          "path": "assets/js/fame-assistant-gratuit.js"
+        },
+        {
+          "site": "XchanGe",
+          "path": "assets/js/fame-autogestion/assistants-gratuits.js"
+        },
+        {
+          "site": "Relay",
+          "path": "assets/js/fame-assistant-gratuit.js"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "assets/js/fame-assistant-gratuit.js"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "assets/js/fame-assistant-gratuit.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/js/fame-assistant-gratuit.js"
+        },
+        {
+          "site": "Fame Software",
+          "path": "assets/js/fame-assistant-gratuit.js"
+        },
+        {
+          "site": "The Fame Corporation",
+          "path": "assets/js/fame-assistant-gratuit.js"
+        },
+        {
+          "site": "R3R Production",
+          "path": "assets/js/fame-assistant-gratuit.js"
+        }
+      ]
+    },
+    {
+      "sha": "9a2a5436725c74b20f1d6bab6993b8567956e0fe",
+      "size": 57809,
+      "keep": {
+        "site": "Business Ultimum",
+        "path": "assets/fame-pin.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/fame-pin.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/fame-pin.js"
+        }
+      ]
+    },
+    {
+      "sha": "b1b0e2c34479fd0e8582a639980b7bbaf62ef164",
+      "size": 20361,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/fame-trusted-device.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/fame-trusted-device.js"
+        },
+        {
+          "site": "Relay",
+          "path": "assets/fame-trusted-device.js"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "assets/fame-trusted-device.js"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "assets/fame-trusted-device.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/fame-trusted-device.js"
+        }
+      ]
+    },
+    {
+      "sha": "ea771df2d5912cf838f658eb6d2abfbaf7735e53",
+      "size": 11216,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/js/fame-portails-applications.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/js/fame-portails-applications.js"
+        },
+        {
+          "site": "XchanGe",
+          "path": "assets/js/fame-portails-applications.js"
+        },
+        {
+          "site": "Relay",
+          "path": "assets/js/fame-portails-applications.js"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "assets/js/fame-portails-applications.js"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "assets/js/fame-portails-applications.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/js/fame-portails-applications.js"
+        },
+        {
+          "site": "Fame Software",
+          "path": "assets/js/fame-portails-applications.js"
+        },
+        {
+          "site": "The Fame Corporation",
+          "path": "assets/js/fame-portails-applications.js"
+        },
+        {
+          "site": "R3R Production",
+          "path": "assets/js/fame-portails-applications.js"
+        }
+      ]
+    },
+    {
+      "sha": "affd40fb471d4a032013bc371ae05d4d3c4e3e6d",
+      "size": 9711,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/fame-cache.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/fame-cache.js"
+        },
+        {
+          "site": "XchanGe",
+          "path": "assets/js/fame-cache.js"
+        },
+        {
+          "site": "Relay",
+          "path": "assets/fame-cache.js"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "assets/fame-cache.js"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "assets/fame-cache.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/fame-cache.js"
+        },
+        {
+          "site": "Fame Software",
+          "path": "assets/fame-cache.js"
+        },
+        {
+          "site": "The Fame Corporation",
+          "path": "assets/fame-cache.js"
+        },
+        {
+          "site": "R3R Production",
+          "path": "assets/fame-cache.js"
+        }
+      ]
+    },
+    {
+      "sha": "ef0dd1dd0de32a601b3ad557cafa779e4ca550ad",
+      "size": 11270,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/fame-webauthn.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/fame-webauthn.js"
+        },
+        {
+          "site": "Fame Software",
+          "path": "assets/fame-webauthn.js"
+        },
+        {
+          "site": "The Fame Corporation",
+          "path": "assets/fame-webauthn.js"
+        },
+        {
+          "site": "Steve Fame",
+          "path": "assets/fame-webauthn.js"
+        },
+        {
+          "site": "Chikas",
+          "path": "assets/fame-webauthn.js"
+        },
+        {
+          "site": "F.T.N.",
+          "path": "assets/fame-webauthn.js"
+        }
+      ]
+    },
+    {
+      "sha": "bc941d1bbdc78bb0e41df87fab8b1f0d89b1de22",
+      "size": 10689,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/fame-owner-device.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/fame-owner-device.js"
+        },
+        {
+          "site": "Relay",
+          "path": "assets/fame-owner-device.js"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "assets/fame-owner-device.js"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "assets/fame-owner-device.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/fame-owner-device.js"
+        }
+      ]
+    },
+    {
+      "sha": "3be0a30cf9c08ceb2cf497fcd0c5cfaa2ca13567",
+      "size": 8125,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "docs/session-persistante-owner.md"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "docs/session-persistante-owner.md"
+        },
+        {
+          "site": "Relay",
+          "path": "docs/session-persistante-owner.md"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "docs/session-persistante-owner.md"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "docs/session-persistante-owner.md"
+        },
+        {
+          "site": "WB1",
+          "path": "docs/session-persistante-owner.md"
+        }
+      ]
+    },
+    {
+      "sha": "c9eb641fae3c6708728b07ab3fdb7e600440d185",
+      "size": 4555,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "assets/fame-core.js"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "assets/fame-core.js"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "assets/fame-core.js"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "assets/fame-core.js"
+        },
+        {
+          "site": "WB1",
+          "path": "assets/fame-core.js"
+        },
+        {
+          "site": "Steve Fame",
+          "path": "assets/fame-core.js"
+        },
+        {
+          "site": "Chikas",
+          "path": "assets/fame-core.js"
+        },
+        {
+          "site": "F.T.N.",
+          "path": "assets/fame-core.js"
+        }
+      ]
+    },
+    {
+      "sha": "2a8e2dbefa09d84e5bf10c1e7303e69a02b0ee2d",
+      "size": 25105,
+      "keep": {
+        "site": "OMEGA AI",
+        "path": "assets/js/fame-zip.js"
+      },
+      "remove": [
+        {
+          "site": "XchanGe",
+          "path": "assets/js/fame-zip.js"
+        }
+      ]
+    },
+    {
+      "sha": "7f03a32a01bc99173a09d97a39141fd24aecdab1",
+      "size": 21653,
+      "keep": {
+        "site": "OMEGA AI",
+        "path": "docs/omega-drive/tests/test-omega-zip.js"
+      },
+      "remove": [
+        {
+          "site": "XchanGe",
+          "path": "tests/test-xchange-zip.js"
+        }
+      ]
+    },
+    {
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "keep": {
+        "site": "Bunkers OS Zeta",
+        "path": "README.md"
+      },
+      "remove": [
+        {
+          "site": "OMEGA AI",
+          "path": "README.md"
+        },
+        {
+          "site": "Relay",
+          "path": "README.md"
+        },
+        {
+          "site": "MarketPulse",
+          "path": "README.md"
+        },
+        {
+          "site": "Business Ultimum",
+          "path": "README.md"
+        },
+        {
+          "site": "WB1",
+          "path": "README.md"
+        },
+        {
+          "site": "Fame Software",
+          "path": "README.md"
+        },
+        {
+          "site": "The Fame Corporation",
+          "path": "README.md"
+        },
+        {
+          "site": "R3R Production",
+          "path": "README.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,2 +1,0 @@
-# omegaai
-OMEGA AI clone

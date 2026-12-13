@@ -1,0 +1,2037 @@
+{
+  "version": "1.0",
+  "verifieLe": "2026-12-08",
+  "conducteur": "omega-ai",
+  "totalEntreesRegistres": 103,
+  "totalConnecteursUniques": 97,
+  "niveaux": {
+    "0": "Rien à faire — sans compte, sans clé, sans OAuth, navigateur OK",
+    "1": "Rien côté compte — contrainte technique (backend, User-Agent, CORS, HTTP)",
+    "2": "Compte gratuit + clé/jeton gratuit (clé côté serveur uniquement)",
+    "3": "Bloqué / payant — décision de Steve requise"
+  },
+  "parNiveau": [
+    {
+      "niveau": 0,
+      "label": "Rien à faire — sans compte, sans clé, sans OAuth, navigateur OK",
+      "total": 50
+    },
+    {
+      "niveau": 1,
+      "label": "Rien côté compte — contrainte technique (backend, User-Agent, CORS, HTTP)",
+      "total": 17
+    },
+    {
+      "niveau": 2,
+      "label": "Compte gratuit + clé/jeton gratuit (clé côté serveur uniquement)",
+      "total": 22
+    },
+    {
+      "niveau": 3,
+      "label": "Bloqué / payant — décision de Steve requise",
+      "total": 8
+    }
+  ],
+  "parSiteSpecialiste": {
+    "r3rproduction": [
+      "artic",
+      "cleveland",
+      "itunes",
+      "pollinations",
+      "smk",
+      "met",
+      "musicbrainz",
+      "cloudflare-workers-ai",
+      "jamendo",
+      "unsplash"
+    ],
+    "xchange": [
+      "bluesky",
+      "dailymotion",
+      "dicebear",
+      "lemmy",
+      "picsum",
+      "loremflickr",
+      "mastodon",
+      "mymemory",
+      "peertube",
+      "ui-avatars",
+      "audius",
+      "coverr",
+      "pixabay",
+      "reddit",
+      "pexels",
+      "x-twitter"
+    ],
+    "bunkers-os-zeta": [
+      "crossref",
+      "devto",
+      "dictionnaire",
+      "hacker-news",
+      "archive",
+      "internet-archive",
+      "nasa",
+      "open-library",
+      "openalex",
+      "rest-countries",
+      "rss",
+      "spaceflight-news",
+      "stackexchange",
+      "wikimedia-commons",
+      "wikipedia",
+      "arxiv",
+      "datamuse",
+      "gdelt",
+      "google-books",
+      "ip-api",
+      "open-notify",
+      "nominatim",
+      "wayback"
+    ],
+    "famesoftware": [
+      "dummyimage",
+      "github",
+      "gitlab",
+      "google-fonts",
+      "placehold",
+      "thecolorapi"
+    ],
+    "marketpulse": [
+      "frankfurter",
+      "coingecko"
+    ],
+    "kingcognacbear": [
+      "listenbrainz"
+    ],
+    "elpadredelacornus": [
+      "lyricsovh",
+      "piped"
+    ],
+    "business-ultimum": [
+      "nager-date",
+      "open-meteo",
+      "worldtimeapi",
+      "sunrise-sunset",
+      "airtable",
+      "asana",
+      "notion",
+      "todoist",
+      "trello",
+      "google-agenda"
+    ],
+    "relay": [
+      "open-trivia-db",
+      "openverse",
+      "publication-organique",
+      "radiobrowser",
+      "themealdb",
+      "tvmaze",
+      "nombres",
+      "discord",
+      "freesound",
+      "giphy",
+      "matrix",
+      "nostr",
+      "slack",
+      "telegram",
+      "meta-graph",
+      "signal",
+      "threads",
+      "whatsapp-cloud"
+    ],
+    "thefamecorporation": [
+      "vam"
+    ],
+    "famestyle": [
+      "deezer",
+      "musixmatch"
+    ],
+    "ftn": [
+      "discogs",
+      "youtube"
+    ],
+    "stevefame": [
+      "theaudiodb",
+      "spotify"
+    ],
+    "chikas": [
+      "genius",
+      "lastfm"
+    ]
+  },
+  "connecteurs": [
+    {
+      "id": "artic",
+      "nom": "Art Institute of Chicago",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/artic.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune. En-tête AIC-User-Agent suggéré (nom du projet + contact).",
+      "limites": "60 requêtes/minute par IP. Données CC0, sauf le champ description (CC BY 4.0).",
+      "apporte": "Œuvres d’art (CC0) + images IIIF — visuels artistiques pour pochettes et design.",
+      "bloque": "Filtrez is_public_domain : toutes les images ne sont pas libres. Le champ description est CC BY 4.0.",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Rien à faire côté compte : utilisez clients/artic.js et réglez userAgent avec le nom du projet."
+    },
+    {
+      "id": "bluesky",
+      "nom": "Bluesky / AT Protocol",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/bluesky.js",
+      "source": "social-productivite",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Aucune pour les lectures publiques (public.api.bsky.app). Écrire / fil d'accueil / recherche : compte + mot de passe d'application.",
+      "limites": "Aucune limite « requêtes/mois » publiée ; respecter les 429. Publication : 300 caractères max.",
+      "apporte": "À OMEGA AI : veille sur les comptes et fils publics Bluesky, sans clé, sans révision d'app.",
+      "bloque": "Fil d'accueil, recherche de posts (403 sans auth sur l'AppView publique), likes, publication : auth requise.",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à créer pour lire. Pour publier : compte Bluesky gratuit + mot de passe d'application (Réglages > Mots de passe d'application)."
+    },
+    {
+      "id": "cleveland",
+      "nom": "Cleveland Museum of Art",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/cleveland.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Aucune",
+      "limites": "Aucune limite publiée. Recherche plafonnée à 1 000 résultats. Images CC0 seulement si share_license_status = CC0.",
+      "apporte": "Œuvres d’art CC0 + liens d’images directs (web/print) — visuels artistiques pour pochettes et design.",
+      "bloque": "CORS navigateur NON confirmé — préférez l’appel CÔTÉ SERVEUR. Ne jamais charger les fichiers _full.tif (~500 Mo).",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Rien à faire côté compte : utilisez clients/cleveland.js CÔTÉ SERVEUR (CORS navigateur non confirmé)."
+    },
+    {
+      "id": "crossref",
+      "nom": "Crossref",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/crossref.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune clé. Polite pool (plus rapide, plus fiable) avec un courriel en paramètre mailto + User-Agent identifiant — optionnel, côté serveur.",
+      "limites": "50 req/s en pool public ; polite pool plus rapide avec mailto. 150M+ travaux. Résumés parfois absents (métadonnées DOI seulement).",
+      "apporte": "Recherche d’articles scientifiques par mots-clés, fiche par DOI (titre, auteurs, revue, citations, éditeur).",
+      "bloque": "Pas de texte intégral ; pas de résumés systématiques ; DOI Crossref seulement.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur. Courriel de contact optionnel (serveur Kit1) pour le polite pool."
+    },
+    {
+      "id": "dailymotion",
+      "nom": "Dailymotion",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/dailymotion.js",
+      "source": "musique-video",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune pour les lectures publiques. OAuth 2.0 seulement pour mise en ligne / données utilisateur.",
+      "limites": "Environ 100 requêtes / 10 secondes par IP en anonyme. Toujours préciser fields= (sinon 4 champs seulement). total plafonné à 1 000.",
+      "apporte": "Recherche vidéo et métadonnées (vues, durée, vignettes, URL d’intégration) sans clé Google ni quota journalier.",
+      "bloque": "Mise en ligne et données utilisateur = OAuth. Sans fields=, presque rien n’est renvoyé.",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à faire : appeler directement https://api.dailymotion.com/videos?search={q}&fields=id,title,duration&limit=10."
+    },
+    {
+      "id": "devto",
+      "nom": "DEV.to (Forem)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/devto.js",
+      "source": "social-productivite",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune pour la lecture publique. Écriture : clé api-key gratuite.",
+      "limites": "~10 req/s par IP (docs) ; rafales de ~6 appels rapides → 429 avec Retry-After: 1 s.",
+      "apporte": "À OMEGA AI : veille développeurs / IA, articles, commentaires, profils publics.",
+      "bloque": "Publier / lire ses brouillons et stats : clé api-key requise (serveur seulement, pas de CORS).",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien à créer pour lire. Pour publier : clé gratuite sur dev.to/settings/extensions."
+    },
+    {
+      "id": "dicebear",
+      "nom": "DiceBear",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/dicebear.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune — tout est dans l’URL",
+      "limites": "API hébergée gratuite pour usage NON commercial ; débit limité par seconde (chiffre non publié).",
+      "apporte": "Avatars illustrés déterministes (même seed = même avatar), dizaines de styles, pour les profils XchanGe.",
+      "bloque": "Usage commercial de l’API hébergée interdit : une app commerciale doit s’auto-héberger (bibliothèques libres).",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à faire pour un usage non commercial : construisez l’URL avec clients/dicebear.js (buildUrl). Pour un usage commercial : auto-hébergez les bibliothèques DiceBear."
+    },
+    {
+      "id": "dictionnaire",
+      "nom": "Dictionnaire (Free Dictionary API + Wiktionary)",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/dictionnaire.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Free Dictionary API : 450 req / 5 min par IP (code source officiel ; certaines sources indiquent 1 000/h — retenir 450/5 min). Anglais seulement (autres langues = 404 → repli Wiktionary). Données Wiktionary CC BY-SA 3.0.",
+      "apporte": "Définitions anglaises (phonétique, audio, exemples, synonymes, antonymes) + définitions Wiktionary multilingues en repli.",
+      "bloque": "Free Dictionary API : anglais seulement, mot introuvable = 404 ; Wiktionary : texte brut d’introduction seulement.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur."
+    },
+    {
+      "id": "dummyimage",
+      "nom": "DummyImage",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/dummyimage.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune — tout est dans l’URL",
+      "limites": "Aucune limite publiée (usage raisonnable). PNG/JPG/GIF.",
+      "apporte": "Images de remplacement unies (couleur + texte) pour les maquettes et les tests visuels.",
+      "bloque": "Photos : images unies seulement, pas de photos, pas de recherche.",
+      "siteSpecialiste": "famesoftware",
+      "activation": "Rien à faire : construisez l’URL avec clients/dummyimage.js (buildUrl) et mettez-la dans un <img src>."
+    },
+    {
+      "id": "frankfurter",
+      "nom": "Frankfurter",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/frankfurter.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Aucun quota journalier ou mensuel ; limitation anti-abus non chiffrée — mettre en cache (les taux ne changent qu’1 fois par jour ouvré, ~16 h CET). Taux de RÉFÉRENCE BCE, ~30 devises, historique depuis 1999. Pas de temps réel, pas de trading.",
+      "apporte": "Taux du jour, conversion de montants, liste des devises, historique par période — idéal pour afficher des prix en devise du visiteur.",
+      "bloque": "Taux de référence quotidiens seulement (pas d’intraday, pas de prix de transaction) ; devises BCE seulement.",
+      "siteSpecialiste": "marketpulse",
+      "activation": "Rien. Appel direct navigateur."
+    },
+    {
+      "id": "github",
+      "nom": "GitHub REST API publique",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/github.js",
+      "source": "social-productivite",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune pour la lecture publique. Avec personal access token : 5 000 req/h.",
+      "limites": "Sans clé : 60 req/h par IP. Avec token : 5 000 req/h. GITHUB_TOKEN (Actions) : 1 000 req/h par dépôt. Search API : limite distincte, plus basse.",
+      "apporte": "À OMEGA AI : suivre les 16 dépôts de l'écosystème (commits, issues, versions), alimenter le registre des 300 connecteurs.",
+      "bloque": "Écrire (push, issues, PR) : token requis. Dépôts privés : token requis.",
+      "siteSpecialiste": "famesoftware",
+      "activation": "Rien à créer pour lire les dépôts publics. Pour 5 000 req/h : personal access token gratuit sur github.com/settings/tokens."
+    },
+    {
+      "id": "gitlab",
+      "nom": "GitLab API v4 publique",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/gitlab.js",
+      "source": "social-productivite",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune pour les projets publics. Avec token : 5 000 req/h (compte Free).",
+      "limites": "Depuis le 19 oct. 2026 : sans auth, 60 req/h par IP sur GitLab.com (429 ensuite). Avec token Free : 5 000 req/h.",
+      "apporte": "À OMEGA AI : miroir de GitHub pour les projets hébergés sur GitLab, même lecture publique.",
+      "bloque": "Écrire : token requis. 60 req/h sans token — prévoir un token gratuit dès qu'on dépasse.",
+      "siteSpecialiste": "famesoftware",
+      "activation": "Rien à créer pour lire. Pour dépasser 60 req/h : compte gratuit + personal access token."
+    },
+    {
+      "id": "google-fonts",
+      "nom": "Google Fonts (CSS2)",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/google-fonts.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune pour le CSS2 (l’API Developer du catalogue exige une clé Google Cloud — non couverte ici)",
+      "limites": "Aucune limite publiée pour le CSS2. Polices libres (SIL OFL / Apache selon la famille).",
+      "apporte": "Typographie libre pour les sites, les pochettes et les posts (feuille de style à coller, ou CSS récupéré côté serveur).",
+      "bloque": "Pas de liste du catalogue sans clé : ce client construit l’URL à partir de noms de familles connus.",
+      "siteSpecialiste": "famesoftware",
+      "activation": "Rien à faire : utilisez clients/google-fonts.js (buildCssUrl, linkTag) et collez le <link> dans la page."
+    },
+    {
+      "id": "hacker-news",
+      "nom": "Hacker News",
+      "categories": [
+        "savoir-utilitaires",
+        "social-productivite"
+      ],
+      "fichier": "clients/hacker-news.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Aucune limite officielle publiée. Rester raisonnable (~1 req/s). /topstories.json = jusqu’à 500 ID, puis 1 appel /item/{id}.json par article : limiter à 10-30 et mettre en cache. Recherche plein texte via Algolia : 10 000 req/h/IP.",
+      "apporte": "Actualités tech en temps réel (top, nouveautés, meilleures, Ask/Show), recherche plein texte, profils.",
+      "bloque": "Pas de recherche dans l’API officielle (Algolia seulement) ; pas de texte complet des articles ; 1 appel par article.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur.",
+      "sources": [
+        "savoir-utilitaires",
+        "social-productivite"
+      ]
+    },
+    {
+      "id": "archive",
+      "nom": "Internet Archive",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/archive.js",
+      "source": "musique-video",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune pour les lectures. Clés IA-S3 seulement pour les mises en ligne.",
+      "limites": "Aucun chiffre publié ; usage raisonnable, User-Agent descriptif recommandé, 429 possible sur requêtes lourdes. 40 à 124 M d’items.",
+      "apporte": "Concerts live, disques 78 tours, films du domaine public, archives : le fonds gratuit le plus profond, avec fichiers téléchargeables.",
+      "bloque": "Licence par item (à lire dans les métadonnées). Pas de mise en ligne sans compte + clés IA-S3.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien à faire : appeler directement https://archive.org/advancedsearch.php?q={q}&output=json (output=json obligatoire, sinon page HTML)."
+    },
+    {
+      "id": "internet-archive",
+      "nom": "Internet Archive",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/internet-archive.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune. User-Agent poli recommandé.",
+      "limites": "Aucune limite officielle — soyez poli (environ 1 requête/seconde). rows : 100 maximum utile.",
+      "apporte": "Films, audios, textes et images d’archive (souvent domaine public) — clips d’archive, samples, visuels rétro.",
+      "bloque": "Licence variable par élément : vérifiez avant usage commercial. Qualité d’archive variable.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien à faire côté compte : utilisez clients/internet-archive.js et réglez userAgent avec un vrai contact côté serveur."
+    },
+    {
+      "id": "itunes",
+      "nom": "iTunes Search API",
+      "categories": [
+        "musique-video",
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/itunes.js",
+      "source": "musique-video",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune — ni clé, ni compte, ni inscription.",
+      "limites": "Environ 20 appels/minute par IP (doc Apple). limit 1 à 200 par appel. Extraits audio 30 s + pochettes.",
+      "apporte": "Recherche titres/albums/artistes/clips + extraits 30 s + pochettes + liens Apple Music, sans rien installer.",
+      "bloque": "Lecture complète impossible (extraits 30 s seulement). Métadonnées à utiliser pour promouvoir le contenu du Store. Usage commercial restreint.",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Rien à faire : appeler directement https://itunes.apple.com/search.",
+      "sources": [
+        "musique-video",
+        "savoir-utilitaires"
+      ]
+    },
+    {
+      "id": "lemmy",
+      "nom": "Lemmy (fédéré, type Reddit libre)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/lemmy.js",
+      "source": "social-productivite",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune pour la lecture publique. Voter / publier : compte + JWT sur l'instance.",
+      "limites": "Limites publiées par chaque instance dans /site ; lemmy.world : 50 posts max par appel (limit=100 = erreur).",
+      "apporte": "À OMEGA AI : l'alternative libre à Reddit — discussions et communautés lisibles sans clé, là où Reddit a fermé.",
+      "bloque": "Voter / publier / s'abonner : compte sur l'instance requis. Instances privées : login requis même pour lire.",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à créer. Choisir une instance publique (défaut : lemmy.world)."
+    },
+    {
+      "id": "listenbrainz",
+      "nom": "ListenBrainz",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/listenbrainz.js",
+      "source": "musique-video",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune pour les lectures publiques. Jeton utilisateur gratuit seulement pour soumettre des écoutes.",
+      "limites": "1 appel/seconde maximum par client + User-Agent sensé. Ne pas paginer tout l’historique d’un utilisateur (utiliser l’export).",
+      "apporte": "Statistiques d’écoute publiques (top artistes/titres, titre en cours, total) sans clé — le remplaçant gratuit de Last.fm, lié aux MBID MusicBrainz.",
+      "bloque": "Soumission d’écoutes = jeton utilisateur. Certains endpoints (popularité...) renvoient 401 sans jeton.",
+      "siteSpecialiste": "kingcognacbear",
+      "activation": "Rien à faire : appeler directement https://api.listenbrainz.org/1/stats/sitewide/artists?count=10. Optionnel (scrobbling) : compte gratuit ListenBrainz -> jeton dans les paramètres -> en-tête Authorization: Token <jeton>."
+    },
+    {
+      "id": "picsum",
+      "nom": "Lorem Picsum",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/picsum.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune",
+      "limites": "Aucune limite publiée (usage raisonnable). Catalogue /v2/list : 30 par page par défaut.",
+      "apporte": "Vraies photos de remplacement (aléatoires, par id ou par seed) pour illustrer un post ou une maquette sans chercher.",
+      "bloque": "Pas de recherche par mot-clé : photos aléatoires seulement.",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à faire : utilisez clients/picsum.js (imageUrl, listImages) directement dans le navigateur."
+    },
+    {
+      "id": "loremflickr",
+      "nom": "LoremFlickr",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/loremflickr.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-mais-instable",
+      "navigateur": true,
+      "auth": "Aucune — tout est dans l’URL",
+      "limites": "Aucune limite publiée. Fiabilité douteuse (voir « bloque »).",
+      "apporte": "Vraies photos par mot-clé (Flickr) pour une maquette, sans compte ni clé.",
+      "bloque": "Fiabilité douteuse : HTTP 200 le 21 août 2026, HTTP 500 (corps vide) le 5 nov. 2026 — RETESTER avant usage, repli : Picsum. Prototype seulement : photos Flickr sous licences individuelles, vérifiez chaque licence avant publication.",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à faire côté compte ; MAIS retestez l’URL (ex. https://loremflickr.com/320/240/dog) avant de l’utiliser — service instable."
+    },
+    {
+      "id": "lyricsovh",
+      "nom": "Lyrics.ovh",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/lyricsovh.js",
+      "source": "musique-video",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune — ni clé, ni compte.",
+      "limites": "Aucune limite publiée, aucun quota. Hôte communautaire fragile (sans SLA) : timeouts / 500 possibles — toujours prévoir un repli.",
+      "apporte": "Paroles INTÉGRALES (texte brut) par artiste + titre — ce que Genius refuse de donner via son API.",
+      "bloque": "Service bénévole sans SLA (pannes possibles). Paroles protégées par le droit d’auteur : usage personnel/démo ; pour un usage public/commercial, passer par Musixmatch (licencié).",
+      "siteSpecialiste": "elpadredelacornus",
+      "activation": "Rien à faire : appeler directement https://api.lyrics.ovh/v1/{artiste}/{titre}."
+    },
+    {
+      "id": "mastodon",
+      "nom": "Mastodon (fédéré)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/mastodon.js",
+      "source": "social-productivite",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Aucune pour les lectures publiques. Publier / fil d'accueil : OAuth (application + compte sur l'instance).",
+      "limites": "Défaut par instance : 300 req / 5 min, par compte ET par IP (chaque instance peut changer les chiffres — lire X-RateLimit-*). Médias : 30 envois / 30 min. Pas de CORS sur la plupart des instances : appeler depuis le serveur.",
+      "apporte": "À OMEGA AI : veille sociale fédérée, tendances, timelines publiques par instance — sans clé.",
+      "bloque": "Publier, fil d'accueil, recherche plein texte : OAuth requis. Pas de recherche globale (une instance à la fois).",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à créer pour lire. Choisir une instance (défaut : mastodon.social). Pour publier : compte + application sur l'instance."
+    },
+    {
+      "id": "mymemory",
+      "nom": "MyMemory",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/mymemory.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune clé, aucun compte. Courriel valide optionnel (paramètre de, sans inscription) = quota x10.",
+      "limites": "Anonyme : 5 000 caractères / jour par IP ; avec courriel : 50 000 / jour. 500 octets max par requête (découper). Quota épuisé = HTTP 200 avec responseStatus ≠ 200 (détecté par le client).",
+      "apporte": "Traduction FR ↔ EN (et 100+ paires), avec alternatives classées par qualité — moteur de l’auto-traduction XchanGe.",
+      "bloque": "Quota journalier faible en anonyme ; 500 octets par requête ; qualité variable (mémoire de traduction + machine).",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien. Appel direct navigateur. Courriel optionnel (serveur Kit1) pour passer de 5 000 à 50 000 caractères/jour."
+    },
+    {
+      "id": "nager-date",
+      "nom": "Nager.Date",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/nager-date.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Aucune limite publiée (usage équitable ; mettre en cache — données annuelles). 100+ pays, années ~1900-2099.",
+      "apporte": "Jours fériés par pays et année (nom local + anglais, férié national ou régional), prochains fériés, test « aujourd’hui est-il férié ? ».",
+      "bloque": "Jours fériés seulement (pas de vacances scolaires ni d’événements) ; fériés régionaux mélangés aux nationaux (filtrer sur global).",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "Rien. Appel direct navigateur."
+    },
+    {
+      "id": "nasa",
+      "nom": "NASA Image and Video Library",
+      "categories": [
+        "images-design",
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/nasa.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune (hôte distinct de api.nasa.gov, qui lui exige une clé)",
+      "limites": "Aucune limite publiée (usage raisonnable).",
+      "apporte": "Photos, vidéos et audios de la NASA (espace, missions, histoire) — visuels spectaculaires pour posts et pochettes.",
+      "bloque": "Thématique NASA/espace seulement. Insignes et logos NASA restreints.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien à faire : utilisez clients/nasa.js (search, getAsset) directement dans le navigateur.",
+      "sources": [
+        "images-design",
+        "savoir-utilitaires"
+      ]
+    },
+    {
+      "id": "open-library",
+      "nom": "Open Library",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/open-library.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "1 req/s sans User-Agent identifiant, 3 req/s avec User-Agent (nom de l’appli + contact). Ne pas utiliser comme backend de service tiers à fort trafic ; mettre en cache ; pas de téléchargement en masse via l’API.",
+      "apporte": "Recherche de livres (titre, auteur, sujet), fiche par ISBN, fiche d’œuvre, couvertures.",
+      "bloque": "Métadonnées parfois minces (Google Books complète) ; pas d’emprunt ni d’écriture sans OAuth.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur."
+    },
+    {
+      "id": "open-trivia-db",
+      "nom": "Open Trivia DB",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/open-trivia-db.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth). Jeton de session optionnel (gratuit, sans compte) pour éviter les répétitions.",
+      "limites": "1 requête / 5 s par IP (HTTP 429 + response_code 5 sinon). Maximum 50 questions par appel. Données CC BY-SA 4.0 (attribution requise).",
+      "apporte": "Questions de quiz (24 catégories, 3 difficultés, choix multiples ou vrai/faux), réponses décodées, jetons de session anti-répétition.",
+      "bloque": "1 appel / 5 s seulement — prévoir le cache ; questions en anglais majoritairement.",
+      "siteSpecialiste": "relay",
+      "activation": "Rien. Appel direct navigateur."
+    },
+    {
+      "id": "open-meteo",
+      "nom": "Open-Meteo",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/open-meteo.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Usage non commercial gratuit, ~10 000 req/jour (usage équitable). Données CC BY 4.0 (crédit requis). Prévisions 16 jours max.",
+      "apporte": "Météo actuelle + 16 jours, géocodage de lieux, codes WMO traduits en français.",
+      "bloque": "Usage commercial = abonnement payant ; pas de données historiques fines sans autre endpoint.",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "Rien. Appel direct navigateur."
+    },
+    {
+      "id": "openalex",
+      "nom": "OpenAlex",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/openalex.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune clé obligatoire. Polite pool avec courriel (mailto, optionnel). Clé gratuite (compte OpenAlex) : limites plus hautes + pagination par curseur au-delà de la 1re page.",
+      "limites": "100 000 req/jour, 10 req/s (docs officielles). Note : une source tierce (déc. 2026) signale un budget journalier compté en dollars pour les appels sans clé — à surveiller ; en cas de 429 persistant, créer la clé gratuite.",
+      "apporte": "Recherche de 250M+ travaux scientifiques (titre, auteurs, année, revue, citations, libre accès), fiches par ID/DOI, recherche d’auteurs.",
+      "bloque": "Résumés en index inversé (non reconstitués ici) ; pagination par curseur au-delà de la 1re page = clé gratuite requise.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur. Courriel optionnel (polite pool) ; clé gratuite optionnelle (pagination curseur)."
+    },
+    {
+      "id": "openverse",
+      "nom": "Openverse",
+      "categories": [
+        "musique-video",
+        "images-design"
+      ],
+      "fichier": "clients/openverse.js",
+      "source": "musique-video",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune en anonyme. Inscription gratuite (OAuth2) optionnelle pour des limites plus élevées.",
+      "limites": "Anonyme : 20 requêtes/min + 200 requêtes/jour, page_size max 20. Au-delà : 429. 5,2 M audios + images Creative Commons / domaine public, licence + attribution par résultat.",
+      "apporte": "Images et audios libres de droits (Jamendo, Freesound, Flickr, NASA...) avec licence et texte d’attribution, prêts à réutiliser.",
+      "bloque": "200 recherches/jour en anonyme : mettre en cache. Respecter la licence de chaque résultat.",
+      "siteSpecialiste": "relay",
+      "activation": "Rien à faire : appeler directement https://api.openverse.org/v1/audio/ ou /v1/images/. Optionnel (limites plus élevées) : inscription gratuite sur api.openverse.org, POST /v1/auth_tokens/register/, vérifier l’e-mail.",
+      "sources": [
+        "musique-video",
+        "images-design"
+      ]
+    },
+    {
+      "id": "peertube",
+      "nom": "PeerTube / SepiaSearch",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/peertube.js",
+      "source": "musique-video",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune pour les lectures publiques. OAuth2 par instance seulement pour un compte.",
+      "limites": "Aucune limite chiffrée publiée. Pagination start/count (max 100). Vidéos de milliers d’instances fédérées, licences indiquées.",
+      "apporte": "Recherche vidéo fédérée libre (PeerTube) : alternative décentralisée à YouTube, sans clé ni quota.",
+      "bloque": "Catalogue plus petit que YouTube. Mise en ligne / compte = OAuth2 par instance.",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à faire : appeler directement https://sepiasearch.org/api/v1/search/videos?search={q}&count=10."
+    },
+    {
+      "id": "placehold",
+      "nom": "Placehold.co",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/placehold.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune — tout est dans l’URL",
+      "limites": "Aucune limite publiée (usage raisonnable). Réponse SVG par défaut.",
+      "apporte": "Images de remplacement unies (couleur + texte) pour les maquettes et les fiches en attente de vrais visuels.",
+      "bloque": "Photos : images unies seulement, pas de photos, pas de recherche.",
+      "siteSpecialiste": "famesoftware",
+      "activation": "Rien à faire : construisez l’URL avec clients/placehold.js (buildUrl) et mettez-la dans un <img src>."
+    },
+    {
+      "id": "pollinations",
+      "nom": "Pollinations (Classic API)",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/pollinations.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune en anonyme (Classic API). La nouvelle API gen.pollinations.ai exige une clé.",
+      "limites": "Anonyme (par IP) : 1 image à la fois, au moins 45 s entre deux appels ; au-delà : HTTP 402 + Retry-After. JPEG, max 768×768, petit logo Pollinations en coin, résultats mis en cache publiquement. Service « best effort ».",
+      "apporte": "Génération d’images par IA sans compte ni clé : pochettes, visuels, illustrations de posts.",
+      "bloque": "Rythme très lent en gratuit (45 s entre deux images) — pas de génération en série. Logo Pollinations en coin + images en cache public (même URL = même image pour tout le monde). Un seul modèle en Classic ; la génération réelle reste à brancher côté serveur (Kit1).",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Rien à faire en anonyme : utilisez clients/pollinations.js (buildImageUrl, generate) et respectez 45 s entre deux appels. Pour retirer le logo / lever la limite : créez une clé gratuite sur enter.pollinations.ai (côté serveur, Kit1)."
+    },
+    {
+      "id": "publication-organique",
+      "nom": "Publication organique (via Muse)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/publication-organique.js",
+      "source": "social-productivite",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Aucune nouvelle : réutilise les connecteurs Muse déjà connectés (facebook_cli, instagram, threads).",
+      "limites": "Instagram : légende 2 200 caractères max, 30 hashtags max, 20 mentions max. Organique seulement (décision de Steve, 6 déc. 2026 : aucune pub Meta payante).",
+      "apporte": "À OMEGA AI : préparer des publications organiques valides (Facebook, Instagram, Threads) sans recréer d'app Meta.",
+      "bloque": "Ce module NE POSTE RIEN directement. Publication directe via Meta Graph API = app + App Review (voir entrée meta-graph, niveau 6).",
+      "siteSpecialiste": "relay",
+      "activation": "Rien à créer. Le module prépare et valide le brouillon ; la publication passe par Muse, avec validation de Steve."
+    },
+    {
+      "id": "radiobrowser",
+      "nom": "Radio Browser",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/radiobrowser.js",
+      "source": "musique-video",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune — ni clé, ni compte. User-Agent descriptif demandé.",
+      "limites": "Aucune limite chiffrée publiée ; usage raisonnable + User-Agent. ~52 000 stations, flux directs jouables (url_resolved).",
+      "apporte": "Annuaire mondial de radios internet avec flux directs jouables dans <audio> : une radio intégrée sans clé.",
+      "bloque": "Données communautaires : certains flux peuvent être périmés (filtrer hidebroken=true). Pas de User-Agent = contact impossible en cas d’abus.",
+      "siteSpecialiste": "relay",
+      "activation": "Rien à faire : appeler directement https://de1.api.radio-browser.info/json/stations/search?name={q}&limit=10. Si de1 tombe : choisir un miroir via https://all.api.radio-browser.info/json/servers."
+    },
+    {
+      "id": "rest-countries",
+      "nom": "REST Countries",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/rest-countries.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Aucune limite publiée. /all exige un filtre ?fields= (imposé par le client). Le service n’envoie pas toujours les en-têtes CORS : prévoir le backend ou le cache local.",
+      "apporte": "Fiches pays (noms, capitales, population, superficie, langues, monnaies, drapeaux), listes par région, 250 pays en un appel.",
+      "bloque": "CORS parfois absent (navigateur) ; données communautaires, fiabilité variable.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur (mettre en cache) ; backend recommandé si CORS bloque."
+    },
+    {
+      "id": "rss",
+      "nom": "RSS / Atom générique",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/rss.js",
+      "source": "social-productivite",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune.",
+      "limites": "Aucun quota d'API — seule limite : celle du site qui publie le flux. Espacer les lectures (15-60 min), respecter robots.txt.",
+      "apporte": "À OMEGA AI : veille sur n'importe quel blog / média / communiqué, sans compte. Alimente les brouillons et les annonces.",
+      "bloque": "Pas de recherche plein texte ; pas d'historique au-delà du flux ; certains flux tronquent le contenu.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Copier l'URL du flux (blog, média, communiqué). Rien d'autre."
+    },
+    {
+      "id": "smk",
+      "nom": "SMK (National Gallery of Denmark)",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/smk.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune",
+      "limites": "Aucune limite publiée. rows : 10 par défaut, 2 000 maximum.",
+      "apporte": "Œuvres de la galerie nationale du Danemark (souvent domaine public) + images IIIF — visuels artistiques pour pochettes et design.",
+      "bloque": "`found` compte les notices, pas les œuvres du type cherché (recherche plein texte large). Vérifiez public_domain par œuvre.",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Rien à faire : utilisez clients/smk.js (searchArtworks) directement dans le navigateur."
+    },
+    {
+      "id": "spaceflight-news",
+      "nom": "Spaceflight News",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/spaceflight-news.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Aucune limite publiée. Projet communautaire sur dons : mettre en cache, usage raisonnable. 36 000+ articles.",
+      "apporte": "Derniers articles, blogues et rapports spatiaux (NASA, ESA, SpaceX…), recherche plein texte, pagination.",
+      "bloque": "Niche spatiale seulement ; pas de texte intégral (résumé + lien).",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur."
+    },
+    {
+      "id": "stackexchange",
+      "nom": "Stack Exchange (Stack Overflow)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/stackexchange.js",
+      "source": "social-productivite",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Aucune pour la lecture. Clé gratuite (stackapps.com, sans OAuth) : 10 000 req/jour au lieu de 300.",
+      "limites": "Sans clé : 300 req/jour par IP. Avec clé gratuite : 10 000 req/jour. Respecter le champ « backoff » ; >30 req/s = bannissement temporaire. Contenu CC BY-SA.",
+      "apporte": "À OMEGA AI : réponses techniques vérifiées (code, erreurs, outils) pour aider au développement des 16 sites.",
+      "bloque": "Écrire (poser une question, voter) : OAuth requis. 300 req/jour sans clé — petit volume seulement.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien à créer pour lire (300 req/jour). Pour 10 000/jour : clé gratuite sur stackapps.com."
+    },
+    {
+      "id": "thecolorapi",
+      "nom": "The Color API",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/thecolorapi.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune",
+      "limites": "Aucune limite publiée (usage raisonnable). Service communautaire, disponibilité « best effort » : mettez en cache.",
+      "apporte": "Noms de couleurs, conversions (hex/RGB/HSL/CMYK…) et palettes harmonieuses pour le design des sites et des pochettes.",
+      "bloque": "Couleurs seulement : aucune génération d’image.",
+      "siteSpecialiste": "famesoftware",
+      "activation": "Rien à faire : utilisez clients/thecolorapi.js (identify, scheme) directement dans le navigateur."
+    },
+    {
+      "id": "met",
+      "nom": "The Met",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/met.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune",
+      "limites": "80 requêtes/seconde (doc officielle). La recherche renvoie des IDs seulement (objectIDs, null si rien) : une requête /objects/{id} par œuvre.",
+      "apporte": "Œuvres d’art du Met en domaine public (CC0), haute résolution — visuels artistiques pour pochettes et design.",
+      "bloque": "Ancien endpoint /v1/search DÉPRÉCIÉ (retrait prévu 1er oct. 2026) — ce client utilise v1.1. Seules les œuvres du domaine public ont une image libre.",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Rien à faire : utilisez clients/met.js (searchObjects) directement dans le navigateur."
+    },
+    {
+      "id": "themealdb",
+      "nom": "TheMealDB",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/themealdb.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucun compte. Clé publique de test « 1 » dans le chemin (partagée, pas personnelle). Clé de supporter (Patreon) pour l’usage commercial et les fins complètes.",
+      "limites": "Aucune limite publiée pour la clé de test ; clé partagée = peut être limitée sans prévenir. Recherche sans résultat = HTTP 200 avec {\"meals\":null} (géré par le client).",
+      "apporte": "Recettes complètes (ingrédients mesurés, instructions, photo, vidéo), recherche, hasard, filtres par catégorie/cuisine/ingrédient.",
+      "bloque": "Clé de test partagée (fiabilité non garantie) ; usage commercial = clé de supporter ; pas de filtre multi-ingrédient avec la clé de test.",
+      "siteSpecialiste": "relay",
+      "activation": "Rien. Appel direct navigateur (clé publique de test « 1 » déjà dans le chemin, partagée, sans compte)."
+    },
+    {
+      "id": "tvmaze",
+      "nom": "TVMaze",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/tvmaze.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Au moins 20 requêtes / 10 s par IP (HTTP 429 au-delà). Réponses en cache 60 min côté serveur. Données CC BY-SA (crédit + lien requis).",
+      "apporte": "Recherche de séries, fiches (genres, statut, note, image), épisodes, grille de diffusion par pays et date.",
+      "bloque": "Séries TV seulement (pas de films) ; pas de streaming ni de bandes-annonces.",
+      "siteSpecialiste": "relay",
+      "activation": "Rien. Appel direct navigateur."
+    },
+    {
+      "id": "ui-avatars",
+      "nom": "UI Avatars",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/ui-avatars.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune — tout est dans l’URL",
+      "limites": "Aucune limite annoncée (no limiting, no login). Taille 16 à 512 px, SVG ou PNG.",
+      "apporte": "Avatars avec initiales pour les profils sans photo (comptes XchanGe, auteurs de posts).",
+      "bloque": "Initiales seulement : pas de visage, pas de photo réelle.",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à faire : construisez l’URL avec clients/ui-avatars.js (buildUrl) et mettez-la dans un <img src>."
+    },
+    {
+      "id": "vam",
+      "nom": "V&A (Victoria and Albert Museum)",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/vam.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune",
+      "limites": "1 requête/seconde, 3 000 requêtes/jour ; page_size max 100. Ne pas mettre en cache plus de 4 semaines.",
+      "apporte": "Objets de musée (1,4 M+) + images IIIF — visuels pour la vitrine du groupe.",
+      "bloque": "Usage NON commercial et éducatif seulement (pas CC0) — donc PAS pour les pochettes vendues. Crédit « © Victoria and Albert Museum, London » requis.",
+      "siteSpecialiste": "thefamecorporation",
+      "activation": "Rien à faire : utilisez clients/vam.js (searchObjects) directement dans le navigateur, en respectant 1 req/s."
+    },
+    {
+      "id": "wikimedia-commons",
+      "nom": "Wikimedia Commons",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/wikimedia-commons.js",
+      "source": "images-design",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": true,
+      "auth": "Aucune clé. `origin=*` obligatoire (CORS). User-Agent avec contact demandé (Api-User-Agent).",
+      "limites": "Aucune limite dure publiée pour la lecture ; requêtes en série, environ 1/s, soyez poli.",
+      "apporte": "Images, vidéos et audios libres (Wikipédia) avec licence et auteur par fichier — visuels documentaires, clips d’archive.",
+      "bloque": "Licence variable par fichier : lisez LicenseShortName + Artist avant chaque usage.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien à faire côté compte : utilisez clients/wikimedia-commons.js et réglez userAgent avec un vrai contact (ex. « OMEGA-AI-Fame-Software/1.0 (contact@…) ») côté serveur."
+    },
+    {
+      "id": "wikipedia",
+      "nom": "Wikipédia + Wikidata SPARQL",
+      "categories": [
+        "savoir-utilitaires",
+        "social-productivite"
+      ],
+      "fichier": "clients/wikipedia.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune clé. User-Agent descriptif exigé (sinon 403 / 10 req/min) ; avec User-Agent conforme : ~200 req/min. Le navigateur ne peut pas définir User-Agent : le backend (Kit1) l’ajoute.",
+      "limites": "REST : ~200 req/min avec User-Agent conforme, 10 req/min sans. SPARQL (WDQS) : 60 s max par requête, 5 requêtes parallèles max par IP. Contenu CC BY-SA 4.0, données Wikidata CC0.",
+      "apporte": "Résumés d’articles FR/EN, recherche plein texte, article au hasard, requêtes SPARQL structurées (faits, dates, entités Q...). Déjà utilisé comme moteur par OMEGA AI — ce client est le connecteur propre, sans refaire le travail existant.",
+      "bloque": "Pas de texte intégral long (résumé seulement, sauf Action API parse) ; SPARQL lent sur grosses requêtes ; User-Agent navigateur limité.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur (limite anonyme acceptée) ; backend recommandé pour le User-Agent complet.",
+      "sources": [
+        "savoir-utilitaires",
+        "social-productivite"
+      ]
+    },
+    {
+      "id": "worldtimeapi",
+      "nom": "WorldTimeAPI",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/worldtimeapi.js",
+      "source": "savoir-utilitaires",
+      "niveau": 0,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "1 requête / seconde. Fuseaux IANA uniquement (villes → fuseau à résoudre avant).",
+      "apporte": "Heure actuelle par fuseau (décalage UTC, heure d’été, semaine, jour de l’année), liste des fuseaux, heure selon l’IP.",
+      "bloque": "Pas de conversion entre deux fuseaux en un appel (2 appels à comparer) ; pas de fuseau par nom de ville direct.",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "Rien. Appel direct navigateur."
+    },
+    {
+      "id": "arxiv",
+      "nom": "arXiv",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/arxiv.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Au plus 1 requête / 3 s, une seule connexion à la fois (le client applique 3,1 s). Tranches de max 2 000, plafond 30 000 par requête. Réponse en Atom XML (pas de JSON). Métadonnées CC0.",
+      "apporte": "Recherche de prépublications (titre, auteur, résumé, catégorie, date), fiche par ID arXiv, avec résumés complets.",
+      "bloque": "XML seulement (analyse minimale incluse) ; 1 req/3 s ; prépublications seulement (pas de revues à comité de lecture).",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur possible ; backend recommandé (file d’attente 3 s + cache + analyse Atom)."
+    },
+    {
+      "id": "audius",
+      "nom": "Audius",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/audius.js",
+      "source": "musique-video",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune clé. Paramètre app_name = une chaîne inventée (ex. « OMEGA-AI »), pas une inscription. Clé gratuite optionnelle : 10 req/s, 500 000 req/mois.",
+      "limites": "Aucune limite publiée sans clé. Avec clé gratuite : 10 req/s, 500 000 req/mois. SEUL connecteur qui diffuse des titres ENTIERS (pas 30 s).",
+      "apporte": "Catalogue décentralisé avec STREAMING INTÉGRAL des titres (is_streamable) + tendances + playlists : le seul vrai lecteur complet gratuit.",
+      "bloque": "Catalogue indépendant (pas les majors). Mise en ligne / compte = clé + autorisation utilisateur.",
+      "siteSpecialiste": "xchange",
+      "activation": "Rien à inscrire : ajouter app_name=OMEGA-AI à chaque appel sur https://api.audius.co/v1/tracks/trending. Optionnel : récupérer la liste des nœuds sains via GET https://api.audius.co."
+    },
+    {
+      "id": "coingecko",
+      "nom": "CoinGecko",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/coingecko.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Sans clé : mode public. Clé démo gratuite : en-tête x-cg-demo-api-key, côté serveur uniquement (jamais dans l’URL ni en dur).",
+      "limites": "Sans clé : ~5 appels / minute par IP partagée (429 au 6e appel) — tests seulement, PAS de production. Clé démo gratuite : 100 appels/min + 10 000 crédits/mois. Historique gratuit limité aux 365 derniers jours.",
+      "apporte": "Prix crypto en direct (BTC, ETH…), capitalisation, volume 24 h, variation 24 h, en USD/CAD/EUR.",
+      "bloque": "Sans clé inutilisable en production (5/min partagés) ; pas de temps réel tick par tick en gratuit ; attribution requise en commercial.",
+      "siteSpecialiste": "marketpulse",
+      "activation": "Rien pour tester (sans clé). Clé démo gratuite recommandée en production (compte CoinGecko, sans carte, en-tête serveur Kit1)."
+    },
+    {
+      "id": "datamuse",
+      "nom": "Datamuse",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/datamuse.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune jusqu’au 31 déc. 2026. Dès le 1er janv. 2027 : clé API gratuite exigée à chaque requête (même plafond).",
+      "limites": "100 000 req/jour sans clé (puis par clé gratuite dès 2027). Anglais surtout (espagnol limité). Listes de mots, pas de définitions complètes.",
+      "apporte": "Synonymes, antonymes, mots associés, rimes (parfaites/approchées), mots qui sonnent pareil, autocomplétion — utile pour écrire (paroles, publications).",
+      "bloque": "Principalement anglais ; clé gratuite obligatoire dès le 1er janv. 2027 (à prévoir).",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien jusqu’au 31 déc. 2026. Clé gratuite à demander avant le 1er janv. 2027 (compte Datamuse)."
+    },
+    {
+      "id": "deezer",
+      "nom": "Deezer (API publique)",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/deezer.js",
+      "source": "musique-video",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": false,
+      "auth": "Aucune clé pour les données publiques. OAuth seulement pour les données d’un utilisateur.",
+      "limites": "~50 requêtes / 5 secondes par IP. Dépassement : HTTP 200 avec error code 4. Extraits MP3 30 s + pochettes jusqu’à 1000 px + BPM + ISRC.",
+      "apporte": "Catalogue de 90 M+ titres avec extraits 30 s, BPM, ISRC, contributeurs, pochettes HD : la recherche la plus riche sans clé.",
+      "bloque": "Pas de CORS (backend requis). Lecture complète impossible (extraits 30 s, restriction légale). Données utilisateur = OAuth.",
+      "siteSpecialiste": "famestyle",
+      "activation": "Rien à inscrire : appeler https://api.deezer.com/search?q={q}. OBLIGATOIRE : passer par le backend Kit1 (ou JSONP &output=jsonp) car api.deezer.com n’envoie PAS d’en-tête CORS — fetch direct navigateur bloqué."
+    },
+    {
+      "id": "discogs",
+      "nom": "Discogs",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/discogs.js",
+      "source": "musique-video",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": false,
+      "auth": "Lecture par ID : AUCUNE clé. Recherche : personal access token GRATUIT (Settings -> Developers -> Generate Token). User-Agent descriptif OBLIGATOIRE (donc backend).",
+      "limites": "~25 requêtes/min SANS jeton, 60 req/min AVEC jeton (en-têtes X-Discogs-Ratelimit-*). 429 si dépassé.",
+      "apporte": "La plus profonde base de sorties physiques (vinyles, pressings, crédits, prix du marché) : discographies et pochettes de pressings.",
+      "bloque": "Recherche sans jeton = 401. Modélise des sorties, pas des enregistrements (pas d’ISRC, pas de MBID).",
+      "siteSpecialiste": "ftn",
+      "activation": "Lecture par ID : rien à faire (backend pour le User-Agent). Recherche : créer un compte Discogs gratuit -> Settings -> Developers -> Generate Token -> en-tête Authorization: Discogs token=<jeton>."
+    },
+    {
+      "id": "gdelt",
+      "nom": "GDELT DOC 2.0",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/gdelt.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Au plus 1 requête / 5 s (le client applique 5,1 s). Au-delà : 429 ou texte brut. maxrecords 1-250 (défaut 75). ~3 derniers mois d’articles, mise à jour toutes les 15 min. Métadonnées seulement (pas de texte).",
+      "apporte": "Recherche d’articles dans la presse de 100+ pays, 65+ langues, avec filtres (langue, pays source, domaine, thème, ton).",
+      "bloque": "Métadonnées seulement (titre + lien, pas de texte) ; qualité des sources variable ; limitation stricte à 1 req/5 s.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur possible ; backend recommandé (file d’attente 5 s + cache, et repli si 429)."
+    },
+    {
+      "id": "google-books",
+      "nom": "Google Books",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/google-books.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Clé optionnelle, passée en option serveur (jamais en dur). Sans clé : quota IP partagé. Avec clé gratuite : quota par projet.",
+      "limites": "Sans clé : ~1 000 req/jour par IP partagée (429 fréquents sur IP mutualisée). Avec clé gratuite : 1 000 req / 100 s par utilisateur, défaut 1 000 000 req/jour (à confirmer dans la console).",
+      "apporte": "Recherche de 40M+ volumes (titre, auteur, ISBN, sujet), fiches riches (description, pages, catégories, couvertures, aperçu).",
+      "bloque": "Sans clé, quota IP partagé vite épuisé ; pas de texte intégral libre ; clé = compte Google Cloud à créer.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien pour tester. Clé gratuite recommandée en production (console Google Cloud, API Books activée, sans carte)."
+    },
+    {
+      "id": "ip-api",
+      "nom": "ip-api.com",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/ip-api.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune clé sur le plan gratuit. Plan Pro = clé payante (non retenue ici).",
+      "limites": "45 requêtes / minute par IP (dépassement répété = bannissement 1 h) ; 15 req/min pour les lots. Usage NON COMMERCIAL sur le gratuit. HTTP seulement en gratuit.",
+      "apporte": "Géolocalisation d’une IP ou d’un domaine (pays, région, ville, coordonnées, fuseau, FAI, ASN) — utile au Bouclier pour situer un lien suspect.",
+      "bloque": "HTTP seulement en gratuit (backend obligatoire) ; non commercial seulement ; HTTPS = Pro payant.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Backend obligatoire (Kit1) : le plan gratuit ne répond qu’en HTTP (403 en HTTPS, pas de CORS utile). Aucun compte, aucune clé. HTTPS + commercial = plan Pro payant."
+    },
+    {
+      "id": "musicbrainz",
+      "nom": "MusicBrainz",
+      "categories": [
+        "musique-video",
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/musicbrainz.js",
+      "source": "musique-video",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": false,
+      "auth": "Aucune clé, aucun compte. User-Agent DESCRIPTIF OBLIGATOIRE (sinon blocage) — donc appel côté serveur (le navigateur ne peut pas définir User-Agent).",
+      "limites": "STRICT : 1 appel/seconde maximum, sinon 503 puis BLOCAGE DE L’IP. Le client bloque l’appel trop rapide.",
+      "apporte": "Identité canonique de la musique (MBID) : déduplique artistes/titres/albums et relie Cover Art Archive, ListenBrainz, TheAudioDB.",
+      "bloque": "1 req/s strict (8 min pour 500 titres : utiliser les endpoints browse + inc). Écriture = OAuth. Navigateur direct déconseillé (User-Agent).",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Rien à inscrire : appeler https://musicbrainz.org/ws/2/ avec fmt=json. OBLIGATOIRE : passer par le backend Kit1 (ou un proxy) pour envoyer le User-Agent « OMEGA-AI/1.0 (contact Fame Software) ».",
+      "sources": [
+        "musique-video",
+        "savoir-utilitaires"
+      ]
+    },
+    {
+      "id": "nombres",
+      "nom": "Numbers API",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/nombres.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Aucune limite publiée (usage équitable). HTTP seulement : une page HTTPS ne peut pas l’appeler directement (contenu mixte bloqué).",
+      "apporte": "Faits trivia, mathématiques, historiques (année) et de date, en une phrase — parfait pour une publication du jour.",
+      "bloque": "HTTP seulement (backend obligatoire) ; anglais seulement ; faits parfois anecdotiques.",
+      "siteSpecialiste": "relay",
+      "activation": "Backend obligatoire (Kit1) : le service ne répond qu’en HTTP (pas de HTTPS, pas de CORS). Aucun compte, aucune clé."
+    },
+    {
+      "id": "open-notify",
+      "nom": "Open Notify (ISS)",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/open-notify.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Aucune limite publiée ; position recalculée 1 fois/s — interroger au plus toutes les 5 s. HTTP seulement : page HTTPS bloquée. Projet communautaire, disponibilité sans garantie.",
+      "apporte": "Position de l’ISS en direct (latitude, longitude) et liste des personnes dans l’espace (ISS + Tiangong).",
+      "bloque": "HTTP seulement (backend obligatoire) ; 2 données seulement (position + équipage) ; fiabilité de projet communautaire.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Backend obligatoire (Kit1) : le service ne répond qu’en HTTP (pas de HTTPS). Aucun compte, aucune clé."
+    },
+    {
+      "id": "nominatim",
+      "nom": "OpenStreetMap Nominatim",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/nominatim.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune clé. User-Agent ou Referer identifiant l’application — OBLIGATOIRE (le navigateur ne peut pas définir User-Agent).",
+      "limites": "Maximum absolu : 1 requête / seconde, tous utilisateurs confondus (le client applique 1,1 s + cache mémoire). Pas d’autocomplétion (1 requête par frappe interdite), pas de masse. Scripts planifiés : 4 req/min. Violation = 429/403 puis blocage IP. Données ODbL (attribution requise).",
+      "apporte": "Géocodage (adresse → coordonnées) et géocodage inverse (coordonnées → adresse détaillée), dans le monde entier.",
+      "bloque": "Backend obligatoire ; 1 req/s pour tout l’écosystème ; pas d’autocomplétion ; pas de masse.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Backend obligatoire (Kit1) : User-Agent/Referer identifiant imposé + 1 req/s + cache. Aucun compte, aucune clé."
+    },
+    {
+      "id": "piped",
+      "nom": "Piped",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/piped.js",
+      "source": "musique-video",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune pour les lectures publiques. Jeton d’instance optionnel pour les flux privés.",
+      "limites": "Aucune limite chiffrée publiée, aucun quota Google. FIABILITÉ : instances parfois hors ligne ou bloquées par Google — toujours prévoir un repli (API YouTube officielle).",
+      "apporte": "Recherche et métadonnées YouTube SANS clé Google et SANS quota de 10 000 unités/jour (via extraction NewPipe).",
+      "bloque": "Instances instables (blocages Google). Ne pas en faire la seule source YouTube : repli = API YouTube officielle.",
+      "siteSpecialiste": "elpadredelacornus",
+      "activation": "Rien à faire : appeler https://pipedapi.kavin.rocks/search?q={q}&filter=videos. Si l’instance tombe : choisir une autre instance publique (liste sur piped.video) — le client accepte baseUrl."
+    },
+    {
+      "id": "sunrise-sunset",
+      "nom": "Sunrise-Sunset",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/sunrise-sunset.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth). Attribution requise (lien vers sunrise-sunset.org).",
+      "limites": "Aucune limite chiffrée publiée (usage raisonnable). Horaires en UTC par défaut : formatted=0 (ISO 8601) + conversion locale, ou tzid. v1 supportée indéfiniment ; v2 disponible (fuseau local auto, heures dorées).",
+      "apporte": "Lever/coucher du soleil, midi solaire, durée du jour, crépuscules (civil, nautique, astronomique) pour des coordonnées et une date.",
+      "bloque": "UTC par défaut (conversion locale à faire) ; CORS non confirmé ; attribution obligatoire.",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "Rien. Appel direct navigateur possible ; backend recommandé si CORS bloque (non confirmé)."
+    },
+    {
+      "id": "theaudiodb",
+      "nom": "TheAudioDB",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/theaudiodb.js",
+      "source": "musique-video",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": true,
+      "auth": "Aucune inscription : clé de test PUBLIQUE « 123 » écrite dans l’URL. (L’ancienne clé « 2 » renvoie 404.) Clé privée : Patreon 8 $/mois.",
+      "limites": "30 requêtes/minute sur la clé gratuite (429 ensuite). Clé partagée par tout le monde : bridée par IP en pratique. Certaines méthodes réduites (top 10 -> 1 titre). Recherche par MBID = Premium.",
+      "apporte": "Bios d’artistes, pochettes, fanart, bannières, logos, discographies, clips : l’enrichissement visuel des fiches artistes.",
+      "bloque": "Clé partagée = limites imprévisibles sous charge. MBID lookup et v2 = Premium (8 $/mois).",
+      "siteSpecialiste": "stevefame",
+      "activation": "Rien à inscrire : appeler https://www.theaudiodb.com/api/v1/json/123/search.php?s={artiste}."
+    },
+    {
+      "id": "wayback",
+      "nom": "Wayback Machine",
+      "categories": [
+        "savoir-utilitaires"
+      ],
+      "fichier": "clients/wayback.js",
+      "source": "savoir-utilitaires",
+      "niveau": 1,
+      "gratuit": true,
+      "statut": "pret-local",
+      "navigateur": false,
+      "auth": "Aucune (sans clé, sans compte, sans OAuth).",
+      "limites": "Aucune clé. Politesse demandée : 1-2 req/s ; CDX renvoie 429 en cas d’abus. 800+ milliards de pages depuis 1996.",
+      "apporte": "Capture archivée la plus proche d’une URL et d’une date ; liste complète des captures (CDX) pour vérifier un lien mort ou une ancienne version.",
+      "bloque": "Couverture inégale (sites populaires très capturés, autres rarement) ; pages JavaScript mal archivées ; CDX strict sur l’abus.",
+      "siteSpecialiste": "bunkers-os-zeta",
+      "activation": "Rien. Appel direct navigateur possible ; backend recommandé (cache + politesse 1-2 req/s sur CDX)."
+    },
+    {
+      "id": "airtable",
+      "nom": "Airtable Web API",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/airtable.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Token personnel (Bearer, scopes + base).",
+      "limites": "Plan Free : 1 000 appels API / MOIS par workspace (après une seule grâce de 30 jours, blocage jusqu'au 1er du mois). Débit : 5 req/s par base, 50 req/s par utilisateur. 10 enregistrements max par écriture. LE PLUS PETIT quota du lot — petits volumes seulement.",
+      "apporte": "À OMEGA AI : tenir de petites bases de données (suivis, listes) quand 1 000 appels/mois suffisent.",
+      "bloque": "1 000 appels/mois : OMEGA AI peut l'épuiser en quelques jours s'il interroge souvent. Préférer Notion/Trello pour les volumes.",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "Compte Airtable gratuit. Builder hub → Personal access tokens → Create token (scopes data.records:read/write) + ajouter la base. Coller le token en option token (jamais en dur)."
+    },
+    {
+      "id": "asana",
+      "nom": "Asana REST API v1",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/asana.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Token personnel (PAT, Bearer).",
+      "limites": "API sur tous les plans, Free compris. Par token, fenêtres d'1 min : 150 req/min (domaine Free), 1 500 (domaine payant) ; recherche 60 req/min. 429 avec Retry-After.",
+      "apporte": "À OMEGA AI : gérer tâches et projets d'équipe, avec plus de structure que Todoist.",
+      "bloque": "Certains objets premium renvoient une erreur sur un workspace Free. OAuth pour les apps multi-utilisateurs.",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "Compte Asana gratuit (Personal, 15 utilisateurs). app.asana.com/0/my-apps → New Access Token → copier. Coller le token en option token (jamais en dur)."
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "nom": "Cloudflare Workers AI (FLUX)",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/cloudflare-workers-ai.js",
+      "source": "images-design",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Compte Cloudflare gratuit + Account ID + API Token (permission Workers AI) en en-tête Bearer — serveur uniquement",
+      "limites": "10 000 Neurons/jour (reset 00:00 UTC) : environ 173 images FLUX 1024×1024 à 4 steps/jour (104 à 8 steps). Sur le plan gratuit, les appels échouent une fois le quota épuisé (aucun débit). Prompt max 2 048 caractères, steps max 8.",
+      "apporte": "Génération d’images IA de qualité (FLUX.1-schnell) avec un vrai quota quotidien gratuit — pochettes en série (jusqu’à ~173/jour).",
+      "bloque": "Compte Cloudflare + token indispensables (plus compliqué que Pollinations). Le format de sortie (PNG) est celui observé dans les retours d’usage — vérifiez-le au premier appel réel.",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Créez un compte gratuit sur dash.cloudflare.com (aucune carte bancaire). Dans le tableau de bord : Workers AI → Use REST API → copiez l’Account ID. Créez un token « Workers AI » (Create a Workers AI API Token) et copiez-le. Stockez Account ID + token en variables d’environnement côté serveur (CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN) — jamais en dur, jamais en front. Kit1 branche le client côté serveur."
+    },
+    {
+      "id": "coverr",
+      "nom": "Coverr",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/coverr.js",
+      "source": "images-design",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Clé API gratuite en en-tête `x-api-key` (serveur uniquement — URLs signées liées à la clé)",
+      "limites": "Clé Démo : 50 appels/heure (doc). Production : 2 000 appels/heure. ⚠️ À confirmer : la page d’accueil mentionne aussi « 1 000 appels gratuits par mois ».",
+      "apporte": "Vidéos stock gratuites (HD/4K) — fonds vidéo, clips, posts.",
+      "bloque": "Clé Démo = vidéos GRATUITES seulement (is_premium:false) ; crédit Coverr requis sur la clé Démo. Appeler PATCH /videos/:id/stats/downloads quand un utilisateur télécharge.",
+      "siteSpecialiste": "xchange",
+      "activation": "Créez un compte gratuit sur coverr.co et demandez une clé API Démo (coverr.co/developers). Stockez-la en variable d’environnement côté serveur (COVERR_API_KEY) — jamais en dur, jamais en front. Kit1 branche le client côté serveur. Re-vérifiez la limite (50/h ou 1 000/mois) au premier appel."
+    },
+    {
+      "id": "discord",
+      "nom": "Discord (webhook entrant)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/discord.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "URL de webhook (le secret). Pas de bot, pas d'OAuth.",
+      "limites": "Contenu 2 000 caractères max. Un webhook = un canal. Envoi seulement.",
+      "apporte": "À OMEGA AI : envoyer alertes et résumés dans un canal Discord de l'équipe, sans héberger de bot.",
+      "bloque": "Aucune lecture, aucune réaction, aucune commande, aucun DM. L'URL fuitée = n'importe qui peut poster (et supprimer le webhook).",
+      "siteSpecialiste": "relay",
+      "activation": "Compte Discord gratuit. Serveur Discord → Paramètres > Intégrations > Webhooks > Nouveau webhook → Copier l'URL. Coller l'URL en option webhookUrl (jamais en dur)."
+    },
+    {
+      "id": "freesound",
+      "nom": "Freesound",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/freesound.js",
+      "source": "musique-video",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": false,
+      "auth": "Compte Freesound gratuit -> credential sur freesound.org/apiv2/apply -> clé gratuite en paramètre token. OAuth2 seulement pour la qualité originale / l’écriture.",
+      "limites": "60 requêtes/min et 2 000 requêtes/jour (standards). Téléchargements/écriture : 30/min et 500/jour. 429 si dépassé.",
+      "apporte": "Millions d’effets sonores, samples et ambiances CC (avec analyse audio et recherche par similarité) pour habiller les vidéos.",
+      "bloque": "Qualité originale = OAuth2. Licence par son (attribution selon le son). Non commercial par défaut.",
+      "siteSpecialiste": "relay",
+      "activation": "Créer un compte Freesound gratuit. Demander une credential sur freesound.org/apiv2/apply. Copier la clé côté serveur (elle doit rester secrète)."
+    },
+    {
+      "id": "genius",
+      "nom": "Genius",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/genius.js",
+      "source": "musique-video",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": false,
+      "auth": "Compte Genius gratuit + Client Access Token gratuit (genius.com/api-clients -> New API Client -> Generate Access Token). En-tête Authorization: Bearer.",
+      "limites": "Aucune limite de débit publiée trouvée au 8 déc. 2026 : rester raisonnable, surveiller les 429.",
+      "apporte": "Métadonnées de titres + annotations communautaires ligne par ligne + URL de la page paroles : le savoir autour des paroles.",
+      "bloque": "L’API NE RENVOIE PAS le texte des paroles (restrictions légales) — seulement les métadonnées et l’URL de la page. Pour le texte : Lyrics.ovh (démo) ou Musixmatch (licencié).",
+      "siteSpecialiste": "chikas",
+      "activation": "Créer un compte Genius gratuit. Aller sur genius.com/api-clients -> New API Client -> Generate Access Token. Copier le jeton côté serveur (jamais dans le navigateur)."
+    },
+    {
+      "id": "giphy",
+      "nom": "GIPHY",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/giphy.js",
+      "source": "images-design",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Clé gratuite en paramètre `api_key` de l’URL (serveur uniquement)",
+      "limites": "Clé Bêta gratuite : 100 appels/heure ; limit : défaut 25, max 50. Clé Production : sur demande (revue de l’application).",
+      "apporte": "GIFs et stickers animés pour les publications organiques et les posts.",
+      "bloque": "Attribution GIPHY requise ; chargez les GIFs depuis les serveurs GIPHY (ne les stockez pas).",
+      "siteSpecialiste": "relay",
+      "activation": "Créez un compte gratuit sur developers.giphy.com et créez une application : la clé Bêta est immédiate. Stockez-la en variable d’environnement côté serveur (GIPHY_API_KEY) — jamais en dur, jamais en front. Kit1 branche le client côté serveur. Pour plus de 100/h : demandez une clé Production dans le tableau de bord."
+    },
+    {
+      "id": "jamendo",
+      "nom": "Jamendo",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/jamendo.js",
+      "source": "musique-video",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": false,
+      "auth": "Compte développeur gratuit (devportal.jamendo.com) -> client_id gratuit, en paramètre client_id. OAuth2 seulement pour les actions compte.",
+      "limites": "Jusqu’à 35 000 requêtes/mois (applications NON COMMERCIALES). Pas de mise en cache ni d’accès hors ligne. Crédit artiste + Jamendo obligatoire.",
+      "apporte": "~500 000 titres indépendants sous Creative Commons, en STREAMING INTÉGRAL + téléchargement (si autorisé) : bandes-son libres pour les vidéos du label.",
+      "bloque": "Non commercial seulement (sinon devis licensing@jamendo.com). Licence à lire titre par titre. Pas de cache hors ligne.",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Créer un compte développeur gratuit sur devportal.jamendo.com. Créer une application -> copier le client_id côté serveur. Appeler https://api.jamendo.com/v3.0/tracks/?client_id=...&format=json."
+    },
+    {
+      "id": "matrix",
+      "nom": "Matrix (Client-Server API)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/matrix.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Compte gratuit sur un homeserver + login (access_token). Salons publics lisibles sans auth.",
+      "limites": "Protocole ouvert, gratuit, sans clé centrale. Aucune limite publiée ici : chaque homeserver fixe les siennes. Messages chiffrés : ce client ne gère que le texte clair.",
+      "apporte": "À OMEGA AI : messagerie ouverte et fédérée, salons publics lisibles sans compte.",
+      "bloque": "Accès invité (guest) désactivé sur matrix.org. Chiffrement de bout en bout non géré par ce client.",
+      "siteSpecialiste": "relay",
+      "activation": "Créer un compte gratuit sur un homeserver (ex. matrix.org) ou utiliser son propre serveur. POST /_matrix/client/v3/login → access_token. Coller le token en option accessToken (jamais en dur)."
+    },
+    {
+      "id": "musixmatch",
+      "nom": "Musixmatch",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/musixmatch.js",
+      "source": "musique-video",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": false,
+      "auth": "Compte développeur gratuit (developer.musixmatch.com) -> clé API générée instantanément, en paramètre apikey. Clé côté serveur uniquement.",
+      "limites": "2 000 appels/jour. Plan gratuit = 30 PREMIERS % de chaque parole seulement (aperçu). Paroles complètes/synchronisées = plans commerciaux licenciés (à partir d’environ 79 $/mois).",
+      "apporte": "La plus grande base de paroles LICENCIÉE au monde (Spotify, Apple Music l’utilisent) : la seule voie légale pour afficher des paroles en production.",
+      "bloque": "Gratuit = 30 % des paroles seulement. Plein texte + usage commercial = plan payant.",
+      "siteSpecialiste": "famestyle",
+      "activation": "Créer un compte gratuit sur developer.musixmatch.com. Copier la clé API du tableau de bord, côté serveur. Appeler https://api.musixmatch.com/ws/1.1/track.search?q_track={titre}&apikey={cle}."
+    },
+    {
+      "id": "nostr",
+      "nom": "Nostr (relais publics, WebSocket)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/nostr.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret-partiel",
+      "navigateur": false,
+      "auth": "Aucun compte, aucune clé API. L'identité est une paire de clés (npub publique / nsec privée).",
+      "limites": "Pas d'API HTTP : WebSocket (wss://) uniquement — ce module construit les messages REQ, il ne se connecte pas. Chaque relais fixe ses règles anti-spam (preuve de travail, Lightning, liste d'accès).",
+      "apporte": "À OMEGA AI : veille sur un réseau social sans entreprise au milieu, sans compte, sans clé.",
+      "bloque": "Publication NON implémentée ici : elle exige une signature Schnorr avec la clé privée — à brancher côté serveur (Kit1), jamais dans le navigateur.",
+      "siteSpecialiste": "relay",
+      "activation": "Aucune inscription. Choisir des relais publics gratuits (défaut : wss://relay.damus.io, wss://nos.lol, wss://relay.primal.net). Pour publier : générer une paire de clés dans un client Nostr (ne JAMAIS mettre la clé privée en code)."
+    },
+    {
+      "id": "notion",
+      "nom": "Notion API",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/notion.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Token d'intégration interne (secret).",
+      "limites": "API incluse dans tous les plans, Free compris. Depuis le 9 sept. 2026 : 180 req/min par connexion (Free/Plus), 600 (Business/Enterprise) ; data source ~3 req/s. 429 avec Retry-After.",
+      "apporte": "À OMEGA AI : lire / créer des pages et des bases (docs, suivis, tableaux) pour l'entreprise.",
+      "bloque": "Workspace Free multi-membres : 1 000 blocs à vie (appliqué via l'API). Ne pas mettre le token côté navigateur.",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "Compte Notion gratuit. notion.so/my-integrations → New integration → copier le secret. Partager la page / base avec l'intégration. Coller le token en option token (jamais en dur)."
+    },
+    {
+      "id": "pixabay",
+      "nom": "Pixabay",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/pixabay.js",
+      "source": "images-design",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Clé gratuite en paramètre `key` de l’URL (visible dans l’URL → serveur uniquement)",
+      "limites": "100 requêtes/minute et 5 000 requêtes/heure par clé (429 au-delà). per_page : 3 à 200 (1-2 = HTTP 400). Max 500 résultats par recherche. Réponses à mettre en cache 24 h. Images limitées à 1 280 px via l’API.",
+      "apporte": "Photos, illustrations, vecteurs + vidéos libres, une seule clé — le couteau suisse images/vidéos pour posts et pochettes.",
+      "bloque": "Clé visible dans l’URL : jamais en front, serveur uniquement (Kit1). Images limitées à 1 280 px via l’API.",
+      "siteSpecialiste": "xchange",
+      "activation": "Créez un compte gratuit sur pixabay.com (aucune carte bancaire). Ouvrez pixabay.com/api/docs en étant connecté : votre clé s’affiche en haut de la page. Stockez-la en variable d’environnement côté serveur (PIXABAY_API_KEY) — jamais en dur, jamais en front. Kit1 branche le client côté serveur (clé en paramètre `key`)."
+    },
+    {
+      "id": "reddit",
+      "nom": "Reddit Data API (OAuth UNIQUEMENT)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/reddit.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret-oauth",
+      "navigateur": false,
+      "auth": "OAuth2 obligatoire (application Reddit + client_id / client_secret).",
+      "limites": "100 req/min par client ID (en-têtes X-Ratelimit-*). ⚠️ Le JSON public SANS auth est FERMÉ depuis le 28 mai 2026 (403 en général) — il n'y a plus de lecture anonyme gratuite. RSS Reddit dégradé (~1 req/min + 429/403).",
+      "apporte": "À OMEGA AI : veille sur les communautés Reddit (musique, marketing, tech) — une fois l'OAuth en place.",
+      "bloque": "Lecture .json anonyme FERMÉE (28 mai 2026). Ne pas promettre « Reddit sans clé » : c'est faux depuis 2026. Alternative sans clé : Lemmy (rang 5).",
+      "siteSpecialiste": "xchange",
+      "activation": "Créer une application sur reddit.com/prefs/apps (compte Reddit gratuit). Échanger client_id/secret contre un bearer token (POST /api/v1/access_token). Appeler oauth.reddit.com avec le token + User-Agent au format <plateforme>:<app>:<version> (par /u/<nom>)."
+    },
+    {
+      "id": "slack",
+      "nom": "Slack (incoming webhook)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/slack.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "URL de webhook (le secret). App Slack à créer, pas d'OAuth à coder.",
+      "limites": "~1 message/s par canal (usage constaté) ; 50 blocs max par message ; 3 000 caractères par section. Réponse 200 + « ok ». Envoi seulement.",
+      "apporte": "À OMEGA AI : envoyer alertes et résumés dans un canal Slack, sans bot à héberger.",
+      "bloque": "Aucune lecture. Un webhook = un canal. L'URL fuitée = n'importe qui peut poster.",
+      "siteSpecialiste": "relay",
+      "activation": "Compte Slack gratuit + workspace. api.slack.com/apps → Create App (From scratch) → activer Incoming Webhooks → Add New Webhook to Workspace → choisir le canal → copier l'URL. Coller l'URL en option webhookUrl (jamais en dur)."
+    },
+    {
+      "id": "spotify",
+      "nom": "Spotify Web API",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/spotify.js",
+      "source": "musique-video",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": false,
+      "auth": "Compte Spotify PREMIUM du propriétaire de l’application + application sur developer.spotify.com (Client ID + Client Secret, secret côté serveur uniquement). Client Credentials = sans connexion utilisateur.",
+      "limites": "API gratuite, aucun quota journalier publié ; débit en fenêtre glissante (~180 req/min selon les guides), 429 + Retry-After. Jeton 1 h. Endpoints RETIRÉS en mode dev (fév. 2026) : nouveautés, top titres d’un artiste, marchés, recherche par lots, profils d’autres utilisateurs, label d’album, abonnés/popularité d’un artiste. Recommandations et audio-features dépréciés (27 nov. 2024).",
+      "apporte": "Catalogue Spotify (100 M+ titres) : recherche, métadonnées publiques, extraits 30 s — la référence d’écoute du label.",
+      "bloque": "Lecture COMPLÈTE = Premium + SDK Spotify (l’API Web ne donne que l’extrait 30 s). Playlists perso / bibliothèque / contrôle de lecture = Authorization Code + PKCE (compte utilisateur). Propriétaire Premium obligatoire, 5 utilisateurs max en dev.",
+      "siteSpecialiste": "stevefame",
+      "activation": "Le compte propriétaire de l’app DOIT avoir Spotify Premium. Créer une app sur developer.spotify.com/dashboard, copier Client ID + Client Secret côté serveur. Mode développement : 5 utilisateurs autorisés maximum (liste blanche). Extended Quota = sur demande (entreprise établie, large base d’utilisateurs)."
+    },
+    {
+      "id": "telegram",
+      "nom": "Telegram Bot API",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/telegram.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Token de bot gratuit (via @BotFather).",
+      "limites": "Gratuit, sans frais par message. ~30 messages/s par bot au total ; ~1 message/s vers un même chat ; 20 messages/min vers un même groupe. 429 avec retry_after. Fichiers : envoi 50 Mo, téléchargement 20 Mo.",
+      "apporte": "À OMEGA AI : envoyer des alertes et répondre aux utilisateurs Telegram ; lire les messages reçus (getUpdates). Canal déjà listé dans les outils propres de Relay.",
+      "bloque": "Un bot ne peut pas écrire à un utilisateur qui ne lui a jamais parlé. Le token fuitée = contrôle total du bot (révoquer via /token chez @BotFather).",
+      "siteSpecialiste": "relay",
+      "activation": "Compte Telegram gratuit. Parler à @BotFather (vérifier la coche bleue) → /newbot → nom + username finissant par « bot » → copier le token. Coller le token en option token (jamais en dur). Aucun bot créé ici."
+    },
+    {
+      "id": "todoist",
+      "nom": "Todoist API v1",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/todoist.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Token personnel (Bearer).",
+      "limites": "Gratuite, sans frais par appel. 1 000 req / 15 min par utilisateur. (API v1 unifiée ; REST v2 + Sync v9 fermées en fév. 2026.)",
+      "apporte": "À OMEGA AI : gérer les tâches de Steve et de l'équipe (créer, lister, fermer).",
+      "bloque": "Le token donne accès à tout le compte — le protéger. OAuth seulement si l'app agit pour d'autres utilisateurs.",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "Compte Todoist gratuit. Réglages > Intégrations > Développeur → copier le token personnel. Coller le token en option token (jamais en dur)."
+    },
+    {
+      "id": "trello",
+      "nom": "Trello REST API",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": "clients/trello.js",
+      "source": "social-productivite",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Clé API (Power-Up) + token utilisateur, en paramètres d'URL.",
+      "limites": "Gratuit, tous plans, sans frais par appel. 300 req / 10 s par clé ; 100 req / 10 s par token ; /1/members : 100 req / 900 s. 429 avec Retry-After.",
+      "apporte": "À OMEGA AI : lire / créer des cartes sur les tableaux de suivi (sorties, tâches, publications).",
+      "bloque": "Le token donne accès à tout le compte Trello de l'utilisateur — le protéger comme un mot de passe. La clé seule ne donne rien.",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "Compte Trello gratuit. trello.com/power-ups/admin → créer un Power-Up → onglet API Key → copier la clé. Générer le token via trello.com/1/authorize?expiration=never&scope=read,write&response_type=token&name=...&key=<CLE>. Coller clé + token en options (jamais en dur)."
+    },
+    {
+      "id": "unsplash",
+      "nom": "Unsplash",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/unsplash.js",
+      "source": "images-design",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "pret",
+      "navigateur": false,
+      "auth": "Access Key en en-tête `Authorization: Client-ID <clé>` + `Accept-Version: v1` (serveur uniquement)",
+      "limites": "Mode DÉMO (nouvelle appli) : 50 requêtes/heure. Après approbation production : 1 000 requêtes/heure (la doc actuelle dit 1 000 ; d’anciennes docs disent 5 000 — voir README). Seules les requêtes JSON comptent ; le chargement des images ne compte pas. per_page max 30.",
+      "apporte": "Photos éditoriales haute qualité — les plus belles photos pour pochettes et visuels.",
+      "bloque": "Hotlink obligatoire (photo.urls) + crédit photographe + Unsplash ; appeler download_location lors d’un téléchargement. Ne pas compiler les images dans un service concurrent ; pas d’entraînement IA sur les photos.",
+      "siteSpecialiste": "r3rproduction",
+      "activation": "Créez un compte gratuit sur unsplash.com, puis une application sur unsplash.com/developers (acceptez les conditions). Copiez l’Access Key (pas la Secret Key). Stockez-la en variable d’environnement côté serveur (UNSPLASH_ACCESS_KEY) — jamais en dur, jamais en front. Kit1 branche le client côté serveur. Pour passer de 50 à 1 000 req/h : demandez l’approbation Production dans le tableau de bord (captures d’écran de l’usage + attribution)."
+    },
+    {
+      "id": "youtube",
+      "nom": "YouTube Data API v3",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/youtube.js",
+      "source": "musique-video",
+      "niveau": 2,
+      "gratuit": true,
+      "statut": "actif",
+      "navigateur": false,
+      "auth": "Compte Google + projet Google Cloud gratuit + clé API gratuite (activer « YouTube Data API v3 », page Identifiants -> créer une clé API). Pas de carte bancaire.",
+      "limites": "10 000 unités/jour par projet (réinitialisé à minuit, heure du Pacifique). search.list : 1 unité/appel MAIS compartiment séparé de 100 appels/jour (depuis le 1er juin 2026 ; avant : 100 unités/appel). videos.list / channels.list / playlistItems.list : 1 unité/appel. Tout appel, même invalide, coûte au moins 1 unité. Plus de quota = audit de conformité YouTube.",
+      "apporte": "Recherche vidéo, détails, chaînes, playlists, statistiques officielles YouTube : la source de référence pour les chiffres vidéo.",
+      "bloque": "Recherche limitée à 100/jour : ne JAMAIS chercher quand on connaît l’ID (extraire l’ID de l’URL, puis videos.list à 1 unité). Données stockées : rafraîchir ou supprimer sous 30 jours. Mise en ligne = OAuth.",
+      "siteSpecialiste": "ftn",
+      "activation": "Créer un projet dans Google Cloud Console. Activer « YouTube Data API v3 » dans la bibliothèque d’API. Créer une clé API (Identifiants) et la garder côté serveur."
+    },
+    {
+      "id": "google-agenda",
+      "nom": "Google Agenda + Google Sheets (OAuth)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": null,
+      "source": "social-productivite",
+      "niveau": 3,
+      "gratuit": true,
+      "statut": "a-verifier",
+      "navigateur": false,
+      "auth": "Compte Google gratuit + OAuth 2.0 (projet Google Cloud, écran de consentement).",
+      "limites": "Non vérifiées le 8 déc. 2026 — ne pas citer de chiffres.",
+      "apporte": "À OMEGA AI (un jour) : agenda de Steve (booking, spectacles, sorties) et tableaux de suivi partagés.",
+      "bloque": "Non vérifié en détail : ne pas coder avant vérification. Les connecteurs Google existent déjà dans Muse (google_calendar, google_sheets) — c'est la voie simple en attendant.",
+      "siteSpecialiste": "business-ultimum",
+      "activation": "À vérifier : projet Google Cloud, API Agenda/Sheets activées, OAuth, refresh token côté serveur (Kit1)."
+    },
+    {
+      "id": "lastfm",
+      "nom": "Last.fm",
+      "categories": [
+        "musique-video"
+      ],
+      "fichier": "clients/lastfm.js",
+      "source": "musique-video",
+      "niveau": 3,
+      "gratuit": false,
+      "statut": "bloque",
+      "navigateur": true,
+      "auth": "Clé API — création désormais réservée aux comptes PRO.",
+      "limites": "Lectures (artist.getInfo, user.getRecentTracks, charts...) = Pro requis. RESTE GRATUIT avec une clé existante : scrobbling seulement (track.scrobble, track.updateNowPlaying).",
+      "apporte": "Historique d’écoute (scrobbles), stats artistes, artistes similaires, tags communautaires — SI Pro payé.",
+      "bloque": "PAYANT depuis le 1er déc. 2026 : nouvelles clés et toutes les lectures exigent Pro (4,99 €/mois). Ne pas construire dessus sans décision de Steve.",
+      "siteSpecialiste": "chikas",
+      "activation": "BLOQUÉ : depuis le 1er déc. 2026, créer une clé exige Last.fm Pro (4,99 €/mois ou 49,99 €/an). Ne pas activer sans décision de Steve. REMPLAÇANT GRATUIT : ListenBrainz (rang 8)."
+    },
+    {
+      "id": "meta-graph",
+      "nom": "Meta Graph API (Facebook + Instagram)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": null,
+      "source": "social-productivite",
+      "niveau": 3,
+      "gratuit": false,
+      "statut": "bloque",
+      "navigateur": false,
+      "auth": "App Meta + OAuth + tokens (Page 60 jours) + App Review pour publier.",
+      "limites": "Lecture possible une fois connecté ; PUBLICATION = App Review obligatoire. Instagram : légende 2 200 caractères, 30 hashtags, 20 mentions.",
+      "apporte": "À OMEGA AI (un jour) : publier directement sur la Page Facebook et Instagram de Steve, sans passer par Muse.",
+      "bloque": "AUJOURD'HUI : ne pas promettre la publication directe. Utiliser publication-organique (rang 11, via Muse, déjà connecté).",
+      "siteSpecialiste": "relay",
+      "activation": "Créer une app Meta (gratuite) + compte Instagram Professionnel lié à une Page Facebook. Demander pages_manage_posts, instagram_content_publish, etc. Passer l'App Review de Meta pour publier (lecture possible avant, publication non)."
+    },
+    {
+      "id": "pexels",
+      "nom": "Pexels",
+      "categories": [
+        "images-design"
+      ],
+      "fichier": "clients/pexels.js",
+      "source": "images-design",
+      "niveau": 3,
+      "gratuit": true,
+      "statut": "bloque-nouvelle-cle",
+      "navigateur": false,
+      "auth": "Clé en en-tête `Authorization: <clé>` (serveur uniquement)",
+      "limites": "Clés EXISTANTES : 200 requêtes/heure et 20 000 requêtes/mois ; illimité gratuit possible si l’appli respecte les conditions. per_page : défaut 15, max 80.",
+      "apporte": "Photos + vidéos libres de droits, même clé — le meilleur rapport photos/vidéos si une clé existe déjà.",
+      "bloque": "⛔ BLOQUÉ : depuis début oct. 2026, Pexels a MIS EN PAUSE l’émission de NOUVELLES clés (« New API key issuance is currently paused »). Sans clé existante, ce connecteur est PRÊT mais INACTIVABLE. Ancien endpoint vidéos https://api.pexels.com/videos/ déprécié — ce client utilise /v1/videos/search.",
+      "siteSpecialiste": "xchange",
+      "activation": "SI Steve possède déjà une clé Pexels : stockez-la en variable d’environnement côté serveur (PEXELS_API_KEY) et Kit1 branche le client. SINON : attendez que Pexels rouvre les inscriptions (vérifiez https://www.pexels.com/api/ régulièrement) — en attendant, utilisez Pixabay (rang 19) qui couvre aussi photos + vidéos."
+    },
+    {
+      "id": "signal",
+      "nom": "Signal",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": null,
+      "source": "social-productivite",
+      "niveau": 3,
+      "gratuit": false,
+      "statut": "bloque",
+      "navigateur": false,
+      "auth": "Aucune API publique officielle.",
+      "limites": "Signal ne publie pas d'API bot / webhook officielle. Les passerelles tierces (signal-cli, etc.) ne sont pas vérifiées ici.",
+      "apporte": "Rien aujourd'hui via une API officielle.",
+      "bloque": "NE PAS promettre Signal. Relay liste déjà SMS / courriels comme canaux — Signal n'en fait pas partie tant qu'aucune voie officielle n'est vérifiée.",
+      "siteSpecialiste": "relay",
+      "activation": "Aucune voie officielle vérifiée le 8 déc. 2026."
+    },
+    {
+      "id": "threads",
+      "nom": "Threads API (Meta)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": null,
+      "source": "social-productivite",
+      "niveau": 3,
+      "gratuit": false,
+      "statut": "bloque",
+      "navigateur": false,
+      "auth": "App Meta + autorisation séparée de FB/IG + App Review.",
+      "limites": "Publication et gestion des réponses via l'API Threads ; révision requise. Limites exactes non vérifiées ici — à re-vérifier avant toute promesse.",
+      "apporte": "À OMEGA AI (un jour) : publier et gérer les réponses Threads directement.",
+      "bloque": "AUJOURD'HUI : ne pas promettre. Utiliser le connecteur Muse threads (déjà connecté) via publication-organique (rang 11).",
+      "siteSpecialiste": "relay",
+      "activation": "Créer une app Meta, autoriser Threads séparément. Passer l'App Review pour publier."
+    },
+    {
+      "id": "whatsapp-cloud",
+      "nom": "WhatsApp Cloud API (Meta)",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": null,
+      "source": "social-productivite",
+      "niveau": 3,
+      "gratuit": false,
+      "statut": "a-verifier",
+      "navigateur": false,
+      "auth": "App Meta + numéro WhatsApp Business + token. Endpoints non vérifiés ici.",
+      "limites": "Non vérifiées le 8 déc. 2026 — ne pas citer de chiffres.",
+      "apporte": "À OMEGA AI (un jour) : écrire aux clients WhatsApp — canal déjà listé dans les outils propres de Relay.",
+      "bloque": "Non vérifié : ne rien promettre, ne pas coder avant vérification des endpoints et des coûts (messages modèles payants au-delà du gratuit).",
+      "siteSpecialiste": "relay",
+      "activation": "À vérifier : app Meta, WhatsApp Business, vérification du numéro, modèles de messages."
+    },
+    {
+      "id": "x-twitter",
+      "nom": "X / Twitter API v2",
+      "categories": [
+        "social-productivite"
+      ],
+      "fichier": null,
+      "source": "social-productivite",
+      "niveau": 3,
+      "gratuit": false,
+      "statut": "payant",
+      "navigateur": false,
+      "auth": "Compte développeur + crédits prépayés. Aucun plan gratuit pour les nouveaux développeurs.",
+      "limites": "Pay-per-use depuis fév. 2026 (Basic migré après le 1er juin 2026) : lecture 0,005 $/post, création 0,015 $/post (0,20 $ avec lien) ; plafond 3 M de lectures/mois puis Enterprise. Crédits de bienvenue jusqu'à 70 $ (après premier achat) — ce n'est PAS un plan gratuit.",
+      "apporte": "Rien gratuitement. Ne pas l'intégrer tant que Steve n'a pas approuvé un budget.",
+      "bloque": "AUCUN plan gratuit. Ne jamais dire « X gratuit » à Steve. Veille X = via Bluesky / Mastodon / recherche manuelle en attendant.",
+      "siteSpecialiste": "xchange",
+      "activation": "Créer une app développeur X, acheter des crédits. PAS de gratuit."
+    }
+  ]
+}

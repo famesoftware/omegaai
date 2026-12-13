@@ -1,0 +1,936 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover" /><meta name="color-scheme" content="dark" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://fame-server.thastevefame.workers.dev https://fame-server-backup.thastevefame.workers.dev https://www.googleapis.com https://oauth2.googleapis.com https://accounts.google.com; font-src 'self'; object-src 'none'; base-uri 'self'"><link rel="icon" href="data:," /><title>OMEGA AI</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://thefamecorporation.github.io/omega-ai">
+<meta property="og:site_name" content="OMEGA AI">
+<meta property="og:title" content="OMEGA AI">
+<meta property="og:description" content="Découvrez OMEGA AI : votre assistant IA au centre de l’écosystème Fame Software. Discover OMEGA AI: your AI assistant at the heart of the Fame Software ecosystem.">
+<meta property="og:image" content="https://thefamecorporation.github.io/omega-ai/assets/og-partage-bilingue.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="OMEGA AI — Votre assistant IA au centre de l'écosystème / Your AI assistant at the heart of the ecosystem">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OMEGA AI">
+<meta name="twitter:description" content="Découvrez OMEGA AI : votre assistant IA au centre de l’écosystème Fame Software. Discover OMEGA AI: your AI assistant at the heart of the Fame Software ecosystem.">
+<meta name="twitter:image" content="https://thefamecorporation.github.io/omega-ai/assets/og-partage-bilingue.jpg"><link rel="stylesheet" href="assets/omega.css" /><style>
+/* Signature OMEGA AI (Steve, 2026-12-06 23:13) : fond noir, serif blanc classique — partout, y compris la boîte de réponse. */
+:root{
+  --bg:#000000; --panel:#000000; --panel-2:#0a0a0a; --ink:#ffffff; --ink-2:#d8d8d8;
+  --line:#4a4a4a; --accent:#ffffff; --accent-ink:#000000;
+  --live:#ffffff; --live-bg:#0a0a0a; --warn:#ffffff; --warn-bg:#0a0a0a;
+  --off:#ffffff; --off-bg:#0a0a0a; --local:#ffffff; --local-bg:#0a0a0a;
+  --manual:#ffffff; --manual-bg:#0a0a0a; --up:#ffffff; --down:#ffffff;
+  --shadow:none;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#000000; --panel:#000000; --panel-2:#0a0a0a; --ink:#ffffff; --ink-2:#d8d8d8;
+    --line:#4a4a4a; --accent:#ffffff; --accent-ink:#000000;
+    --live:#ffffff; --live-bg:#0a0a0a; --warn:#ffffff; --warn-bg:#0a0a0a;
+    --off:#ffffff; --off-bg:#0a0a0a; --local:#ffffff; --local-bg:#0a0a0a;
+    --manual:#ffffff; --manual-bg:#0a0a0a; --up:#ffffff; --down:#ffffff;
+    --shadow:none;
+  }
+}
+html,body{background:#000000;color:#ffffff;}
+body{font-family:Georgia,'Times New Roman',Times,serif;}
+.skip-link{position:absolute;top:0;left:0;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;z-index:100;color:#fff;background:#000;}
+.skip-link:focus{width:auto;height:auto;margin:0;padding:10px 16px;overflow:visible;clip:auto;clip-path:none;}
+.wrap{max-width:1440px !important;width:100%;margin:0 auto;padding:0 10px 48px;box-sizing:border-box;}
+.omega-hero{text-align:center;padding:30px 0 6px;}
+.omega-mega-logo{width:min(300px,64vw);height:auto;display:block;margin:0 auto;} .omega-eco-nav{text-align:center;padding:14px 10px 4px;font-family:Georgia,'Times New Roman',Times,serif;} .omega-eco-nav .omega-eco-title{font-size:.85rem;letter-spacing:.18em;color:#d8d8d8;text-transform:uppercase;} .omega-eco-nav ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;} .omega-eco-nav a{color:#ffffff;text-decoration:none;font-size:.92rem;border-bottom:1px solid #4a4a4a;} .omega-eco-nav a:hover{border-bottom-color:#ffffff;} .omega-eco-footer{text-align:center;padding:28px 10px 34px;margin-top:26px;border-top:1px solid #4a4a4a;font-family:Georgia,'Times New Roman',Times,serif;color:#d8d8d8;font-size:.9rem;} .omega-eco-footer a{color:#ffffff;} .omega-eco-footer ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;} .omega-eco-footer a{font-size:.85rem;text-decoration:none;border-bottom:1px solid #4a4a4a;}
+.omega-wordmark{font-family:Georgia,'Times New Roman',Times,serif;font-weight:400;font-size:clamp(2.1rem,8vw,3.2rem);letter-spacing:.18em;color:#ffffff;margin:12px 0 0;text-indent:.18em;}
+/* Reconstruction complete (Steve, 2026-12-07 00:12) : la page ne montre QUE
+   le méga logo et la boîte de chat — les éléments en trop sont RETIRÉS du
+   HTML, pas masqués. Pas de grand cadre autour du chat : la boîte de lecture
+   et le champ d'écriture sont deux boîtes arrondies séparées, les boutons
+   sont des pilules blanches. */
+#sec-chat-simple{background:#000000;color:#ffffff;border:0;padding:28px 28px 24px;margin:20px auto 0;width:100%;max-width:1440px;box-sizing:border-box;}
+/* Boîte de lecture AGRANDIE (Steve, 2026-12-06 23:40) : plus haute et plus
+   large, textes aérés — toute l'ergonomie tourne autour d'elle. */
+.chatlog,.omega-chat-log{background:#000000;min-height:88vh;width:100%;max-width:100%;overflow:visible;max-height:none;}
+.bubble{background:#000000 !important;color:#ffffff;border:1px solid #ffffff !important;border-radius:24px;font-size:1.2rem;line-height:1.8;padding:22px 26px;margin:0 0 20px;max-width:100%;}
+.bubble .who{display:block;color:#ffffff;font-weight:700;font-size:1.15rem;letter-spacing:.08em;margin-bottom:10px;}
+.bubble .body{color:#ffffff;line-height:1.8;}
+.bubble a{color:#ffffff;text-decoration:underline;}
+textarea,input[type=text],input[type=search],input[type=email],input[type=password]{background:#000000 !important;color:#ffffff !important;border:1px solid #ffffff !important;font-family:Georgia,'Times New Roman',Times,serif;}
+#omegaSimpleInput{font-size:1.15rem;line-height:1.6;padding:16px 18px;border-radius:24px;min-height:110px;max-height:220px;overflow-y:auto;}
+.flabel{font-size:1.15rem;font-weight:700;}
+::placeholder{color:#999999;}
+.btn{background:#ffffff;color:#000000 !important;border:1px solid #ffffff;border-radius:999px;padding:13px 26px;font-size:1.05rem;font-family:Georgia,'Times New Roman',Times,serif;}
+.btn.small{padding:8px 18px;font-size:.95rem;}
+/* Petit logo Ω (Steve, 2026-12-06 23:51–23:57) : noir, agrandi, DÉCOLLÉ du
+   mot (marge .7em), à droite de « Partager » et de « Historique ». */
+.omega-mini-logo{font-size:1.6em;margin-left:.7em;line-height:1;color:#000000 !important;}
+.btn.primary{background:#ffffff;color:#000000 !important;border-color:#ffffff;}
+.btn:hover{background:#e8e8e8;border-color:#ffffff;}
+.form-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;}
+.usage-row{margin-top:24px;gap:24px;flex-wrap:nowrap;}
+/* Les 6 boutons (Steve, 2026-12-06 23:48, 2026-12-07 00:04/00:07/00:09/00:15/00:20/00:28/00:29/00:30/00:31/00:32/00:33/00:34) :
+   PLEINE LARGEUR (Steve 00:31) : les 3 boutons d'une rangée remplissent
+   toute la largeur, d'un bord à l'autre, 2 rangées de 3, en bas de la
+   page — exactement comme la capture de référence de Steve. Écart CLAIR
+   de 24 px entre eux, horizontalement et verticalement (Steve 00:33/00:34),
+   pour qu'ils soient bien séparés et ne se touchent pas. Une SEULE
+   règle pour les 6 : flex:1 1 0 (largeurs strictement égales entre
+   elles, jamais de largeur auto selon le texte), hauteur fixe 56 px
+   pour les 6. Texte NOIR bien visible sur fond blanc (color:#000000
+   !important, pour que rien ne puisse le blanchir), centré dans chaque
+   bouton (mot + logo centrés ensemble), même écriture Georgia 1,05 rem.
+   Libellés écrits DIRECTEMENT dans le HTML en dur (texte brut dans
+   chaque bouton, aucun span, aucun JS requis pour l'affichage — Steve
+   00:29). Ordre (Steve 00:45, ordre LIVE — ne pas changer) : rangée 1
+   Enregistrer, Historique Ω, Envoyer ; rangée 2 Joindre un dossier,
+   Joindre des fichiers, Partager Ω. */
+.usage-row .btn{flex:1 1 0;min-width:0;height:56px;box-sizing:border-box;padding:0 10px;font-family:Georgia,'Times New Roman',Times,serif;font-size:1.05rem;color:#000000 !important;text-align:center;display:inline-flex;align-items:center;justify-content:center;border-radius:16px;white-space:nowrap;}@media (max-width:600px){.usage-row{gap:8px;margin-top:16px;}.usage-row .btn{font-size:.625rem;padding:0 4px;}.omega-mini-logo{font-size:1.2em;margin-left:.35em;}}
+/* Copier (Steve, 2026-12-06 23:39) : petit bouton HORS de la boîte de
+   lecture, entre la zone d'écriture et la boîte de lecture. */
+.copy-last-row{margin:16px 0 6px;display:flex;align-items:center;justify-content:space-between;}.copy-last-row .lang-group{display:flex;gap:8px;}.btn.lang.active{background:#000000;color:#ffffff !important;border-color:#ffffff;}
+.hint,.sub{color:#d8d8d8;}
+.msg{background:#000000;color:#ffffff;border:1px solid #ffffff;}
+.msg.err,.msg.ok,.msg.info{background:#000000;color:#ffffff;}
+.badge{background:#000000 !important;color:#ffffff !important;border:1px solid #ffffff;}
+.panel{background:#000000;border:1px solid #ffffff;}
+/* Code identifiant central (v1.3.57, staging) : panneau « Mon compte » dans #sec-chat-simple. */
+#omega-code-panel{margin:16px 0 6px;padding:14px 16px;}
+#omega-code-panel h3{margin:0 0 4px;}
+#omega-code-line{margin:10px 0 0;}
+#omega-code-val{font-size:1.15rem;letter-spacing:.12em;}
+#omega-code-input{width:200px;}
+.omega-code-result-card{border:1px solid #e53238;padding:10px 12px;margin-top:10px;display:grid;gap:4px;}
+.omega-code-result-card .saved-at{color:#999;font-size:.82rem;}
+.omega-code-error{color:#ff8a80;font-size:.88rem;margin:10px 0 0;}
+/* Fiche créateur (v1.3.57, staging) : panneau dans #sec-chat-simple, juste sous #omega-code-panel. */
+#omega-creator-panel{margin:16px 0 6px;padding:14px 16px;}
+#omega-creator-panel h3{margin:0 0 4px;}
+.omega-creator-card{border:1px solid #e53238;padding:10px 12px;margin-top:10px;display:grid;gap:6px;}
+.omega-creator-name-row{margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.omega-creator-badge{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:#d8d8d8;}
+.omega-creator-badge-dot{width:10px;height:10px;background:#e53238;display:inline-block;transform:rotate(45deg);}
+#omega-creator-code-line{margin:0;}
+#omega-creator-handle-line{margin:0;}
+#omega-creator-email-line{margin:0;}
+#omega-creator-badge-line{margin:0;}
+#omega-creator-code{font-size:1.15rem;letter-spacing:.12em;}
+#omega-creator-profile-row{margin:0;}
+#omega-creator-apps-title{margin:6px 0 0;font-size:.95rem;}
+.omega-creator-apps{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:4px;}
+.omega-creator-apps li{display:flex;justify-content:space-between;gap:10px;font-size:.9rem;}
+.omega-creator-apps li span{color:#d8d8d8;text-align:right;}
+.omega-creator-error{color:#ff8a80;font-size:.88rem;margin:10px 0 0;}
+.thinking{color:#d8d8d8;}
+a{color:#ffffff;}
+/* Connexion (PIN + empreinte) : même signature, le flux ne change pas. */
+#fame-pin,#fame-webauthn{background:#000000;color:#ffffff;}
+/* (Steve, 2026-12-06 23:26) TOUT passe par le chat : la section PIN ne
+   s'affiche plus (ses champs restent dans le DOM, FamePin les lit) et le
+   bouton flottant d'ouverture de la fenêtre PIN est masqué. */
+#fame-pin{display:none !important;}
+#fame-pin-modal-open{display:none !important;}
+/* Carte d'authentification dans le chat : champs masqués, jamais affichés
+   dans la conversation ni enregistrés dans l'historique. */
+.auth-card .auth-form{display:grid;gap:10px;margin-top:12px;}
+.auth-card label{display:grid;gap:4px;font-size:.92rem;color:#ffffff;}
+.auth-card input{width:100%;padding:10px 12px;border-radius:12px;}
+.auth-card .auth-actions{display:flex;gap:8px;margin-top:4px;flex-wrap:wrap;}
+.auth-error{color:#ff9d9d;font-size:.88rem;margin-top:8px;}
+#fame-pin input,#fame-webauthn input{background:#000000;color:#ffffff;border:1px solid #ffffff;}
+#fame-pin button,#fame-webauthn button{background:#000000;color:#ffffff;border:1px solid #ffffff;font-family:inherit;}
+.fame-pin-modal{background:#000000 !important;color:#ffffff !important;border:1px solid #ffffff !important;font-family:Georgia,'Times New Roman',Times,serif !important;}
+.fame-pin-modal input{background:#000000 !important;color:#ffffff !important;border:1px solid #ffffff !important;}
+.fame-pin-modal button{background:#000000 !important;color:#ffffff !important;border:1px solid #ffffff !important;font-family:Georgia,'Times New Roman',Times,serif !important;}
+.fame-pin-modal .fame-pin-btn-primary{background:#ffffff !important;color:#000000 !important;border-color:#ffffff !important;}
+#fame-pin-modal-open{font-family:Georgia,'Times New Roman',Times,serif !important;}
+
+/* Boîte de connexion OMEGA AI : habillage dans assets/omega-access-gate.js v1.6 (style Zeta, 340 px) — ne rien remettre ici. */
+
+/* Accueil sans connexion (Safe Browsing, 2026-12-08) : page neutre a l'arrivee, boite de connexion derriere le clic « Se connecter ». */
+#omega-landing{text-align:center;max-width:720px;margin:8px auto 0;padding:26px 16px 10px;box-sizing:border-box;}
+#omega-landing h2{font-size:clamp(1.4rem,4.5vw,1.9rem);letter-spacing:.04em;margin:0 0 12px;}
+#omega-landing p{color:#d8d8d8;line-height:1.65;margin:0 0 10px;}
+#omega-landing .omega-landing-btn{display:inline-block;margin:14px 0 6px;padding:12px 34px;background:#ffffff;color:#000000;border:1px solid #ffffff;font-family:inherit;font-size:1.05rem;font-weight:700;letter-spacing:.04em;cursor:pointer;border-radius:999px;}
+#omega-landing .omega-landing-btn:hover{background:#e53238;border-color:#e53238;color:#ffffff;}
+#omega-landing-status{color:#ffd700;font-size:.9rem;min-height:1.2em;}
+body.omega-app-open #omega-landing{display:none;}
+body.omega-landing-visible #sec-chat-simple,body.omega-landing-visible #omega-visitors-dashboard-section,body.omega-landing-visible #omega-infra-dashboard-section{display:none !important;}
+/* Google Drive OMEGA AI (Steve, 2026-12-08) : panneau dans la console. */
+#omega-drive-panel .drive-status{color:#d8d8d8;}
+#omega-drive-panel .drive-saved{color:#d8d8d8;font-size:.9rem;}
+#omega-drive-panel .drive-export-btn{margin-left:8px;}
+/* Messagerie Kit1 <-> Kit2 via OMEGA AI (Steve, 2026-12-08) : boîte dans la console. */
+#omega-messenger-panel{margin-top:16px;border:1px solid #444;padding:12px;border-radius:8px;}
+#omega-messenger-panel .omega-msg-note{color:#d8d8d8;font-size:.9rem;}
+#omega-messenger-panel .omega-msg-filtres button{margin:2px;padding:4px 10px;cursor:pointer;}
+#omega-messenger-panel .omega-msg-filtres button.actif{font-weight:700;text-decoration:underline;}
+#omega-messenger-panel .omega-msg{border-top:1px solid #444;padding:8px 0;}
+#omega-messenger-panel .omega-msg h4{margin:4px 0;}
+#omega-messenger-panel .omega-msg-statut{font-weight:700;}
+#omega-messenger-panel .omega-msg-escalade{color:#ffd700;font-weight:700;}
+#omega-messenger-panel .omega-msg-badge-escalade{color:#ff5a5a;font-weight:700;}
+#omega-messenger-panel .omega-msg-vide{color:#d8d8d8;}
+#omega-messenger-panel .omega-msg-form label{display:block;margin:8px 0;}
+#omega-messenger-panel .omega-msg-form input,#omega-messenger-panel .omega-msg-form textarea{width:100%;}
+#omega-messenger-panel .omega-msg-actions button{margin:2px;padding:3px 8px;cursor:pointer;}
+#omega-messenger-panel .omega-msg-expediteur{color:#d8d8d8;font-size:.9rem;}
+#omega-agent-panel{margin-top:16px;border:1px solid #ffffff;padding:16px;border-radius:8px;background:#000000;color:#ffffff;font-family:Georgia,'Times New Roman',Times,serif;}
+#omega-agent-panel h2,#omega-agent-panel h3{color:#ffffff;font-family:Georgia,'Times New Roman',Times,serif;}
+#omega-agent-panel button{background:#000000;color:#ffffff;border:1px solid #ffffff;font-family:inherit;padding:8px 12px;margin:2px;cursor:pointer;min-height:40px;}
+#omega-agent-panel input{background:#000000;color:#ffffff;border:1px solid #ffffff;font-family:inherit;padding:8px;}
+#omega-agent-panel table{width:100%;border-collapse:collapse;font-size:.9rem;}
+#omega-agent-panel th,#omega-agent-panel td{border:1px solid #444;padding:6px;text-align:left;vertical-align:top;}
+#omega-agent-panel .hint{color:#d8d8d8;font-size:.9rem;}
+#omega-agent-panel .omega-agent-card{border:1px solid #ffd700;padding:10px;margin:8px 0;}
+#omega-agent-panel pre{white-space:pre-wrap;font-family:Georgia,'Times New Roman',Times,serif;}
+
+/* Mise en page (Steve, 2026-12-09 22:45) : boîte de lecture + boîte
+   d'écriture + 6 boutons recollés en haut sous le logo, toujours visibles
+   (zone épinglée) ; tout le reste derrière le bouton menu. */
+#omega-top-zone{position:sticky;top:0;z-index:60;background:#000000;max-height:100vh;max-height:100dvh;overflow-y:auto;}
+.omega-topbar{display:flex;justify-content:flex-end;padding:10px 0 0;}
+#omega-menu-btn{background:#ffffff;color:#000000;border:1px solid #ffffff;border-radius:999px;padding:10px 22px;font-family:Georgia,'Times New Roman',Times,serif;font-size:1rem;cursor:pointer;}
+#omega-menu-btn:hover{background:#e8e8e8;}
+body.omega-menu-open #omega-menu-btn{background:#000000;color:#ffffff;}
+#omega-rest{display:none;}
+body.omega-menu-open #omega-rest{display:block;}
+/* Boîte de lecture dans la zone épinglée : hauteur bornée avec défilement
+   interne — sinon la zone dépasserait l'écran et la boîte d'écriture +
+   les 6 boutons passeraient sous le pli (piège à ne pas reproduire). */
+#omega-top-zone .chatlog,#omega-top-zone .omega-chat-log{min-height:160px;max-height:38vh;max-height:min(38vh,420px);overflow-y:auto;}
+/* Section d'écriture collée sous la boîte de réponse (Steve, 2026-12-09 23:00) :
+   la boîte de réponse reste toujours visible en haut, la section d'écriture
+   (champ + 6 boutons) est collée juste dessous, toujours. Pour que la zone
+   ne déborde jamais de 100dvh (ce qui ferait défiler la zone en interne et
+   masquerait la boîte de réponse) : les 6 panneaux sont bornés avec
+   défilement interne, et la boîte de lecture se réduit à 12vh dès qu'un
+   panneau est visible/rempli. Le overflow-y:auto de la zone ne sert plus
+   que de soupape de sécurité. */
+#omega-top-zone #omega-code-panel,#omega-top-zone #omega-creator-panel,#omega-top-zone #omegaSimpleFiles,#omega-top-zone #omega-drive-panel,#omega-top-zone #omega-messenger-panel,#omega-top-zone #omega-agent-panel{max-height:28vh;overflow-y:auto;}
+#sec-chat-simple:has(#omega-code-panel:not([hidden]),#omega-creator-panel:not([hidden]),#omegaSimpleFiles:not([hidden]),#omega-drive-panel:not(:empty),#omega-messenger-panel:not(:empty),#omega-agent-panel:not(:empty)) #omegaSimpleLog{max-height:12vh;min-height:80px;}
+#omegaSimpleMsg{max-height:4.5em;overflow-y:auto;}
+/* Cellulaire : compacter pour que la boîte d'écriture + les 6 boutons
+   restent visibles sans défiler sous le logo. */
+@media (max-width:600px){
+.omega-hero{padding:12px 0 2px;}
+.omega-mega-logo{width:min(160px,44vw);}
+.omega-wordmark{font-size:1.6rem;margin:6px 0 0;}
+#omega-top-zone .chatlog,#omega-top-zone .omega-chat-log{min-height:120px;max-height:22vh;}
+#omegaSimpleInput{min-height:64px;max-height:120px;overflow-y:auto;padding:10px 14px;}
+#sec-chat-simple{padding:12px 10px 14px;margin:8px auto 0;}
+.usage-row{margin-top:12px;gap:8px;}
+.usage-row .btn{height:48px;}
+.copy-last-row{margin:10px 0 4px;}
+#omega-top-zone #omega-code-panel,#omega-top-zone #omega-creator-panel,#omega-top-zone #omegaSimpleFiles,#omega-top-zone #omega-drive-panel,#omega-top-zone #omega-messenger-panel,#omega-top-zone #omega-agent-panel{max-height:20vh;overflow-y:auto;}
+}
+
+/* ===== Reformulation OMEGA AI (Steve, 2026-12-11 02:31) =====
+   Logo épinglé au top, juste lecture + chat + 6 boutons dans la zone
+   épinglée ; autres boutons dans l'interface de travail ; le reste au menu. */
+#omega-top-zone .omega-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 4px;}
+#omega-top-zone .omega-hero{display:flex;align-items:center;gap:12px;text-align:left;padding:0;}
+#omega-top-zone .omega-mega-logo{width:56px;height:auto;margin:0;}
+#omega-top-zone .omega-wordmark{font-size:1.35rem;margin:0;letter-spacing:.18em;}
+.omega-top-actions{display:flex;gap:8px;align-items:center;}
+#omega-apps-row{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:10px 0 12px;}
+.omega-app-btn{display:flex;align-items:center;justify-content:center;gap:7px;background:#2b2b2b;color:#ffffff;border:1px solid #444444;border-radius:10px;padding:12px 6px;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:.92rem;font-weight:600;text-decoration:none;text-align:center;line-height:1.15;}
+.omega-app-btn:hover{background:#3d3d3d;border-color:#666666;}
+.omega-app-btn:focus-visible{outline:2px solid #ffffff;outline-offset:2px;}
+.omega-app-btn svg{width:19px;height:19px;flex:0 0 auto;}
+@media (max-width:820px){#omega-apps-row{grid-template-columns:repeat(3,1fr);}}
+@media (max-width:480px){#omega-apps-row{grid-template-columns:repeat(2,1fr);gap:6px;margin:8px 0 10px;}.omega-app-btn{padding:10px 4px;font-size:.85rem;}.omega-app-btn svg{width:16px;height:16px;}}
+#omega-work-btn{background:#000000;color:#ffffff;border:1px solid #ffffff;border-radius:999px;padding:10px 22px;font-family:Georgia,'Times New Roman',Times,serif;font-size:1rem;cursor:pointer;}
+#omega-work-btn:hover{background:#222222;}
+body.omega-work-open #omega-work-btn{background:#ffffff;color:#000000;}
+#omega-top-zone .chatlog{border:1px solid #555555;border-radius:18px;background:#0a0a0a;min-height:180px;}
+#omega-top-zone .chatlog:empty{display:block;}
+#omega-work{border:1px solid #333333;border-radius:14px;padding:16px;margin:14px 0;background:#050505;scroll-margin-top:12px;}
+#omega-work[hidden]{display:none;}
+.omega-work-title{font-family:Georgia,'Times New Roman',Times,serif;letter-spacing:.12em;margin:0 0 12px;font-size:1.1rem;}
+#omega-work .copy-last-row{display:flex;gap:8px;align-items:center;margin-bottom:12px;}
+@media (max-width:640px){#omega-top-zone .omega-mega-logo{width:42px;}#omega-top-zone .omega-wordmark{font-size:1.05rem;}#omega-work-btn,#omega-menu-btn{padding:8px 14px;font-size:.9rem;}}
+</style><link rel="stylesheet" href="assets/bunker-protocol.css">
+
+<style id="design-16-final-desktop">
+/* Design final desktop — panneau ordinateur, CSS additif seulement */
+@media (min-width:1024px){
+ body{background:radial-gradient(1100px 520px at 50% -120px,#e8e8e822,transparent 60%),#050607 !important}
+ .wrap{max-width:1560px !important;width:100%;margin:0 auto;padding-left:32px !important;padding-right:32px !important;box-sizing:border-box}
+ #sec-chat-simple,#omega-work{max-width:1480px;margin-left:auto;margin-right:auto}
+ section,.card{border-radius:16px}
+ #omegaSimpleLog{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid #e8e8e833;border-radius:16px;box-shadow:0 18px 44px rgba(0,0,0,.45)}
+ #omega-apps-row .omega-app-btn{padding:9px 20px !important;border-radius:999px !important;font-size:14px !important;border:1px solid #e8e8e844 !important}
+ #omegaSimpleForm{position:sticky;bottom:14px;z-index:55;background:rgba(8,10,12,.94);border:1px solid #e8e8e844;border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.55);backdrop-filter:blur(10px)}
+ h1{letter-spacing:.02em}
+}
+@media (min-width:1600px){.wrap{max-width:1680px !important}}
+</style>
+<style id="omega-interface-finale">
+/* Interface finale OMEGA AI — approuvée à 100 % par Steve, 2026-12-11 15:25.
+   Design de l'image, données réelles seulement. */
+body{background:#000!important;color:#fff}
+.wrap{max-width:1560px!important;margin:0 auto;padding:18px clamp(12px,3vw,44px) 30px;box-sizing:border-box}
+#omega-top-zone{background:#000}
+#omega-top-zone .omega-topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 0 18px}
+#omega-top-zone .omega-hero{display:flex;align-items:center;gap:clamp(14px,2.5vw,34px);text-align:left;padding:0}
+#omega-top-zone .omega-mega-logo{width:clamp(64px,9vw,128px);height:auto;margin:0;filter:brightness(1.15)}
+#omega-top-zone .omega-wordmark{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-weight:800;font-size:clamp(2.3rem,6.5vw,5.4rem);letter-spacing:.03em;line-height:1;color:#fff;margin:0;text-indent:0}
+.omega-top-actions{display:flex;gap:10px;align-items:center}
+#omega-menu-btn,#omega-work-btn{background:transparent;color:#fff;border:1px solid #3a3a3a;border-radius:12px;padding:12px 18px;font-size:1rem;font-weight:700;cursor:pointer}
+#omega-menu-btn:hover,#omega-work-btn:hover{background:#1c1c1c}
+#omega-apps-row{display:grid!important;grid-template-columns:repeat(6,1fr);gap:clamp(8px,1.4vw,22px);margin:0 0 26px}
+#omega-apps-row .omega-app-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:#333!important;color:#fff!important;border:1px solid #454545!important;border-radius:14px!important;padding:20px 10px!important;font-size:clamp(.92rem,1.35vw,1.18rem)!important;font-weight:600;text-decoration:none;box-sizing:border-box}
+#omega-apps-row .omega-app-btn:hover{background:#404040!important}
+#omega-apps-row .omega-app-btn svg{width:22px;height:22px;flex:0 0 auto}
+#sec-chat-simple{border:1px solid #4a4a4a;border-radius:18px;background:#050505;padding:clamp(16px,2.4vw,36px);box-sizing:border-box}
+.omega-final-status{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:clamp(.78rem,1.2vw,1rem);letter-spacing:.14em;color:#e8e8e8;margin:0 0 22px;text-transform:uppercase}
+.omega-final-dot{width:9px;height:9px;border-radius:50%;background:#35d07f;flex:0 0 auto}
+#ic-omega-conv-bar{border:none!important;padding:0 0 14px!important;margin:0 0 14px!important;border-bottom:1px solid #262626!important;border-radius:0!important}
+#omegaSimpleLog{background:transparent!important;min-height:200px!important;max-height:none!important;border:none!important;padding:4px 0}
+#omegaSimpleLog .bubble{background:#262626!important;color:#fff;border:none!important;border-radius:16px!important;font-size:clamp(1rem,1.5vw,1.28rem);line-height:1.55;padding:20px 24px;margin:0 0 20px;max-width:84%;box-sizing:border-box}
+#omegaSimpleLog .bubble.user{margin-left:auto;background:#2e2e2e!important}
+#omegaSimpleLog .bubble .who{display:block;color:#bdbdbd;font-weight:700;font-size:.95rem;letter-spacing:.05em;margin-bottom:8px}
+#omegaSimpleLog .bubble .body{color:#fff;line-height:1.55}
+#ic-omega-empty{border:1px dashed #3d3d3d!important;border-radius:16px;background:#101010}
+#omegaSimpleForm{margin-top:18px}
+#omegaSimpleForm .flabel{position:absolute;left:-9999px}
+#omegaSimpleInput{width:100%;box-sizing:border-box;background:#111!important;color:#fff!important;border:1px solid #4a4a4a!important;border-radius:14px!important;padding:20px 22px!important;font-size:1.15rem;min-height:68px;resize:vertical}
+#omegaSimpleInput::placeholder{color:#9a9a9a}
+#omegaSimpleSend{background:#3a3a3a!important;color:#fff!important;border:1px solid #555!important;border-radius:12px!important;padding:14px 26px!important;font-size:1.05rem;font-weight:700;cursor:pointer}
+#omegaSimpleSend::before{content:"➤ ";font-size:.95em}
+#omegaSimpleSend:hover{background:#4a4a4a!important}
+.omega-final-foot{margin-top:18px;font-size:.82rem;letter-spacing:.12em;color:#a8a8a8;text-transform:uppercase}
+@media (max-width:900px){#omega-apps-row{grid-template-columns:repeat(3,1fr)}#omegaSimpleLog .bubble{max-width:94%}}
+#omegaSimpleForm .btn{background:#2b2b2b!important;color:#fff!important;border:1px solid #454545!important;border-radius:12px!important}
+#omegaSimpleForm .btn:hover{background:#3a3a3a!important}
+@media (max-width:560px){#omega-apps-row{grid-template-columns:repeat(2,1fr)}#omega-apps-row .omega-app-btn{padding:15px 6px!important}#omega-top-zone .omega-topbar{flex-wrap:wrap}#omega-top-zone .omega-hero{gap:12px;min-width:0}#omega-top-zone .omega-mega-logo{width:52px}#omega-top-zone .omega-wordmark{font-size:1.85rem;white-space:nowrap}.omega-top-actions{margin-left:auto}#omega-menu-btn,#omega-work-btn{padding:10px 13px;font-size:.92rem}}
+</style>
+<!-- optimisation-ultime-v2: preconnect serveur (additif, retrait = live exact) -->
+<link rel="preconnect" href="https://fame-server.thastevefame.workers.dev" crossorigin>
+<link rel="dns-prefetch" href="https://fame-server.thastevefame.workers.dev">
+<link rel="canonical" href="https://thefamecorporation.github.io/omega-ai">
+
+<style id="omega-look-steve-2026-12-12">
+/* Look OMEGA AI approuve par Steve (2026-12-12) — meme script ordinateur + cellulaire.
+   Surcharge CSS seulement : aucun controle supprime, Travail et les boutons
+   secondaires du compositeur restent accessibles quand le menu est ouvert. */
+html,body{background:#000!important;color:#fff}
+.wrap{max-width:1560px!important;margin:0 auto!important;padding:14px clamp(12px,3vw,40px) 22px!important;box-sizing:border-box}
+#omega-top-zone{background:#000}
+#omega-top-zone .omega-topbar{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:14px!important;flex-wrap:nowrap!important;padding:2px 0 14px!important;position:relative}
+#omega-top-zone .omega-hero{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important;text-align:left!important;padding:0!important;margin:0!important;min-width:0}
+#omega-top-zone .omega-mega-logo{width:46px!important;height:46px!important;object-fit:contain;margin:0!important;flex:0 0 auto}
+#omega-top-zone .omega-wordmark{font-size:clamp(1.35rem,3vw,1.9rem)!important;line-height:1!important;letter-spacing:.04em!important;margin:0!important;white-space:nowrap}
+.omega-top-actions{display:flex!important;align-items:center!important;gap:8px!important;margin-left:auto!important;flex:0 0 auto}
+#omega-work-btn{display:none!important}
+body.omega-menu-open #omega-work-btn{display:block!important;position:static!important;background:#222!important;color:#fff!important;border:1px solid #555!important;border-radius:10px!important;padding:10px 16px!important;font-size:.95rem!important;font-weight:700;cursor:pointer;white-space:nowrap}
+#omega-menu-btn{background:transparent!important;color:#fff!important;border:1px solid #444!important;border-radius:10px!important;padding:8px 14px!important;font-size:1.35rem!important;line-height:1!important;cursor:pointer;min-width:48px;min-height:44px}
+#omega-apps-row{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:clamp(6px,1.2vw,16px)!important;margin:0 0 16px!important}
+#omega-apps-row .omega-app-btn{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;background:#333!important;color:#fff!important;border:1px solid #4a4a4a!important;border-radius:12px!important;padding:13px 6px!important;min-height:50px;box-sizing:border-box;text-decoration:none;font-weight:600;font-size:clamp(.78rem,1.25vw,1.05rem)!important;line-height:1.15;text-align:center}
+#omega-apps-row .omega-app-btn svg{width:20px;height:20px;flex:0 0 auto}
+#sec-chat-simple{display:flex!important;flex-direction:column;border:1px solid #4a4a4a!important;border-radius:24px!important;background:#050505!important;padding:clamp(14px,2.2vw,28px)!important;box-sizing:border-box;min-height:calc(100dvh - 205px)}
+.omega-final-status,#ic-omega-conv-bar{display:none!important}
+#omegaSimpleLog{flex:1 1 auto;background:transparent!important;border:none!important;min-height:180px!important;max-height:none!important;padding:4px 0!important;overflow-y:auto}
+#ic-omega-empty{border:1px dashed #333!important;border-radius:16px!important;background:#0a0a0a!important;color:#cfcfcf}
+#omegaSimpleForm{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:8px!important;align-items:stretch;margin-top:14px!important;position:static!important;background:transparent!important;border:none!important;box-shadow:none!important;padding:0!important;border-bottom:none!important}
+#omegaSimpleForm .flabel{position:absolute!important;left:-9999px!important}
+#omegaSimpleInput{grid-column:1;width:100%!important;box-sizing:border-box!important;background:#111!important;color:#fff!important;border:1px solid #4a4a4a!important;border-radius:12px!important;padding:12px 16px!important;font-size:1rem!important;line-height:1.35!important;height:50px!important;min-height:50px!important;max-height:120px;resize:vertical}
+#omegaSimpleForm .usage-row{display:contents!important}
+#omegaSimpleSend{grid-column:2;align-self:stretch;background:#3a3a3a!important;color:#fff!important;border:1px solid #555!important;border-radius:12px!important;padding:0 22px!important;min-height:50px;font-size:1rem!important;font-weight:700;cursor:pointer;white-space:nowrap}
+#omegaSimpleRecordBtn,#omegaSimpleHistoryBtn,#omegaSimpleDirBtn,#omegaSimpleAttachBtn,#omegaSimpleShareBtn{display:none!important}
+body.omega-menu-open #omegaSimpleRecordBtn,body.omega-menu-open #omegaSimpleHistoryBtn,body.omega-menu-open #omegaSimpleDirBtn,body.omega-menu-open #omegaSimpleAttachBtn,body.omega-menu-open #omegaSimpleShareBtn{display:block!important;background:#222!important;color:#fff!important;border:1px solid #454545!important;border-radius:10px!important;padding:10px 14px!important;cursor:pointer}
+/* Steve 2026-12-12 : Envoyer a droite du champ, Enregistrer a son ancienne place. */
+body.omega-menu-open #omegaSimpleInput{grid-column:1;grid-row:1}
+body.omega-menu-open #omegaSimpleSend{grid-column:2;grid-row:1}
+body.omega-menu-open #omegaSimpleHistoryBtn{grid-column:1;grid-row:2}
+body.omega-menu-open #omegaSimpleRecordBtn{grid-column:2;grid-row:2}
+body.omega-menu-open #omegaSimpleDirBtn{grid-column:1;grid-row:3}
+body.omega-menu-open #omegaSimpleAttachBtn{grid-column:2;grid-row:3}
+body.omega-menu-open #omegaSimpleShareBtn{grid-column:1;grid-row:4}
+.omega-final-foot{margin-top:12px!important;font-size:.72rem!important;letter-spacing:.12em!important;color:#8f8f8f!important;text-transform:uppercase;text-align:center}
+#ic-omega-foot{display:none!important}
+/* Boite de connexion : bornee a l'ecran, defilable, logo casse remplace par Omega.
+   La connexion reste obligatoire (applications) : Fermer rouvre par conception. */
+html body .lb-overlay{align-items:flex-start!important;padding:14px 10px!important;overflow-y:auto!important}
+html body .lb-frame,html body .lb-modal{width:min(520px,94vw)!important;max-width:520px!important}
+html body .lb-modal{max-height:calc(100dvh - 28px)!important;overflow-y:auto!important;padding:22px clamp(18px,5vw,36px) 18px!important;box-sizing:border-box!important}
+.lb-brand img,.omega-gate-logo img{display:none!important}
+.lb-brand::before{content:"Ω";font-family:Georgia,'Times New Roman',serif;font-size:34px;line-height:1;color:#fff}
+@media (max-width:640px){
+ .wrap{padding:10px 10px 16px!important}
+ #omega-top-zone .omega-mega-logo{width:38px!important;height:38px!important}
+ #omega-top-zone .omega-wordmark{font-size:1.25rem!important}
+ #omega-apps-row{gap:5px!important;margin-bottom:12px!important}
+ #omega-apps-row .omega-app-btn{padding:9px 2px!important;min-height:48px;font-size:.62rem!important;letter-spacing:-.02em;gap:4px!important}
+ #omega-apps-row .omega-app-btn svg{display:none!important}
+ #sec-chat-simple{border-radius:20px!important;padding:14px!important;min-height:calc(100dvh - 178px)}
+ #omegaSimpleSend{padding:0 14px!important}
+ #omegaSimpleLog .bubble{max-width:94%!important}
+}
+</style>
+<!-- STABILITE CELLULAIRE PERMANENTE (2026-12-12, ordre Steve : aucun glissement/zoom parasite, affichage stable, et ca demeure) : bloc a reappliquer tel quel a chaque future poussee des 16 sites. Ne pas retirer. -->
+<style id="fame-stabilite-cellulaire">
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
+body{position:relative;touch-action:manipulation;overscroll-behavior-x:none}
+img,video,canvas,svg,iframe,table{max-width:100%}
+img,video{height:auto}
+pre{max-width:100%;overflow-x:auto}
+input,select,textarea{max-width:100%}
+</style>
+<script id="fame-stabilite-cellulaire-script">
+(function(){var meta=document.querySelector('meta[name="viewport"]');if(!meta)return;var original=meta.getAttribute('content')||'width=device-width, initial-scale=1';var timer=null;var pending=null;function reset(){var vv=window.visualViewport;if(vv&&Math.abs(vv.scale-1)<0.01)return;meta.setAttribute('content',original+', maximum-scale=1');clearTimeout(timer);timer=setTimeout(function(){meta.setAttribute('content',original);},350);}function schedule(){clearTimeout(pending);pending=setTimeout(reset,2000);}function cancel(){clearTimeout(pending);}function onEnd(e){if(!e.touches||e.touches.length===0)schedule();}document.addEventListener('touchstart',cancel,{passive:true});document.addEventListener('gesturestart',cancel,{passive:true});document.addEventListener('touchend',onEnd,{passive:true});document.addEventListener('touchcancel',onEnd,{passive:true});document.addEventListener('gestureend',schedule,{passive:true});})();
+</script>
+
+<!-- OMEGA AI page fixe cellulaire (Steve, 2026-12-12) : ouverture a l'echelle 1,
+     page entiere visible, aucun zoom ni focus automatique sur la boite grise.
+     Stabilite permanente conservee : pincement 2 doigts libre, retour 2 s. -->
+<style id="omega-page-fixe-cellulaire">
+@media (max-width:900px){
+  html,body{width:100%!important;max-width:100%!important;overflow-x:clip!important;-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
+  body{position:relative!important;touch-action:manipulation!important;overscroll-behavior-x:none!important}
+  .wrap{width:100%!important;max-width:100%!important;margin:0 auto!important;padding:10px 10px 12px!important;box-sizing:border-box!important}
+  #omega-top-zone,#omega-apps-row,#sec-chat-simple{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+  #sec-chat-simple{display:flex!important;flex-direction:column!important;min-height:0!important;height:calc(100dvh - 154px)!important;max-height:calc(100dvh - 154px)!important;margin:0!important;padding:14px!important;overflow:hidden!important}
+  #omegaSimpleLog{flex:1 1 auto!important;min-height:0!important;max-height:none!important;width:100%!important;max-width:100%!important;overflow-y:auto!important;overflow-x:hidden!important;box-sizing:border-box!important}
+  #omegaSimpleLog .bubble{max-width:100%!important;box-sizing:border-box!important;overflow-wrap:anywhere!important}
+  #omegaSimpleForm{flex:0 0 auto!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+  #omegaSimpleInput{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;font-size:16px!important;line-height:1.35!important}
+  input,select,textarea{max-width:100%!important;font-size:16px!important}
+  img,video,canvas,svg,iframe,table{max-width:100%!important}
+}
+</style>
+<script id="omega-page-fixe-ouverture">
+(function(){
+  try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+  function pageFixe(){
+    var active=document.activeElement;
+    if(active&&/^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName)&&!window.__omegaUserFocus)active.blur();
+    window.scrollTo(0,0);
+  }
+  document.addEventListener('pointerdown',function(){window.__omegaUserFocus=true;},{once:true,passive:true});
+  document.addEventListener('touchstart',function(){window.__omegaUserFocus=true;},{once:true,passive:true});
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',pageFixe,{once:true});
+  else pageFixe();
+  window.addEventListener('pageshow',function(){requestAnimationFrame(pageFixe);});
+})();
+</script>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<script src="assets/a07-connect.js" defer></script>
+<!-- OMEGA STABILITE TOTALE ANTI-ZOOM (2026-12-12, ordre Steve : interface ne bouge plus sur zoom) -->
+<style id="omega-stabilite-totale-anti-zoom">
+html,body{width:100%!important;max-width:100%!important;overflow-x:clip!important;overscroll-behavior:none!important;-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
+body{touch-action:pan-y!important}
+*,*::before,*::after{touch-action:pan-y}
+input,select,textarea{font-size:16px!important}
+</style>
+<script id="omega-stabilite-totale-anti-zoom-script">
+(function(){'use strict';var meta=document.querySelector('meta[name="viewport"]');var locked='width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover';function lock(){if(meta&&meta.getAttribute('content')!==locked)meta.setAttribute('content',locked);}lock();['gesturestart','gesturechange','gestureend'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault();lock();},{passive:false});});document.addEventListener('touchmove',function(e){if(e.touches&&e.touches.length>1){e.preventDefault();lock();}},{passive:false});document.addEventListener('dblclick',function(e){e.preventDefault();lock();},{passive:false});document.addEventListener('wheel',function(e){if(e.ctrlKey||e.metaKey){e.preventDefault();lock();}},{passive:false});document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&['+','-','=','0'].indexOf(e.key)>-1){e.preventDefault();lock();}});if(window.visualViewport){window.visualViewport.addEventListener('resize',lock);window.visualViewport.addEventListener('scroll',lock);}window.addEventListener('orientationchange',function(){setTimeout(lock,50);});})();
+</script>
+</head><body data-app-page="omega"><a href="#main" class="skip-link">Aller au contenu</a><div class="wrap" id="main"><div id="omega-top-zone"><div class="omega-topbar"><header class="omega-hero"><img class="omega-mega-logo" src="data:image/png;base64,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" alt="OMEGA AI" width="512" height="512" / loading="lazy" decoding="async"><h1 class="omega-wordmark">OMEGA AI</h1></header><div class="omega-top-actions"><button type="button" id="omega-work-btn" aria-expanded="false" aria-controls="omega-work" data-fr="Travail" data-en="Work">Travail</button><button type="button" id="omega-menu-btn" aria-expanded="false" aria-controls="omega-rest" aria-label="Menu" title="Menu">☰</button></div></div><nav id="omega-apps-row" aria-label="Applications Fame Software"><a class="omega-app-btn" href="https://thefamecorporation.github.io/relay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="2.5"/><circle cx="17" cy="5.5" r="2.5"/><circle cx="17" cy="18.5" r="2.5"/><path d="M8.2 10.8 14.8 6.7M8.2 13.2l6.6 4.1"/></svg><span>Relay</span></a><a class="omega-app-btn" href="https://thefamecorporation.github.io/marketpulse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 20h18"/><path d="M5 16l4.5-5 3.5 3L18.5 7"/><path d="M14.5 7h4v4"/></svg><span>MarketPulse</span></a><a class="omega-app-btn" href="https://thefamecorporation.github.io/business-ultimum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M9 7.5V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v1.5M3 13h18"/></svg><span>Business Ultimum</span></a><a class="omega-app-btn" href="https://thefamecorporation.github.io/zeta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 2.5v5c0 4.8-3 8.4-7 10.5C8 18.9 5 15.3 5 10.5v-5z"/></svg><span>Zeta</span></a><a class="omega-app-btn" href="https://thefamecorporation.github.io/wb1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 7V4M14 7V4M10 20v-3M14 20v-3M7 10H4M7 14H4M20 10h-3M20 14h-3"/></svg><span>WB1</span></a><a class="omega-app-btn" href="https://thefamecorporation.github.io/xchange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h13M13.5 4.5 17 8l-3.5 3.5M20 16H7M10.5 12.5 7 16l3.5 3.5"/></svg><span>XchanGe</span></a></nav><section id="sec-chat-simple" data-nav-section="nav-om-chat-simple" data-nav-group="omega"><div class="omega-final-status"><span class="omega-final-dot" aria-hidden="true"></span><span data-fr="Session sécurisée • Protocole Bunker v4 • Serveur v1.3.76" data-en="Secure session • Protocol Bunker v4 • Server v1.3.76">Session sécurisée • Protocole Bunker v4 • Serveur v1.3.76</span></div><div class="msg err" id="omegaSimpleBug" role="alert" hidden></div><style id="ic-omega-style">
+.ic-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+ padding:10px 14px;border:1px solid rgba(255,255,255,.14);border-radius:14px;margin:0 0 12px;
+ font-size:.82rem;letter-spacing:.04em}
+.ic-bar b{letter-spacing:.08em}
+.ic-state{opacity:.85}
+.ic-empty{padding:22px 16px;border:1px dashed rgba(255,255,255,.25);border-radius:14px;
+ text-align:center;margin:0 0 12px}
+.ic-empty p{margin:6px 0 0;opacity:.85}
+.ic-foot{padding:8px 14px;font-size:.8rem;opacity:.85;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ic-tickers{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px;margin-top:14px;overflow-x:auto}
+.ic-tickers table{width:100%;border-collapse:collapse;font-size:.92rem}
+.ic-tickers th,.ic-tickers td{padding:8px 10px;text-align:left;border-bottom:1px solid rgba(255,255,255,.08)}
+.ic-tickers th{letter-spacing:.08em;font-size:.78rem;opacity:.8}
+</style>
+<div class="ic-bar" id="ic-omega-conv-bar">
+ <b data-fr="CONVERSATION • OMEGA AI" data-en="CONVERSATION • OMEGA AI">CONVERSATION • OMEGA AI</b>
+ <span class="ic-state" id="ic-omega-conv-state" data-fr="Aucun message pour l'instant" data-en="No message yet">Aucun message pour l'instant</span>
+</div>
+<div class="ic-empty" id="ic-omega-empty">
+ <strong data-fr="Conversation vide" data-en="Empty conversation">Conversation vide</strong>
+ <p data-fr="Rien n'est affiché à la place : écrivez votre demande ci-dessous, la vraie réponse d'OMEGA AI apparaîtra ici."
+    data-en="Nothing is shown instead: write your request below and OMEGA AI's real reply will appear here.">Rien n'est affiché à la place : écrivez votre demande ci-dessous, la vraie réponse d'OMEGA AI apparaîtra ici.</p>
+</div>
+<div class="chatlog omega-chat-log" id="omegaSimpleLog" aria-live="polite"></div><form id="omegaSimpleForm"><label class="flabel" for="omegaSimpleInput">Ton message à OMEGA</label><textarea id="omegaSimpleInput" rows="1" placeholder="Tapez votre message..." required></textarea><div class="form-row usage-row"><button type="button" class="btn" id="omegaSimpleRecordBtn">🎙 Enregistrer</button><button type="button" class="btn" id="omegaSimpleHistoryBtn">Historique <span class="omega-mini-logo" aria-hidden="true">Ω</span></button><button class="btn primary" type="submit" id="omegaSimpleSend">Envoyer</button></div><div class="form-row usage-row"><button type="button" class="btn" id="omegaSimpleDirBtn">Joindre un dossier</button><button type="button" class="btn" id="omegaSimpleAttachBtn">Joindre des fichiers</button><button type="button" class="btn" id="omegaSimpleShareBtn">Partager <span class="omega-mini-logo" aria-hidden="true">Ω</span></button></div><input type="file" id="omegaSimpleFileInput" multiple hidden /><input type="file" id="omegaSimpleDirInput" webkitdirectory hidden /></form><div class="msg" id="omegaSimpleMsg" role="status"></div>
+<div class="omega-final-foot">OMEGA AI • Protocol Bunker v4</div><div class="ic-foot" id="ic-omega-foot">
+ <span>OMEGA AI • Protocol Bunker v4</span>
+ <span data-fr="Connexion obligatoire — boîte de connexion V5" data-en="Sign-in required — V5 sign-in box">Connexion obligatoire — boîte de connexion V5</span>
+</div>
+<script id="ic-omega-script">(function(){
+ var log=document.getElementById("omegaSimpleLog"),empty=document.getElementById("ic-omega-empty"),
+     state=document.getElementById("ic-omega-conv-state");
+ if(!log||!empty||!state)return;
+ function sync(){var has=log.children.length>0||log.textContent.trim().length>0;
+  empty.hidden=has;
+  state.textContent=has?"Conversation en cours":"Aucun message pour l'instant";}
+ new MutationObserver(sync).observe(log,{childList:true,subtree:true,characterData:true});
+ sync();
+})();</script>
+</section></div><!-- /omega-top-zone --><section id="omega-work" hidden aria-label="Interface de travail"><h2 class="omega-work-title" data-fr="Interface de travail" data-en="Work interface">Interface de travail</h2><div class="copy-last-row"><button type="button" class="btn small" id="omegaSimpleCopyLast">Copier</button><span class="lang-group"><button type="button" class="btn small lang active" id="omegaLangFR" aria-pressed="true">FR</button><button type="button" class="btn small lang" id="omegaLangEN" aria-pressed="false">EN</button></span></div><div class="panel" id="omega-code-panel" hidden><h3 data-fr="Mon compte" data-en="My account">Mon compte</h3><p class="sub" data-fr="Un seul compte pour les 7 applications : ce code identifie votre compte partout." data-en="One account for all 7 applications: this code identifies your account everywhere.">Un seul compte pour les 7 applications : ce code identifie votre compte partout.</p><p id="omega-code-line"><span data-fr="Mon code identifiant : " data-en="My ID code: ">Mon code identifiant : </span><b id="omega-code-val">…</b> <button type="button" class="btn small" id="omega-code-copy" data-fr="Copier" data-en="Copy">Copier</button></p><div class="form-row" style="margin-top:12px"><label class="flabel" for="omega-code-input" data-fr="Retrouver un compte par son code" data-en="Find an account by its code">Retrouver un compte par son code</label><input type="search" id="omega-code-input" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="1234567890" aria-label="Code à 10 chiffres" /><button type="button" class="btn small" id="omega-code-search" data-fr="Rechercher" data-en="Search">Rechercher</button></div><div id="omega-code-result" aria-live="polite"></div></div><div class="panel" id="omega-creator-panel" hidden><h3 data-fr="Fiche client" data-en="Client Card">Fiche client</h3><div class="omega-creator-card" id="omega-creator-card"><p class="omega-creator-name-row"><b id="omega-creator-name">…</b></p><p id="omega-creator-handle-line"><span data-fr="Identifiant @ : " data-en="@ handle: ">Identifiant @ : </span><b id="omega-creator-handle">…</b></p><p id="omega-creator-code-line"><span data-fr="Code : " data-en="Code: ">Code : </span><b id="omega-creator-code">…</b> <button type="button" class="btn small" id="omega-creator-copy" data-fr="Copier" data-en="Copy">Copier</button></p><p id="omega-creator-email-line"><span data-fr="Courriel : " data-en="Email: ">Courriel : </span><b id="omega-creator-email">…</b></p><p id="omega-creator-badge-line"><span class="omega-creator-badge" id="omega-creator-badge" hidden><span class="omega-creator-badge-dot" aria-hidden="true"></span><span data-fr="Créateur — Diamant" data-en="Creator — Diamond">Créateur — Diamant</span></span></p><p id="omega-creator-profile-row"><a id="omega-creator-profile" href="https://thefamecorporation.github.io/xchange/profils.html" target="_blank" rel="noopener" data-fr="Voir le profil" data-en="View profile">Voir le profil</a></p><p class="sub" id="omega-creator-note" data-fr="Code identifiant — le même sur les 7 applications." data-en="ID code — the same across all 7 applications.">Code identifiant — le même sur les 7 applications.</p><h4 id="omega-creator-apps-title" data-fr="Applications" data-en="Applications">Applications</h4><ul class="omega-creator-apps" id="omega-creator-apps" aria-live="polite"></ul></div></div><div class="panel" id="omegaSimpleFiles" hidden><div class="p-head"><div><h3>Fichiers téléversés via cette boîte</h3><p class="sub" id="omegaSimpleFilesTotal">Aucun fichier pour l'instant.</p></div></div><div class="form-row"><input type="search" id="omegaSimpleFilesSearch" placeholder="Chercher un fichier…" aria-label="Chercher un fichier" /><button type="button" class="btn small" id="omegaSimpleFilesExport">Exporter la file (JSON)</button></div><div id="omegaSimpleFilesList" style="margin-top:10px"></div></div><div id="omega-drive-panel" style="margin-top:16px"></div><p class="omega-drive-unified"><a href="https://thefamecorporation.github.io/xchange/coffre.html" target="_blank" rel="noopener" data-fr="Boîte Drive unifiée — 3 espaces (XchanGe 100 Go · XchanGe 400 Go · OMEGA AI) ↗" data-en="Unified Drive box — 3 spaces (XchanGe 100 GB · XchanGe 400 GB · OMEGA AI) ↗">Boîte Drive unifiée — 3 espaces (XchanGe 100 Go · XchanGe 400 Go · OMEGA AI) ↗</a></p><div id="omega-messenger-panel" style="margin-top:16px"></div><div id="omega-agent-panel" style="margin-top:16px"></div></section><div id="omega-rest"><section id="omega-landing" aria-labelledby="omega-landing-title">
+<h2 id="omega-landing-title" data-fr="Votre assistant IA au centre de l'écosystème" data-en="Your AI assistant at the centre of the ecosystem">Votre assistant IA au centre de l'écosystème</h2>
+<p data-fr="OMEGA AI est l'assistant IA de Fame Software, au centre de l'écosystème : il route vos demandes vers le bon outil — recherche, création, aide et soutien technique — sur les 16 sites et les 7 applications." data-en="OMEGA AI is the Fame Software AI assistant, at the centre of the ecosystem: it routes your requests to the right tool — research, creation, help and technical support — across the 16 sites and 7 applications.">OMEGA AI est l'assistant IA de Fame Software, au centre de l'écosystème : il route vos demandes vers le bon outil — recherche, création, aide et soutien technique — sur les 16 sites et les 7 applications.</p>
+<p data-fr="Opéré par The Fame Corporation — Trois-Rivières, Canada." data-en="Operated by The Fame Corporation — Trois-Rivières, Canada.">Opéré par The Fame Corporation — Trois-Rivières, Canada.</p>
+<p data-fr="La connexion est obligatoire pour utiliser OMEGA AI : un seul compte pour les 7 applications, avec double vérification par PIN." data-en="Sign-in is required to use OMEGA AI: one account for all 7 applications, with double PIN verification.">La connexion est obligatoire pour utiliser OMEGA AI : un seul compte pour les 7 applications, avec double vérification par PIN.</p>
+<button type="button" id="omega-landing-login-btn" class="omega-landing-btn" data-fr="Se connecter" data-en="Sign in" data-fr-reconnect="Se reconnecter" data-en-reconnect="Reconnect">Se connecter</button>
+<p class="omega-landing-status" id="omega-landing-status" role="status" aria-live="polite"></p>
+</section><section id="omega-visitors-dashboard-section" aria-labelledby="omega-visitors-dashboard-title" style="background:#000000;color:#ffffff;padding:28px;margin:20px auto 0;max-width:1440px;box-sizing:border-box;">
+  <h2 id="omega-visitors-dashboard-title" data-fr="Visiteurs des 16 sites" data-en="Visitors across the 16 sites">Visiteurs des 16 sites</h2>
+  <p data-fr="Comptage local des visiteurs des 16 sites de l’écosystème Fame Software." data-en="Local visitor counts across the Fame Software ecosystem’s 16 sites.">Comptage local des visiteurs des 16 sites de l’écosystème Fame Software.</p>
+  <div id="omega-visitors-dashboard"></div>
+</section><section id="omega-infra-dashboard-section" aria-labelledby="omega-infra-dashboard-title" style="background:#000000;color:#ffffff;padding:28px;margin:20px auto 0;max-width:1440px;box-sizing:border-box;">
+  <h2 id="omega-infra-dashboard-title" data-fr="Analyse de l'infrastructure en temps réel" data-en="Real-time infrastructure analysis">Analyse de l'infrastructure en temps réel</h2>
+  <p data-fr="État de l'infrastructure complète des 16 sites et % du travail de développement total accompli — mesurés en direct par OMEGA AI." data-en="State of the full infrastructure across the 16 sites and % of total development work completed — measured live by OMEGA AI.">État de l'infrastructure complète des 16 sites et % du travail de développement total accompli — mesurés en direct par OMEGA AI.</p>
+  <div class="omega-infra-summary" style="margin:16px 0;">
+    <div style="font-size:1.6rem;font-family:Georgia,'Times New Roman',Times,serif;"><span data-fr="Développement total : " data-en="Total development: ">Développement total : </span><b id="omegaInfraTotal">—</b> <b id="omegaInfraPct">—</b></div>
+    <div style="margin:10px 0;height:14px;border:1px solid #ffffff;box-sizing:border-box;"><div id="omegaInfraBarFill" style="height:100%;width:0%;background:#ffffff;"></div></div>
+    <div id="omegaInfraServer">—</div>
+    <div><span data-fr="Dernière analyse : " data-en="Last analysis: ">Dernière analyse : </span><span id="omegaInfraMaj">—</span></div>
+  </div>
+  <div id="omegaInfraGrid"></div>
+  <div id="omegaInfraEvents" style="margin-top:12px;"></div>
+  <p class="msg" id="omegaInfraMsg" role="status"></p>
+  <p class="sub" data-fr="Méthode : baseline manuelle du recomptage 2026-12-09 (1 154/1 600 = 72,1 %) + deltas live prouvés par 64 sondes (cycle serveur toutes les 15 min). Aucun chiffre inventé." data-en="Method: manual baseline from the 2026-12-09 recount (1,154/1,600 = 72.1%) + live deltas proven by 64 probes (server cycle every 15 min). No invented figures.">Méthode : baseline manuelle du recomptage 2026-12-09 (1 154/1 600 = 72,1 %) + deltas live prouvés par 64 sondes (cycle serveur toutes les 15 min). Aucun chiffre inventé.</p>
+</section><footer class="omega-eco-footer"><p>OMEGA AI — <a href="https://thefamecorporation.github.io/thefamecorporation">The Fame Corporation</a> · © 2026</p><p id="omega-r3r-revenus-attendus" data-fr="Revenus R3R attendus — Free Music Distribution : 72,80 € (9 oct. 2026) + 61,79 € (11 déc. 2026) = 134,59 €, soit environ 216,69 $ CA (estimation, taux ~1,61) — en attente, non encaissé." data-en="Expected R3R revenue — Free Music Distribution: €72.80 (Oct. 9, 2026) + €61.79 (Dec. 11, 2026) = €134.59, about CAD 216.69 (estimate, rate ~1.61) — pending, not yet received.">Revenus R3R attendus — Free Music Distribution : 72,80 € (9 oct. 2026) + 61,79 € (11 déc. 2026) = 134,59 €, soit environ 216,69 $ CA (estimation, taux ~1,61) — en attente, non encaissé. / Expected R3R revenue — Free Music Distribution: €72.80 (Oct. 9, 2026) + €61.79 (Dec. 11, 2026) = €134.59, about CAD 216.69 (estimate, rate ~1.61) — pending, not yet received.</p><ul><li><a href="https://thefamecorporation.github.io/famesoftware">Fame Software</a></li><li><a href="https://thefamecorporation.github.io/r3rproduction">R3R Production</a></li><li><a href="https://r3rproduction.github.io/stevefame">Steve Fame</a></li><li><a href="https://thefamecorporation.github.io/relay">Relay</a></li><li><a href="https://thefamecorporation.github.io/marketpulse">MarketPulse</a></li><li><a href="https://thefamecorporation.github.io/business-ultimum">Business Ultimum</a></li><li><a href="https://thefamecorporation.github.io/zeta">Zeta</a></li><li><a href="https://thefamecorporation.github.io/wb1">WB1</a></li><li><a href="https://thefamecorporation.github.io/xchange">XchanGe</a></li></ul></footer></div><!-- /omega-rest --></div><div id="omega-login-host"><!-- Boite de connexion (fame-pin + empreinte) injectee par JS au clic sur « Se connecter » — aucun champ d'identifiant dans le HTML servi. --></div><noscript><div style="max-width:880px;margin:16px auto 0;padding:0 16px;color:#ffffff;background:#000000;font-family:Georgia,'Times New Roman',Times,serif;font-size:.95rem;line-height:1.5"><b>JavaScript est désactivé.</b> OMEGA AI a besoin de JavaScript pour sa boîte de chat — rien n'est affiché à la place, réel ou rien.</div></noscript><script src="assets/fame-core.js" defer></script><script src="assets/fame-webauthn.js" defer></script><script>document.addEventListener("DOMContentLoaded",function(){window.FameWebAuthn&&FameWebAuthn.init({app:"omega-ai",manageCredentials:false})});</script><script src="assets/fame-cache.js" defer></script><script src="assets/fame-pin.js" defer></script><script src="assets/fame-trusted-device.js" defer></script><script src="assets/js/fame-privacy-lockdown.js" defer></script>
+<!-- Vie privée (Steve, 2026-12-08) : fame-privacy-lockdown.js v1.0.0 — données personnelles = compte connecté seulement, même pour le compte créateur ; données compilées chiffrées AES-256-GCM + ECDH P-384. Chargé AVANT la gate. -->
+<script src="assets/omega-access-gate.js" defer></script>
+<script src="assets/login-box-v5.js" defer></script><script src="assets/omega-code.js" defer></script><script src="assets/omega-creator.js" defer></script><script src="assets/omega-command.js" defer></script><script>document.addEventListener("DOMContentLoaded",function(){window.FamePin&&FamePin.init({app:"omega-ai"})});</script><script>"use strict";var omegaDeferredStarted={};function omegaLoadDeferred(key,src,onErr){if(!omegaDeferredStarted[key]){omegaDeferredStarted[key]=!0;var s=document.createElement("script");s.src=src,s.onerror=function(){omegaDeferredStarted[key]=!1,onErr&&onErr()},document.head.appendChild(s)}}function omegaWatchDeferred(key,src,el){var fired=!1,tries=0,io=null;function onErr(){fired=!1,tries++,tries<3&&(io?setTimeout(function(){io.observe(el)},2000):setTimeout(go,2000))}function go(){fired||(fired=!0,omegaLoadDeferred(key,src,onErr))}if(el&&"IntersectionObserver"in window){io=new IntersectionObserver(function(entries){entries.forEach(function(en){en.isIntersecting&&(go(),io.disconnect())})},{rootMargin:"1000px 0px"});io.observe(el)}else go()}omegaWatchDeferred("chat-simple","assets/omega-chat-simple.js",document.getElementById("sec-chat-simple"));</script><script>
+(function(){
+var I18N={
+fr:{copy:"Copier",label:"Ton message à OMEGA",ph:"Écris ta demande — OMEGA route tout seul…",record:"🎙 Enregistrer",history:"Historique ",send:"Envoyer",dir:"Joindre un dossier",attach:"Joindre des fichiers",share:"Partager ",welcome:"Bienvenue sur OMEGA AI — une seule boîte de chat. Tape /aide pour voir toutes les commandes."},
+en:{copy:"Copy",label:"Your message to OMEGA",ph:"Type your request — OMEGA routes it on its own…",record:"🎙 Record",history:"History ",send:"Send",dir:"Attach a folder",attach:"Attach files",share:"Share ",welcome:"Welcome to OMEGA AI — a single chat box. Type /aide to see all commands."}
+};
+function $(id){return document.getElementById(id);}
+function setLang(l){
+if(!I18N[l])l="fr";
+var t=I18N[l];
+try{localStorage.setItem("omega-lang",l);}catch(e){}
+document.documentElement.lang=l;
+var b=$("omegaSimpleCopyLast");if(b)b.textContent=t.copy;
+var lb=document.querySelector('label[for="omegaSimpleInput"]');if(lb)lb.textContent=t.label;
+var ta=$("omegaSimpleInput");if(ta)ta.setAttribute("placeholder",t.ph);
+var map={omegaSimpleRecordBtn:t.record,omegaSimpleHistoryBtn:t.history,omegaSimpleSend:t.send,omegaSimpleDirBtn:t.dir,omegaSimpleAttachBtn:t.attach,omegaSimpleShareBtn:t.share};
+Object.keys(map).forEach(function(id){var el=$(id);if(el&&el.childNodes[0])el.childNodes[0].nodeValue=map[id];});
+var fr=$("omegaLangFR"),en=$("omegaLangEN");
+if(fr){fr.classList.toggle("active",l==="fr");fr.setAttribute("aria-pressed",l==="fr"?"true":"false");}
+if(en){en.classList.toggle("active",l==="en");en.setAttribute("aria-pressed",l==="en"?"true":"false");}
+document.querySelectorAll("#omegaSimpleLog .bubble.omega .body").forEach(function(bd){if(bd.textContent.indexOf("Bienvenue sur OMEGA AI")===0||bd.textContent.indexOf("Welcome to OMEGA AI")===0)bd.textContent=t.welcome;});
+}
+window.omegaSetLang=setLang;
+var saved="fr";try{saved=localStorage.getItem("omega-lang")||"fr";}catch(e){}
+if(saved!=="fr")setLang(saved);
+var fr=$("omegaLangFR"),en=$("omegaLangEN");
+if(fr)fr.addEventListener("click",function(){setLang("fr");});
+if(en)en.addEventListener("click",function(){setLang("en");});
+var log=$("omegaSimpleLog");
+if(log&&window.MutationObserver){new MutationObserver(function(){var cur="fr";try{cur=localStorage.getItem("omega-lang")||"fr";}catch(e){}if(cur!=="fr")setLang(cur);}).observe(log,{childList:true});}
+})();
+</script>
+<script>
+/* Accueil sans connexion (2026-12-08) : FR/EN de l'accueil (motif data-fr/data-en)
+   + clic « Se connecter » -> OmegaGate.requestLogin(). La boite de connexion
+   n'est injectee qu'a ce moment-la. */
+(function () {
+  function applyLandingLang(l) {
+    document.querySelectorAll("#omega-landing [data-fr]").forEach(function (el) {
+      var mode = (el.id === "omega-landing-login-btn" && el.getAttribute("data-omega-landing-mode") === "reconnect") ? "-reconnect" : "";
+      var v = el.getAttribute("data-" + l + mode);
+      if (v !== null) el.textContent = v;
+    });
+  }
+  function currentLang() { try { return localStorage.getItem("omega-lang") || "fr"; } catch (e) { return "fr"; } }
+  window.omegaLandingApplyLang = function (l) { applyLandingLang(l === "en" ? "en" : "fr"); };
+  if (window.omegaSetLang) {
+    var _omegaSetLang = window.omegaSetLang;
+    window.omegaSetLang = function (l) { _omegaSetLang(l); applyLandingLang(l); };
+  }
+  applyLandingLang(currentLang() === "en" ? "en" : "fr");
+  document.addEventListener("DOMContentLoaded", function () {
+    var btn = document.getElementById("omega-landing-login-btn");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      if (window.OmegaGate && OmegaGate.requestLogin) { OmegaGate.requestLogin(); return; }
+      var st = document.getElementById("omega-landing-status");
+      if (st) st.textContent = currentLang() === "en" ? "Loading\u2026" : "Chargement\u2026";
+      var tries = 0;
+      var timer = setInterval(function () {
+        tries++;
+        if (window.OmegaGate && OmegaGate.requestLogin) { clearInterval(timer); OmegaGate.requestLogin(); }
+        else if (tries > 20) {
+          clearInterval(timer);
+          if (st) st.textContent = currentLang() === "en" ? "Sign-in is unavailable right now. Please reload the page." : "Connexion indisponible pour l'instant. Rechargez la page.";
+        }
+      }, 250);
+    });
+  });
+})();
+</script>
+<script>
+/* Boîte de connexion OMEGA AI : gérée par assets/omega-access-gate.js v1.6
+   (connexion obligatoire sans contournement, déconnexion auto après 1 h sans
+   utilisation, une seule session par compte). L'ancien blocage appelait
+   pin.openLoginBox(), qui n'existe pas dans FamePin — supprimé. */
+</script>
+<!-- Visiteurs des 16 sites — FameVisitors v1.0.0 (comptage local, aucune donnée personnelle) -->
+<script>window.FAME_VISITORS_SITE = "omega-ai";</script>
+<script src="assets/js/fame-ultra-nano-store.js"></script>
+<script src="assets/js/fame-visitors.js"></script>
+<script src="assets/js/omega-visitors.js"></script>
+<!-- Médias dans la boîte de réponse — OmegaMedia v1.0.0 (images, vidéos, audios + bouton Télécharger par média) -->
+<script src="assets/js/omega-media.js"></script>
+<!-- ZIP côté client — FameZip v1.0.0 (regrouper plusieurs fichiers en un seul ZIP avant l'envoi sur Drive : analyse, compression, ZIP ; gain affiché ; décompression à la récupération) -->
+<script src="assets/js/fame-zip.js"></script>
+<!-- Compression maximale avant envoi — OmegaCompression v1.0.0 (analyse + WebP/JPEG, 720p, Opus, gzip/Ultra-Nano ; l'original n'est jamais stocké, seul le compressé va sur Drive) -->
+<script src="assets/js/omega-compression.js"></script>
+<!-- Google Drive — OmegaDrive v1.3.0 (mes créations OMEGA AI : connexion, dossier « OMEGA AI », exports, envoi compressé) -->
+<script src="assets/js/fame-hot-cold.js"></script>
+<script src="assets/js/omega-drive.js"></script>
+<!-- Socle autogestion v2.2 (16 sites assistants, file de tâches, balayage quotidien, assistants gratuits, Ultra-Nano) — chargé avant les modules v3 -->
+<script src="assets/js/fame-autogestion/routeur-v2.js"></script>
+<script src="assets/js/fame-autogestion/file-taches.js"></script>
+<script src="assets/js/fame-autogestion/omega-conducteur.js"></script>
+<script src="assets/js/fame-autogestion/assistants-gratuits.js"></script>
+<script src="assets/js/fame-autogestion/omega-ultra-nano.js"></script>
+<!-- Autonomie v3.0.0 — mémoire persistante, auto-analyse quotidienne, auto-amélioration, file de tâches v3, conducteur v3 -->
+<script src="assets/js/omega-memory.js"></script>
+<script src="assets/js/omega-auto-analyse.js"></script>
+<script src="assets/js/omega-self-improve.js"></script>
+<script src="assets/js/omega-task-queue.js"></script>
+<script src="assets/js/omega-autogestion-v3.js"></script>
+<!-- Pipeline d'envoi — decideUpload() avant chaque envoi Drive (chaud/froid + compression maximale + ZIP strict, Drive 100 Go famesoftwaresupport@gmail.com) -->
+<script src="assets/js/omega-upload-pipeline.js"></script>
+<script>
+  (function () {
+    function mountDrive() {
+      var el = document.getElementById("omega-drive-panel");
+      if (el && window.OmegaDrive) OmegaDrive.mountPanel(el);
+    }
+    /* Autonomie v3.0.0 : crée le système (détection des modules chargés),
+       expose window.OmegaSystem + le niveau d'autonomie, et branche le
+       pipeline d'envoi (decideUpload avant chaque envoi Drive). Ne bloque
+       jamais la console : en cas d'erreur, OMEGA AI reste utilisable. */
+    function initOmegaV3() {
+      try {
+        if (window.OmegaAutogestionV3 && typeof window.OmegaAutogestionV3.creerSysteme === "function") {
+          window.OmegaSystem = window.OmegaAutogestionV3.creerSysteme();
+          var dash = window.OmegaSystem.tableauDeBord();
+          window.OmegaAutonomyLevel = dash.niveauAutonomie;
+          if (window.console && console.info) console.info("OMEGA AI v3 — niveau d'autonomie " + dash.niveauAutonomie + " (" + dash.niveauNom + "), " + dash.modulesPresents + "/" + dash.modulesTotal + " modules.");
+        }
+        if (window.OmegaUploadPipeline && typeof window.OmegaUploadPipeline.install === "function") window.OmegaUploadPipeline.install();
+      } catch (e) {}
+    }
+    function start() { mountDrive(); initOmegaV3(); }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+    else start();
+  })();
+</script>
+<script>
+  (function () {
+    var el = document.getElementById("omega-visitors-dashboard");
+    if (el && window.OmegaVisitors) {
+      var lang = (document.documentElement.lang || "fr").slice(0, 2) === "en" ? "en" : "fr";
+      OmegaVisitors.renderDashboard(el, lang);
+    }
+  })();
+</script>
+<!-- Messagerie Kit1 <-> Kit2 via OMEGA AI — OmegaMessenger v1.0.0 (boîte console, file persistante localStorage + IndexedDB + Drive 100 Go famesoftwaresupport@gmail.com, compression maximale + ZIP strict des pièces jointes, original jamais stocké, aucun message Kit1 simulé) -->
+<script src="assets/js/omega-messenger.js"></script>
+<script>
+  (function () {
+    function mountMessenger() {
+      var el = document.getElementById("omega-messenger-panel");
+      if (el && window.OmegaMessenger) OmegaMessenger.mountPanel(el);
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mountMessenger);
+    else mountMessenger();
+  })();
+</script>
+<!-- Agent autonome OMEGA AI v1.0.0 (9 déc. 2026, Steve) : chat branché sur /api/omega/generate puis /api/omega/ask, créations via les vraies routes, tâches v3, mémoire locale, cartes d'approbation. Aucune simulation. -->
+<script src="assets/js/omega-agent.js"></script>
+<script>
+  (function () {
+    function mountAgent() {
+      var el = document.getElementById("omega-agent-panel");
+      if (el && window.OmegaAgent) OmegaAgent.mountPanel(el);
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mountAgent);
+    else mountAgent();
+  })();
+</script>
+<!-- Connexion GitHub complete OMEGA AI (13 dec. 2026, ordre de Steve) : bouton Connecter GitHub, etat via /api/omega/github/status du serveur de Steve, aucun jeton dans le navigateur, repli lecture publique. -->
+<script src="assets/js/omega-github.js"></script>
+<script>
+  (function () {
+    function mountGithub() {
+      var el = document.getElementById("omega-github-panel");
+      if (el && window.OmegaGithub) OmegaGithub.mountPanel(el);
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mountGithub);
+    else mountGithub();
+  })();
+</script>
+<script src="assets/js/fame-version.js"></script>
+<script src="assets/js/fame-portails-applications.js"></script>
+<script src="assets/ecosystem-pulse.js" data-site="omega-ai" data-version="1.3.74" defer></script>
+<script src="assets/omega-infra.js" defer></script>
+
+<script>
+/* Bouton menu (Steve, 2026-12-09 22:45) : tout le reste de la page
+   (portails, accueil, visiteurs, infra, pied) est derrière le menu.
+   La zone haute (lecture + écriture + 6 boutons) reste épinglée en haut. */
+(function () {
+  function toggleMenu(open) {
+    var btn = document.getElementById("omega-menu-btn");
+    if (!btn) return;
+    var willOpen = typeof open === "boolean" ? open : !document.body.classList.contains("omega-menu-open");
+    document.body.classList.toggle("omega-menu-open", willOpen);
+    btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+    if (willOpen) {
+      try {
+        var rest = document.getElementById("omega-rest");
+        var zone = document.getElementById("omega-top-zone");
+        if (rest && zone) {
+          var y = rest.getBoundingClientRect().top + window.pageYOffset - zone.offsetHeight - 8;
+          if (y < 0) y = 0;
+          window.scrollTo({ top: y, behavior: "smooth" });
+        }
+      } catch (e) {}
+    }
+  }
+  window.omegaToggleMenu = toggleMenu;
+  document.addEventListener("DOMContentLoaded", function () {
+    var btn = document.getElementById("omega-menu-btn");
+    if (btn) btn.addEventListener("click", function () { toggleMenu(); });
+  });
+})();
+</script>
+<script>window.BUNKER_SITE_SLUG = "omega-ai";</script>
+<script src="assets/bunker-protocol.js" defer></script>
+<nav class="omega-eco-nav" aria-label="Nos portails"><span class="omega-eco-title">Nos portails</span><ul><li><a href="https://thefamecorporation.github.io/famesoftware">Fame Software</a></li><li><a href="https://thefamecorporation.github.io/thefamecorporation">The Fame Corporation</a></li><li><a href="https://thefamecorporation.github.io/r3rproduction">R3R Production</a></li><li><a href="https://r3rproduction.github.io/stevefame">Steve Fame</a></li><li><a href="https://r3rproduction.github.io/famestyle">Fame Style</a></li><li><a href="https://r3rproduction.github.io/chikas">Chikas</a></li><li><a href="https://r3rproduction.github.io/elpadredelacornus">El-Padré de la Cornus</a></li><li><a href="https://r3rproduction.github.io/kingcognacbear">King Cognac Bear</a></li><li><a href="https://r3rproduction.github.io/ftn">F.T.N.</a></li><li><a href="https://thefamecorporation.github.io/relay">Relay</a></li><li><a href="https://thefamecorporation.github.io/marketpulse">MarketPulse</a></li><li><a href="https://thefamecorporation.github.io/business-ultimum">Business Ultimum</a></li><li><a href="https://thefamecorporation.github.io/zeta">Zeta</a></li><li><a href="https://thefamecorporation.github.io/wb1">WB1</a></li><li><a href="https://thefamecorporation.github.io/xchange">XchanGe</a></li></ul></nav>
+<style id="fame-prix-badges-css">
+.fame-prix-badges{max-width:1180px;margin:48px auto;padding:28px 20px;background:#050505;color:#fff;border:1px solid #333;border-radius:18px;font-family:inherit}
+.fame-prix-badges h2{margin:0 0 8px;font-size:clamp(24px,4vw,38px)}
+.fame-prix-badges .fpb-sub{color:#cfcfcf;margin:0 0 20px}
+.fpb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0 26px}
+.fpb-card{background:#111;border:1px solid #333;border-radius:14px;padding:16px}
+.fpb-card h3{margin:0 0 8px;font-size:17px}.fpb-price{font-size:20px;font-weight:800;margin:0}
+.fpb-white{border-top:4px solid #fff}.fpb-blue{border-top:4px solid #2f7bff}.fpb-red{border-top:4px solid #e33}
+.fpb-gold{border-top:4px solid #d4af37}.fpb-platinum{border-top:4px solid #c0c8d0}.fpb-diamond{border-top:4px solid #7fe7ff}
+.fpb-note{color:#ddd}.fpb-bundle{border:1px solid #d4af37;border-radius:14px;padding:16px;background:#171307}
+</style>
+<!-- PRIX-BADGES-2026 START --><section class="fame-prix-badges" id="prix-badges" aria-label="Prix et badges">
+<h2 data-fr="Prix et badges — OMEGA AI" data-en="Prices and badges — OMEGA AI">Prix et badges — OMEGA AI</h2>
+<p class="fpb-sub" data-fr="Prix de lancement en dollars US par mois. Montée tous les 6 mois sur 5 ans jusqu’au prix de marché." data-en="Launch prices in US dollars per month. Rising every 6 months over 5 years to market price.">Prix de lancement en dollars US par mois. Montée tous les 6 mois sur 5 ans jusqu’au prix de marché.</p>
+<div class="fpb-grid"><article class="fpb-card fpb-white"><h3 data-fr="Badge Blanc" data-en="White badge">Badge Blanc</h3><p class="fpb-price" data-fr="Gratuit" data-en="Free">Gratuit</p><p data-fr="OMEGA AI seulement" data-en="OMEGA AI only">OMEGA AI seulement</p></article><article class="fpb-card fpb-blue"><h3 data-fr="Badge Bleu" data-en="Blue badge">Badge Bleu</h3><p class="fpb-price" data-fr="9,99 $ US/mois" data-en="US$9.99/month">9,99 $ US/mois</p><p data-fr="OMEGA AI + 1 assistant(s) au choix" data-en="OMEGA AI + 1 assistant(s) of your choice">OMEGA AI + 1 assistant(s) au choix</p></article><article class="fpb-card fpb-red"><h3 data-fr="Badge Rouge" data-en="Red badge">Badge Rouge</h3><p class="fpb-price" data-fr="14,99 $ US/mois" data-en="US$14.99/month">14,99 $ US/mois</p><p data-fr="OMEGA AI + 2 assistant(s) au choix" data-en="OMEGA AI + 2 assistant(s) of your choice">OMEGA AI + 2 assistant(s) au choix</p></article><article class="fpb-card fpb-gold"><h3 data-fr="Badge Or" data-en="Gold badge">Badge Or</h3><p class="fpb-price" data-fr="24,99 $ US/mois" data-en="US$24.99/month">24,99 $ US/mois</p><p data-fr="OMEGA AI + 3 assistant(s) au choix" data-en="OMEGA AI + 3 assistant(s) of your choice">OMEGA AI + 3 assistant(s) au choix</p></article><article class="fpb-card fpb-platinum"><h3 data-fr="Badge Platine" data-en="Platinum badge">Badge Platine</h3><p class="fpb-price" data-fr="39,99 $ US/mois" data-en="US$39.99/month">39,99 $ US/mois</p><p data-fr="OMEGA AI + 5 assistant(s) au choix" data-en="OMEGA AI + 5 assistant(s) of your choice">OMEGA AI + 5 assistant(s) au choix</p></article><article class="fpb-card fpb-diamond"><h3 data-fr="Badge Diamant" data-en="Diamond badge">Badge Diamant</h3><p class="fpb-price" data-fr="59,99 $ US/mois" data-en="US$59.99/month">59,99 $ US/mois</p><p data-fr="7 IA, toutes les options" data-en="7 AIs, every option">7 IA, toutes les options</p></article></div>
+<p class="fpb-note" data-fr="Blanc : plein accès OMEGA AI seulement, aucun assistant. Bleu +1 assistant au choix, Rouge +2, Or +3, Platine +5 parmi 6, Diamant : 7 IA, toutes les options." data-en="White: full OMEGA AI access only, no assistants. Blue +1 assistant of your choice, Red +2, Gold +3, Platinum +5 among 6, Diamond: 7 AIs, every option.">Blanc : plein accès OMEGA AI seulement, aucun assistant. Bleu +1 assistant au choix, Rouge +2, Or +3, Platine +5 parmi 6, Diamant : 7 IA, toutes les options.</p>
+<p class="fpb-note" data-fr="Paiement des abonnements : bientôt disponible. Aucun montant n’est débité depuis cette section." data-en="Subscription payment: coming soon. No amount is charged from this section.">Paiement des abonnements : bientôt disponible. Aucun montant n’est débité depuis cette section.</p>
+</section><!-- PRIX-BADGES-2026 END -->
+<!-- BOUTON-PARTAGER-2026 START -->
+<section id="fame-share-site" aria-label="Partager" style="max-width:900px;margin:28px auto;padding:20px;text-align:center;background:#000;color:#fff;border:2px solid #d40000;border-radius:18px;font-family:inherit">
+<button id="fame-share-button" type="button" style="min-height:56px;padding:14px 34px;font-size:20px;font-weight:800;background:#fff;color:#000;border:3px solid #d40000;border-radius:999px;cursor:pointer">Partager</button>
+<div id="fame-share-fallback" hidden style="margin-top:16px;line-height:2.2">
+<a id="fame-share-facebook" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fthefamecorporation.github.io%2Fomega-ai" style="color:#fff;font-weight:700;margin:0 8px">Facebook</a>
+<a id="fame-share-x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=D%C3%A9couvrez%20OMEGA%20AI%20%3A%20votre%20assistant%20IA%20au%20centre%20de%20l%E2%80%99%C3%A9cosyst%C3%A8me%20Fame%20Software.&amp;url=https%3A%2F%2Fthefamecorporation.github.io%2Fomega-ai" style="color:#fff;font-weight:700;margin:0 8px">X</a>
+<a id="fame-share-whatsapp" target="_blank" rel="noopener" href="https://wa.me/?text=D%C3%A9couvrez%20OMEGA%20AI%20%3A%20votre%20assistant%20IA%20au%20centre%20de%20l%E2%80%99%C3%A9cosyst%C3%A8me%20Fame%20Software.%20https%3A%2F%2Fthefamecorporation.github.io%2Fomega-ai" style="color:#fff;font-weight:700;margin:0 8px">WhatsApp</a>
+<a id="fame-share-telegram" target="_blank" rel="noopener" href="https://t.me/share/url?url=https%3A%2F%2Fthefamecorporation.github.io%2Fomega-ai&amp;text=D%C3%A9couvrez%20OMEGA%20AI%20%3A%20votre%20assistant%20IA%20au%20centre%20de%20l%E2%80%99%C3%A9cosyst%C3%A8me%20Fame%20Software." style="color:#fff;font-weight:700;margin:0 8px">Telegram</a>
+<a id="fame-share-email" href="mailto:?subject=OMEGA%20AI&amp;body=D%C3%A9couvrez%20OMEGA%20AI%20%3A%20votre%20assistant%20IA%20au%20centre%20de%20l%E2%80%99%C3%A9cosyst%C3%A8me%20Fame%20Software.%20https%3A%2F%2Fthefamecorporation.github.io%2Fomega-ai" style="color:#fff;font-weight:700;margin:0 8px">Courriel</a>
+<button id="fame-share-copy" type="button" style="min-height:44px;padding:8px 18px;font-weight:800;background:#d40000;color:#fff;border:0;border-radius:999px;cursor:pointer">Copier le lien</button>
+<span id="fame-share-status" role="status" style="display:block"></span></div></section>
+<script>(function(){
+var title="OMEGA AI",fr="D\u00e9couvrez OMEGA AI : votre assistant IA au centre de l\u2019\u00e9cosyst\u00e8me Fame Software.",en="Discover OMEGA AI: your AI assistant at the heart of the Fame Software ecosystem.",url="https://thefamecorporation.github.io/omega-ai",storageKey="omega-lang";
+var section=document.getElementById('fame-share-site'),btn=document.getElementById('fame-share-button'),box=document.getElementById('fame-share-fallback'),status=document.getElementById('fame-share-status');
+var links={facebook:document.getElementById('fame-share-facebook'),x:document.getElementById('fame-share-x'),whatsapp:document.getElementById('fame-share-whatsapp'),telegram:document.getElementById('fame-share-telegram'),email:document.getElementById('fame-share-email'),copy:document.getElementById('fame-share-copy')};
+function norm(v){v=(''+(v||'')).toLowerCase();if(v.indexOf('en')===0)return'en';if(v.indexOf('fr')===0)return'fr';return null;}
+function detect(){
+ var be=document.getElementById('btn-en'),bf=document.getElementById('btn-fr');
+ function on(b){return !!(b&&(b.classList.contains('active')||b.getAttribute('aria-pressed')==='true'));}
+ if(on(be)&&!on(bf))return'en';if(on(bf)&&!on(be))return'fr';
+ try{var els=document.querySelectorAll('[data-fr][data-en]'),f=0,e=0,i,t;
+  for(i=0;i<els.length&&i<40;i++){var a=els[i].getAttribute('data-fr'),b=els[i].getAttribute('data-en');if(!a||!b||a===b)continue;t=(els[i].textContent||'').trim();if(t===b.trim())e++;else if(t===a.trim())f++;}
+  if(e>f)return'en';if(f>e)return'fr';}catch(err){}
+ if(storageKey){try{var s=norm(localStorage.getItem(storageKey));if(s)return s;}catch(err){}}
+ return norm(document.documentElement.lang)||'fr';
+}
+function refresh(){
+ var lang=detect(),text=lang==='en'?en:fr,q=encodeURIComponent;
+ btn.textContent=lang==='en'?'Share':'Partager';
+ section.setAttribute('aria-label',btn.textContent);
+ links.facebook.href='https://www.facebook.com/sharer/sharer.php?u='+q(url);
+ links.x.href='https://twitter.com/intent/tweet?text='+q(text)+'&url='+q(url);
+ links.whatsapp.href='https://wa.me/?text='+q(text+' '+url);
+ links.telegram.href='https://t.me/share/url?url='+q(url)+'&text='+q(text);
+ links.email.href='mailto:?subject='+q(title)+'&body='+q(text+' '+url);
+ links.email.textContent=lang==='en'?'Email':'Courriel';
+ links.copy.textContent=lang==='en'?'Copy link':'Copier le lien';
+ return {lang:lang,text:text};
+}
+btn.addEventListener('click',function(){
+ var cur=refresh();
+ if(navigator.share){navigator.share({title:title,text:cur.text,url:url}).catch(function(e){if(e&&e.name!=='AbortError')box.hidden=false;});}
+ else{box.hidden=!box.hidden;}
+});
+links.copy.addEventListener('click',function(){
+ var lang=detect(),done=function(){status.textContent=lang==='en'?'Link copied':'Lien copié';};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(done).catch(function(){status.textContent=url;});}
+ else{status.textContent=url;}
+});
+document.addEventListener('click',function(e){
+ var t=e.target;
+ if(t&&t.closest&&t.closest('#btn-fr,#btn-en,[data-lang],.lang button,.lang-switch button,.landing-lang button,.bu-landing-lang button,.zeta-lang-toggle,.lang-group button')){setTimeout(refresh,0);setTimeout(refresh,80);}
+},true);
+if(window.MutationObserver){
+ var obs=new MutationObserver(function(){refresh();});
+ obs.observe(document.documentElement,{attributes:true,attributeFilter:['lang','class']});
+ if(document.body)obs.observe(document.body,{attributes:true,attributeFilter:['class']});
+ ['btn-fr','btn-en'].forEach(function(id){var b=document.getElementById(id);if(b)obs.observe(b,{attributes:true,attributeFilter:['class','aria-pressed']});});
+}
+window.addEventListener('storage',refresh);
+refresh();
+})();</script>
+<!-- BOUTON-PARTAGER-2026 END -->
+<a class="bunker-badge" data-bunker-badge href="https://thefamecorporation.github.io/famesoftware#buy-bunker">
+  <span class="bunker-badge-line">PROTOCOLE BUNKER v4 | ENCRYPTION: AES-512-QUANTUM</span>
+</a>
+<script>
+(function () {
+  function setWork(open) {
+    var sec = document.getElementById("omega-work");
+    var btn = document.getElementById("omega-work-btn");
+    if (!sec) return;
+    var willOpen = typeof open === "boolean" ? open : sec.hidden;
+    sec.hidden = !willOpen;
+    document.body.classList.toggle("omega-work-open", willOpen);
+    if (btn) btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+    if (willOpen) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  document.addEventListener("DOMContentLoaded", function () {
+    var btn = document.getElementById("omega-work-btn");
+    if (btn) btn.addEventListener("click", function () { setWork(); });
+    var sec = document.getElementById("omega-work");
+    if (sec && "MutationObserver" in window) {
+      var panels = ["omega-code-panel", "omega-creator-panel", "omegaSimpleFiles",
+                    "omega-drive-panel", "omega-messenger-panel", "omega-agent-panel"];
+      var obs = new MutationObserver(function () {
+        for (var i = 0; i < panels.length; i++) {
+          var p = document.getElementById(panels[i]);
+          if (p && !p.hidden && (p.children.length || p.textContent.trim())) { setWork(true); return; }
+        }
+      });
+      panels.forEach(function (id) {
+        var p = document.getElementById(id);
+        if (p) obs.observe(p, { attributes: true, attributeFilter: ["hidden"], childList: true });
+      });
+    }
+  });
+})();
+</script>
+
+<!-- OMEGA AI 100% : acces direct createur (17e element) + sessions stables -->
+<script defer src="assets/fame-creator-direct.js"></script>
+<script defer src="assets/fame-session-stable.js"></script>
+<!-- PORTAILS-BAS 2026-12-11 : Nos portails toujours colles en bas, juste avant le badge Bunker v4 (ordre Steve) -->
+<script>(function(){"use strict";function place(){try{var badge=document.querySelector("[data-bunker-badge]");if(!badge||!badge.parentNode)return;["#nos-portails-applications","#nos-portails","#portails",".portals-bar",".portal-links",".omega-eco-nav"].forEach(function(sel){document.querySelectorAll(sel).forEach(function(el){if(el.nextElementSibling!==badge)badge.parentNode.insertBefore(el,badge);});});}catch(e){}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",place);else place();var n=0,t=setInterval(function(){place();if(++n>=30)clearInterval(t);},500);})();</script>
+
+<!-- OMEGA-EMPREINTE 2026-12-12 : enrolement cellulaire + sync memoire, menu session connectee -->
+<style>
+#omega-creator-tools{display:none;position:fixed;top:64px;right:12px;z-index:80;width:min(360px,calc(100vw - 24px));max-height:calc(100dvh - 80px);overflow-y:auto;background:#111;border:1px solid #555;border-radius:14px;padding:14px;box-shadow:0 12px 40px rgba(0,0,0,.7)}
+#omega-creator-tools h2{color:#fff;font-size:1.1rem;margin:2px 0 10px}
+#omega-creator-tools .omega-assistant-btn{text-align:left;line-height:1.3}
+#omega-creator-tools .omega-assistant-btn small{display:block;font-weight:400;color:#bbb;font-size:.85rem;margin-top:3px}
+body.omega-menu-open #omega-creator-tools.on{display:block}
+#omega-creator-tools button{display:block;width:100%;min-height:56px;margin:0 0 10px;background:#222;color:#fff;border:1px solid #666;border-radius:12px;font-size:1.05rem;font-weight:700;cursor:pointer;padding:14px}
+#omega-creator-tools button:active{background:#333}
+#omega-creator-tools p{color:#ddd;font-size:.95rem;line-height:1.45;margin:6px 0 0}
+</style>
+<div id="omega-creator-tools" role="group" aria-label="Menu OMEGA AI">
+<h2>Accès direct, empreinte et mémoire</h2>
+<button type="button" id="omegaEnrollBtn" style="display:none">Activer l’accès direct de cet appareil (17e élément)</button>
+<button type="button" id="omegaDirectLoginBtn" style="display:none">Révoquer l’accès direct de cet appareil</button>
+<button type="button" id="omegaFingerprintBtn" style="display:none">Enrôler ce cellulaire (empreinte)</button>
+<button type="button" id="omegaSyncMemoryBtn">Synchroniser la mémoire</button>
+<p id="omegaCreatorToolsMsg" role="status">Appareil reconnu 17e élément : aucun password, aucun PIN, aucune empreinte, aucun geste. Connexion signée en arrière-plan, révocable ici.</p>
+<h2 style="margin-top:16px">Assistants</h2>
+<button type="button" class="omega-assistant-btn" data-assistant="ALPHA">Α ALPHA<small>Recherche • Publicité • Marketing • Sciences • Technologies</small></button>
+<button type="button" class="omega-assistant-btn" data-assistant="BETA">Β BETA<small>Images • Vidéos • Design graphique • Photographie • Animation/3D</small></button>
+<button type="button" class="omega-assistant-btn" data-assistant="GAMMA">Γ GAMMA<small>Voix • Audio • Mixage/mastering • DJ/échantillonnage • Acoustique</small></button>
+<button type="button" class="omega-assistant-btn" data-assistant="DELTA">Δ DELTA<small>Marchés • Mathématiques • Administration • Comptabilité • Finance</small></button>
+<button type="button" class="omega-assistant-btn" data-assistant="EPSILON">Ε EPSILON<small>Tests • Programmation • Cybersécurité • Données/automatisation • Qualité/performance</small></button>
+<button type="button" class="omega-assistant-btn" data-assistant="ZETA">Ζ ZETA<small>Navigateurs/web • Langues/traduction • Écriture/littérature • Plans/architecture/devis • Arts/musique/notation</small></button>
+<div id="omega-github-panel" style="margin-top:16px"></div>
+</div>
+<script>
+(function(){"use strict";
+var API="https://fame-server.thastevefame.workers.dev";
+var box=document.getElementById("omega-creator-tools"),msg=document.getElementById("omegaCreatorToolsMsg");
+function tok(){try{return localStorage.getItem("fame-pin-login-token")||localStorage.getItem("fame-login-session")||"";}catch(e){return "";}}
+var enrollBtn=document.getElementById("omegaEnrollBtn"),revokeBtn=document.getElementById("omegaDirectLoginBtn"),directOn=null;
+function paintDirect(on){directOn=on;enrollBtn.style.display=on?"none":"block";revokeBtn.style.display=on?"block":"none";
+ if(on&&msg.dataset.touched!=="1")msg.textContent="Accès direct activé : cet appareil reconnu 17e élément entre sans password, sans PIN, sans empreinte, sans geste.";
+ if(!on&&!tok()&&msg.dataset.touched!=="1")msg.textContent="Connecte-toi une dernière fois créateur + double PIN, puis touche Activer l’accès direct de cet appareil.";}
+function checkDirect(){var marked=false;try{marked=localStorage.getItem("fame-creator-device-key")==="1";}catch(e){}
+ if(marked){paintDirect(true);return;}
+ if(window.FameCreatorDirect&&FameCreatorDirect.hasKey){FameCreatorDirect.hasKey().then(function(has){
+   if(has){paintDirect(true);return;}
+   if(FameCreatorDirect.status){FameCreatorDirect.status().then(function(st){paintDirect(!!(st&&st.key_local)) /* serveur seul ne suffit pas : sans cle locale, Activer reste visible */;}).catch(function(){paintDirect(false);});}
+   else paintDirect(false);
+ }).catch(function(){paintDirect(false);});}
+ else if(directOn===null)paintDirect(false);}
+var fpBtn=document.getElementById("omegaFingerprintBtn"),fpDone=false;
+function paintFingerprint(enrolled){fpBtn.style.display=enrolled?"none":"block";if(enrolled)fpDone=true;}
+function checkFingerprint(){var marked=false;try{marked=localStorage.getItem("fame-creator-fingerprint-enrolled")==="1";}catch(e){}
+ if(marked){paintFingerprint(true);return;}
+ if(fpDone)return;
+ if(!window.FameCreatorDirect||!FameCreatorDirect.status)return; /* module pas encore charge : reste cache, aucun flash, reessai au prochain refresh */
+ FameCreatorDirect.status().then(function(st){
+   if(!st||st.status!==200)return; /* serveur injoignable : reste cache, aucun flash, reessai */
+   if(st.fingerprint_local||st.fingerprint_enrolled||st.server_enrolled){try{localStorage.setItem("fame-creator-fingerprint-enrolled","1");}catch(e){}paintFingerprint(true);}
+   else{fpDone=true;paintFingerprint(false);}
+ }).catch(function(){});}
+function refresh(){box.classList.add("on");checkDirect();checkFingerprint();}
+document.querySelectorAll(".omega-assistant-btn").forEach(function(btn){btn.addEventListener("click",function(){var input=document.getElementById("omegaSimpleInput");if(!input)return;var prefix="["+btn.getAttribute("data-assistant")+"] ";input.value=prefix+input.value.replace(/^\[(ALPHA|BETA|GAMMA|DELTA|EPSILON|ZETA)\]\s*/,"");document.body.classList.remove("omega-menu-open");input.focus();try{input.setSelectionRange(input.value.length,input.value.length);}catch(e){}});});
+refresh();setInterval(refresh,1500);
+document.getElementById("omegaEnrollBtn").addEventListener("click",function(){msg.dataset.touched="1";
+ var t=tok();if(!t){msg.textContent="Connecte-toi d’abord avec ton compte créateur et ton double PIN.";return;}
+ if(!window.FameCreatorDirect||!FameCreatorDirect.enroll){msg.textContent="Module empreinte non chargé. Recharge la page puis réessaie.";return;}
+ msg.textContent="Activation de la clé de cet appareil…";
+ FameCreatorDirect.enrollKey(t).then(function(){paintDirect(true);msg.textContent="Accès direct activé : cet appareil reconnu 17e élément entre sans password, sans PIN, sans empreinte, sans geste.";})
+ .catch(function(e){msg.textContent="Activation refusée : "+(e&&e.message?e.message:"erreur inconnue")+" Réessaie session créateur active.";});
+});
+document.getElementById("omegaDirectLoginBtn").addEventListener("click",function(){msg.dataset.touched="1";
+ var t=tok();if(!t){msg.textContent="Connecte-toi créateur pour révoquer l’accès direct.";return;}
+ if(!window.FameCreatorDirect||!FameCreatorDirect.revokeKey){msg.textContent="Module accès direct non chargé. Recharge la page.";return;}
+ msg.textContent="Révocation de l’accès direct…";
+ FameCreatorDirect.revokeKey(t).then(function(){paintDirect(false);msg.textContent="Accès direct révoqué. Connexion normale requise sur cet appareil.";})
+ .catch(function(e){msg.textContent="Révocation refusée : "+(e&&e.message?e.message:"erreur inconnue");});
+});
+document.getElementById("omegaFingerprintBtn").addEventListener("click",function(){msg.dataset.touched="1";
+ var t=tok();if(!t){msg.textContent="Connecte-toi d’abord avec ton compte créateur et ton double PIN.";return;}
+ if(!window.FameCreatorDirect||!FameCreatorDirect.enroll){msg.textContent="Module empreinte non chargé. Recharge la page puis réessaie.";return;}
+ msg.textContent="Pose ton pouce droit sur le capteur…";
+ FameCreatorDirect.enroll(t).then(function(){paintFingerprint(true);msg.textContent="Cellulaire enrôlé (empreinte). Le bouton empreinte ne s’affichera plus.";})
+ .catch(function(e){msg.textContent="Enrôlement refusé : "+(e&&e.message?e.message:"erreur inconnue")+" Réessaie avec ton pouce droit, session créateur active.";});
+});
+document.getElementById("omegaSyncMemoryBtn").addEventListener("click",function(){msg.dataset.touched="1";
+ var t=tok();if(!t){msg.textContent="Connecte-toi d’abord avec ton compte créateur et ton double PIN.";return;}
+ var h={"content-type":"application/json","x-login-session":t};
+ try{var st=localStorage.getItem("fame-pin-stepup-token");if(st)h["X-Pin-Session"]=st;}catch(e){}
+ msg.textContent="Synchronisation de la mémoire en cours…";
+ fetch(API+"/api/omega/memories/sync-drive",{method:"POST",headers:h,body:"{}"})
+ .then(function(r){return r.json().then(function(d){return{status:r.status,data:d};});})
+ .then(function(r){
+   if(r.status===200){msg.textContent="Mémoire synchronisée : "+(r.data.ingested||0)+" souvenir(s) ingéré(s), "+(r.data.drive_files_seen||0)+" fichier(s) Drive vu(s).";return;}
+   if(r.data&&r.data.error==="step_up_required"){msg.textContent="Double PIN requis : reconnecte-toi avec tes deux PIN, puis touche de nouveau Synchroniser la mémoire.";return;}
+   msg.textContent="Synchronisation refusée : "+((r.data&&(r.data.message||r.data.error))||("HTTP "+r.status));
+ })
+ .catch(function(){msg.textContent="Synchronisation impossible : serveur injoignable. Réessaie dans un moment.";});
+});
+})();
+</script>
+</body></html>

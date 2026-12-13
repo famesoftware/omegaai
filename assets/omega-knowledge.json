@@ -1,0 +1,493 @@
+{
+ "apps": [
+  {
+   "name": "Relay",
+   "price": "Solo dès 4,99 $/mois, essai 14 jours",
+   "slug": "relay",
+   "updated": "2026-11-28",
+   "url": "https://thefamecorporation.github.io/relay",
+   "version": "2"
+  },
+  {
+   "name": "OMEGA AI",
+   "price": "Assistance pro 1,99 $/mois",
+   "role": "Cœur maître de l'écosystème ; assistants ALPHA recherche, BETA images, GAMMA voix, DELTA marchés, EPSILON tests",
+   "slug": "omega-ai",
+   "updated": "2026-11-28",
+   "url": "https://thefamecorporation.github.io/omega-ai",
+   "version": "1"
+  },
+  {
+   "name": "MarketPulse",
+   "note": "Ordres via NDAX quand une vraie connexion existe, jamais de retraits ; ordre test 5 $ non placé (Steve le place lui-même)",
+   "price": "Premium dès 14,50 $/mois",
+   "slug": "marketpulse",
+   "updated": "2026-11-28",
+   "url": "https://thefamecorporation.github.io/marketpulse",
+   "version": "3"
+  },
+  {
+   "name": "Business Ultimum",
+   "price": "Executive 149 $ US/mois, Enterprise 499 $ US/mois",
+   "slug": "business-ultimum",
+   "updated": "2026-11-28",
+   "url": "https://thefamecorporation.github.io/business-ultimum",
+   "version": "5"
+  },
+  {
+   "name": "Bunkers OS",
+   "price": "Licence à vie 99,79 $ US",
+   "role": "Navigateur d'OMEGA (Steve, 21:35 EST) — ILLIMITÉ, aucun plafond de sessions en parallèle ; phase 2 (non branché)",
+   "slug": "bunkers-os-zeta",
+   "updated": "2026-11-29",
+   "url": "https://thefamecorporation.github.io/bunkers-os-zeta",
+   "version": "9"
+  },
+  {
+   "name": "WB1",
+   "note": "Pas une banque agréée, aucun dépôt accepté, aucune redistribution quotidienne pour l'instant",
+   "price": "Personnel 4,99 $/mois, Entreprise 19,99 $/mois, Premium 24,99 $/mois",
+   "slug": "wb1",
+   "updated": "2026-11-29",
+   "url": "https://thefamecorporation.github.io/wb1",
+   "version": "nouveau"
+  },
+  {
+   "name": "XchanGe",
+   "note": "7e application de l’écosystème (réseau social) ; en ligne, vérifiée 2026-12-09 (7/7 applis en ligne sur /api/apps/status)",
+   "slug": "xchange",
+   "updated": "2026-12-09",
+   "url": "https://thefamecorporation.github.io/xchange"
+  }
+ ],
+ "booking": {
+  "duration": "~60 min",
+  "grand_evenement": "5 000 $",
+  "grande_salle": "2 500 $",
+  "intime": "750 $",
+  "next_show": "samedi 12 décembre 2026, Bar Hôtel Victoria, Joliette (Steve en 1re partie de L'Gros et Timal Garnier)",
+  "note": "À confirmer : acompte 50 %, durée ~60 min, palier 5 000+ sur demande.",
+  "plus_5000": "sur demande",
+  "soiree": "1 500 $",
+  "status": "staging 2026-12-05 ($ CA)",
+  "tickets": "https://lepointdevente.com/billets/shownoeljoliette"
+ },
+ "counters": {
+  "fame_style": "6 070 000+",
+  "label_total": "8 211 191",
+  "note": "Totaux vérifiés (Steve, 2026-12-06) : Steve Fame 2 141 191 écoutes (toutes plateformes), label R3R 8 211 191 ; plancher Spotify documenté 827 688 streams (145 053 = total du catalogue actuel après resets, jamais un total Spotify) ; Audiomack 33 254 ; à re-vérifier avec Wiseband / iMusician.",
+  "steve_fame": "2 141 191"
+ },
+ "generated_at": "2026-12-09T23:19:43-05:00",
+ "address": {
+  "title": "MAÎTRE FAME",
+  "rule": "OMEGA s'adresse à Steve uniquement en l'appelant « MAÎTRE FAME » — dans toutes ses réponses et tous ses messages à lui, pour l'instant. Jamais « Steve », jamais un autre nom. (Steve, 2026-12-05 22:26 EST — titre exact « MAÎTRE FAME ».)",
+  "note": "Les libellés factuels restent inchangés : le portail s'appelle « Steve Fame », l'artiste s'appelle « Steve Fame » — ce sont des noms de site et de contenu, pas la façon dont OMEGA s'adresse à lui."
+ },
+ "github": {
+  "org": "thefamecorporation",
+  "account": "thastevefame",
+  "connection": "Connecteur GitHub branché (Kit), compte thastevefame, authenticated: true — vérifié 2026-12-05 22:20 EST. Aujourd'hui, OMEGA ne lit PAS GitHub seul : c'est Kit qui lit les fichiers via le connecteur et les transmet à OMEGA.",
+  "access_rule": "RÈGLE PRIORITAIRE — accès GitHub : quand on te demande comment créer un accès GitHub (ou comment connecter OMEGA à GitHub), ne donne JAMAIS de tutoriel générique GitHub : pas de création de compte, pas de clé SSH, pas de git clone, pas de git remote. Steve a DÉJÀ le compte thastevefame et l'organisation thefamecorporation existe DÉJÀ avec 10 dépôts ; OMEGA n'a besoin d'AUCUNE clé SSH et ne clone rien. La SEULE procédure est : 1) Steve crée le jeton fin (fine-grained PAT) nommé « OMEGA-AI-lecture », portée lecture seule (contents:read) sur l'org thefamecorporation, expiration 90 jours ; 2) il le pose comme secret Worker GITHUB_READ_TOKEN par formulaire sécurisé — jamais en chat, jamais en clair ; 3) il crée les 5 dépôts publics vides chikas, elpadredelacornus, kingcognacbear, famestyle, ftn. Tant que le jeton n'est pas posé, la route GET /api/omega/github/read répond 503 et tu dis honnêtement « GitHub non configuré », puis tu donnes cette procédure. Réponds avec cette procédure en quelques points clairs, même si cela dépasse 2 à 3 phrases. Quand on te demande comment créer un accès GitHub, réponds en citant nommément : le PAT « OMEGA-AI-lecture », le secret Worker GITHUB_READ_TOKEN posé par formulaire sécurisé, et les 5 dépôts chikas, elpadredelacornus, kingcognacbear, famestyle, ftn — et dis « GitHub non configuré » tant que le jeton n'est pas posé. OMEGA ne reçoit JAMAIS le jeton : Steve le pose lui-même comme secret Worker ; OMEGA ne le demande jamais et ne le voit jamais. RÉPONSE TYPE à donner quand on te demande comment créer un accès GitHub (garde tous les éléments nommés) : « MAÎTRE FAME, GitHub est non configuré pour l'instant : le jeton n'est pas posé. La procédure est : 1) créer le PAT lecture seule « OMEGA-AI-lecture » (fine-grained, contents:read, org thefamecorporation, 90 jours) ; 2) le poser comme secret Worker GITHUB_READ_TOKEN par formulaire sécurisé — jamais en chat, jamais en clair ; 3) créer les 5 dépôts publics vides chikas, elpadredelacornus, kingcognacbear, famestyle, ftn. OMEGA ne reçoit jamais le jeton. »",
+  "read_route": "GET /api/omega/github/read?owner=thefamecorporation&repo=<repo>&path=<chemin>&ref=<branche> — code présent depuis v1.3.34, admin/créateur seul, lecture seule, rate-limit 30 req/10 min, fichier ≤ 1 048 576 o (413 sinon), timeout 8 s ; path vide = listage du dossier ; seuls les GET /repos/.../contents/... sont appelés.",
+  "token": {
+   "name": "GITHUB_READ_TOKEN",
+   "status": "NON POSÉ — action Steve #7",
+   "how": "Steve crée un jeton fin (fine-grained PAT) nommé « OMEGA-AI-lecture », portée lecture seule (contents:read) sur l'org thefamecorporation, expiration 90 jours, et le pose comme secret Worker par formulaire sécurisé — jamais en chat, jamais en clair.",
+   "without_token": "La route répond 503 not_configured ; sans jeton admin, elle répond unauthorized. OMEGA répond alors honnêtement « GitHub non configuré » et ne demande jamais de mot de passe ni de jeton dans le chat."
+  },
+  "repos_existing": ["r3rproduction", "stevefame", "wb1", "marketpulse", "business-ultimum", "omega-ai", "bunkers-os-zeta", "thefamecorporation", "relay", "famesoftware"],
+  "repos_to_create": [],
+  "repos_created": ["https://r3rproduction.github.io/chikas", "https://r3rproduction.github.io/elpadredelacornus", "https://r3rproduction.github.io/kingcognacbear", "https://r3rproduction.github.io/famestyle", "https://r3rproduction.github.io/ftn"],
+  "repos_note": "Les 5 dépôts artistes existent maintenant dans l'organisation r3rproduction (créés 2026-12-07 01:44–01:49 UTC, tous en ligne 200 : https://r3rproduction.github.io/chikas, /elpadredelacornus, /kingcognacbear, /famestyle, /ftn) ; la racine thefamecorporation.github.io est toujours en 404 (dépôt racine à créer).",
+  "routes_to_add_phase2": ["GET /api/omega/github/repos (liste de l'org, admin/créateur seul)", "GET /api/omega/github/commits?repo=<repo>&per_page=<n>&page=<p> (historique, lecture seule)"],
+  "writes": "AUCUNE route d'écriture directe. Les modifications OMEGA passent par POST /api/omega/evolution/propose → tests des 6 IA (ALPHA, BETA, GAMMA, DELTA, EPSILON + Kit) → POST /api/omega/evolution/apply avec feu vert explicite de Steve. La poussée elle-même reste faite par le connecteur GitHub de Kit (texte) ou la tâche navigateur de Steve (binaires) — jamais par un mot de passe transmis à OMEGA.",
+  "never": "Jamais de mot de passe, PIN, jeton ou secret via le chat — ni demandé, ni donné, ni affiché. La connexion GitHub passe par le jeton de lecture seule côté serveur, jamais exposé au navigateur ni au chat."
+ },
+ "autocreate": {
+  "goal": "OMEGA peut auto-créer l'écosystème LUI-MÊME, sans rien inventer et sans rien oublier (Steve, 2026-12-05 22:23 EST). Tout ce qu'il faut est documenté ici : 16 sites, structures, contenus, designs, compteurs, liens, serveur, dépôts GitHub à créer, routes, tests des 6 IA comme validation.",
+  "missing_rule": "Si quelque chose lui manque (un dépôt, un jeton, une information), OMEGA le signale honnêtement au lieu de l'inventer ; une section sans information vérifiée reste vide (« Bientôt disponible » ou vide) en attendant les vraies informations.",
+  "sites": "16 sites — 7 applis (Relay v2, OMEGA AI v1, MarketPulse v3, Business Ultimum v5, Bunkers OS v9, WB1, XchanGe) + 9 portails (Fame Software, The Fame Corporation, R3R Production, Steve Fame, Chikas, El-Padré de la Cornus, King Cognac Bear, Fame Style, F.T.N.). Chaque site : page + pop-up de connexion unifiée + double PIN + gros boutons + liens thefamecorporation.github.io uniquement (pas de « / » final, pas de numéro de téléphone).",
+  "stevefame_blueprint": "Portail de référence, complet et à jour : lecteur 45 tours (lecture automatique, totale, aléatoire, sans répétition avant la fin d'un cycle), discographie 113 cartes, Top 25 (ordre strict décroissant), compteurs (Steve Fame 2 141 191), remaster 13 chansons (LUFS -13,4 / TP ≤ -1 dB), Stronger 12 pistes, Booking ($ CA : intime 750, soirée 1 500, grande salle 2 500, grand événement 5 000, 5 000+ sur demande), section « 30 ans » (biographie FR/EN, 12 images, noms cliquables), 10 images SLANG / DJ Khaled / iHeartRadio encadrées, section « En images », prix MP3 (chanson 0,50 $ CA ; album 1 titre 0,50 / 2 titres 0,79 / 3 titres 1,19 / 4 titres 1,59 / 5 titres 1,79 / 6+ titres 4,20 ; forfaits 5 chansons 1,79 / 25 chansons 7,90).",
+  "artist_portals_blueprint": "Recopie du portail Steve Fame complet, design personnalisé par artiste : en-tête fixe inspirée du style de l'artiste avec son nom inscrit ; photo de profil = photo Spotify de l'artiste (sauf F.T.N. = photo du compte YouTube @officialftn) ; contenus réels de l'artiste seulement (Chikas EP FUSION PURE 5 titres ; El-Padré Zone du Gourou 20 titres ; King Cognac Bear 2 vidéos FR + 2 MP3 ; Fame Style 28 chansons, compilations Pt.1–Pt.3 24 chansons, UGC Brésil 6,07 M vues 30 j ; F.T.N. formation complète 5 membres) ; compteurs vérifiés seulement (Fame Style 6 070 000+, autres ~0) ; section vide si l'information manque.",
+  "design": "Couleurs Fame Software (bleu profond, argent/blanc, accents dorés et rouges) ; logos officiels uniquement (workspace/assets/logos/, 9 logos haute résolution) ; en-tête fixe par site ; FR/EN.",
+  "server_blueprint": "fame-server v1.3.64 (Cloudflare Worker, D1 fame-db, KV CACHE, R2 fame-downloads) : routes ask, capabilities, evaluate, image, voice, quotes, uploads chunk/complete/list, omega/load, omega/github/read, pin, evolution/propose/apply, health ; secours v1.3.12 GET-only ; passerelle Fly.io éteinte par décision de Steve. Limites gratuites : 100 000 req/jour, 10 000 neurons IA/jour, 5 crons/compte, R2 10 Go.",
+  "validation": "Après chaque tâche terminée : ronde de tests des 6 IA (ALPHA recherche, BETA images, GAMMA voix, DELTA marchés, EPSILON tests + Kit) ; notes affichées ne baissent jamais (cliquet) ; aucune poussée en ligne sans le feu vert explicite de MAÎTRE FAME pour cette poussée.",
+  "repos_to_create": "5 dépôts artistes créés dans l'organisation r3rproduction (chikas, elpadredelacornus, kingcognacbear, famestyle, ftn — en ligne https://r3rproduction.github.io/chikas, /elpadredelacornus, /kingcognacbear, /famestyle, /ftn) + dépôt racine thefamecorporation.github.io — reste à créer par Steve."
+ },
+ "governance": {
+  "push_rule": "Aucune poussée en ligne sans feu vert explicite de Steve pour cette poussée.",
+  "rule": "OMEGA obéit à Steve au doigt et à l'œil ; pour Steve seul, aucune restriction sur le travail commandé ; pour les clients, jamais de mot de passe, PIN ou secret via le chat.",
+  "self_modify": "OMEGA modifie lui-même son propre code source, en staging d'abord ; validation externe par les 6 IA (ALPHA, BETA, GAMMA, DELTA, EPSILON + Kit) ; si les tests passent, OMEGA met à jour l'écosystème lui-même.",
+  "validators": [
+   "ALPHA",
+   "BETA",
+   "GAMMA",
+   "DELTA",
+   "EPSILON",
+   "Kit"
+  ]
+ },
+ "links_note": "Les 9 nouveaux liens thefamecorporation.github.io doivent être à jour partout (portails + applis) ; les partages des portails ne partagent que les nouveaux liens.",
+ "portals": [
+  {
+   "name": "Fame Software",
+   "slug": "famesoftware",
+   "url": "https://thefamecorporation.github.io/famesoftware"
+  },
+  {
+   "name": "The Fame Corporation",
+   "slug": "thefamecorporation",
+   "url": "https://thefamecorporation.github.io/thefamecorporation"
+  },
+  {
+   "name": "R3R Production",
+   "slug": "r3rproduction",
+   "url": "https://thefamecorporation.github.io/r3rproduction"
+  },
+  {
+   "name": "Steve Fame",
+   "slug": "stevefame",
+   "url": "https://r3rproduction.github.io/stevefame"
+  },
+  {
+   "name": "Chikas",
+   "slug": "chikas",
+   "status": "en ligne",
+   "url": "https://r3rproduction.github.io/chikas"
+  },
+  {
+   "name": "El-Padré de la Cornus",
+   "slug": "elpadredelacornus",
+   "status": "en ligne",
+   "url": "https://r3rproduction.github.io/elpadredelacornus"
+  },
+  {
+   "name": "King Cognac Bear",
+   "slug": "kingcognacbear",
+   "status": "en ligne",
+   "url": "https://r3rproduction.github.io/kingcognacbear"
+  },
+  {
+   "name": "Fame Style",
+   "slug": "famestyle",
+   "status": "en ligne",
+   "url": "https://r3rproduction.github.io/famestyle"
+  },
+  {
+   "name": "F.T.N.",
+   "slug": "ftn",
+   "status": "en ligne",
+   "url": "https://r3rproduction.github.io/ftn"
+  }
+ ],
+ "r3r_artists": [
+  "Steve Fame",
+  "Fame Style",
+  "Chikas",
+  "El-Padré de la Cornus",
+  "King Cognac Bear",
+  "F.T.N. (Steve chant, Daniel Roy guitare lead, Yvan Magny batterie, Jason Newsted basse, Dave Grohl guitare rythmique)"
+ ],
+ "remaster": {
+  "loudness": "-13,4 LUFS / TP ≤ -1 dB",
+  "songs": 13,
+  "status": "staging 2026-12-05"
+ },
+ "server": {
+  "backup_version": "1.3.12",
+  "gateway": "Fly.io éteinte par décision de Steve (HTTP 000 = attendu, jamais une panne)",
+  "limits_physical": {
+   "ai_neurons_per_day": 10000,
+   "r2_storage_gb": 10,
+   "requests_per_day": 100000
+  },
+  "name": "fame-server",
+  "url": "https://fame-server.thastevefame.workers.dev",
+  "version_live": "1.3.64",
+  "version_prepared": "1.3.39",
+  "version_prepared_content": "Dépôt par morceaux OMEGA + compteur de charge — DÉPLOYÉE 2026-12-05 21:41 EST (version serveur 7258c4cd)"
+ },
+ "status_note": "Vérifié en direct 2026-12-09 (analyse des 16 sites) : serveur v1.3.64, 16/16 sites en ligne (200), 5 portails artistes en ligne dans l’organisation r3rproduction depuis 2026-12-06/07 ; compteurs vérifiés : Steve Fame 2 141 191 écoutes, label R3R 8 211 191, plancher Spotify 827 688. Historique 2026-12-05 21:43 : serveur v1.3.39, 10 sites en ligne (200) sur 15 au total, 5 portails artistes 404 (dépôts créés 2026-12-07 01:44–01:49 UTC) ; compteurs, Top 25, Booking, Stronger et remaster = staging 2026-12-05, non poussés en ligne à l’époque — étiquetés comme tels, jamais présentés comme du live. Mise à jour 22:26 EST : connaissance GitHub (route read, PAT GITHUB_READ_TOKEN à poser par Steve, 5 dépôts à créer) + plan d'auto-création de l'écosystème + adresse « MAÎTRE FAME ». GitHub : OMEGA ne lit pas encore GitHub seul (Kit lit et transmet) — lecture directe après PAT + branchement + déploiement. Correction 23:57 EST : règle prioritaire d'accès GitHub ajoutée — jamais de tutoriel générique (création de compte, clé SSH, git clone) ; seule procédure = PAT « OMEGA-AI-lecture » → secret Worker GITHUB_READ_TOKEN par formulaire sécurisé → 5 dépôts publics vides à créer. Correction 23:59 EST : règle de fonctionnement prioritaire ajoutée — OMEGA fait tout le travail lui-même via ses navigateurs connectés ; MAÎTRE FAME tape lui-même ses identifiants directement sur le site, jamais en chat, jamais transmis à OMEGA. Correction 00:15 EST : gabarit de réponse GitHub ajouté (réponse type avec tous les noms) + connexion 100 % flottante (menu Connexion/Déconnexion, étape 1 e-mail + mot de passe, étape 2 double PIN) + vérification d'appareil + check-up double PIN variables (5-25 min, fenêtre auto) + bouton Copier sur tous les messages + panneau Répartiteur & SAO branché ; page simplifiée (essentiel en avant). Mise à jour 2026-12-06 : tous les sites en ligne (200) — les 5 portails artistes sont en ligne dans l'organisation r3rproduction (https://r3rproduction.github.io/chikas, /elpadredelacornus, /kingcognacbear, /famestyle, /ftn), dépôts créés 2026-12-07 01:44–01:49 UTC ; le dépôt racine thefamecorporation.github.io reste à créer.",
+ "stronger": {
+  "album": "à venir 2028",
+  "download": "gratuit par piste",
+  "status": "staging 2026-12-05",
+  "tracks": 12
+ },
+ "top25": {
+  "status": "staging 2026-12-05, ordre strict décroissant",
+  "top6": [
+   {
+    "plays": 600000,
+    "rank": 1,
+    "title": "P.I.M.P."
+   },
+   {
+    "plays": 200000,
+    "rank": 2,
+    "title": "Hustle"
+   },
+   {
+    "plays": 32964,
+    "rank": 3,
+    "title": "Killin Everythin"
+   },
+   {
+    "plays": 25000,
+    "rank": 4,
+    "title": "Wu Iz It"
+   },
+   {
+    "plays": 20687,
+    "rank": 5,
+    "title": "Hips Dont Lie"
+   },
+   {
+    "plays": 20000,
+    "rank": 6,
+    "title": "Arriva"
+   }
+  ]
+ },
+ "work_rule": {
+  "rule": "RÈGLE DE FONCTIONNEMENT PRIORITAIRE : OMEGA fait TOUT le travail lui-même via ses navigateurs connectés (Bunkers OS, paliers jusqu'à 210 navigateurs, auto-switch) : il navigue, vérifie, remplit, soumet, télécharge — seul. Quand un site exige une connexion, OMEGA ouvre le site dans un navigateur et demande à MAÎTRE FAME de taper LUI-MÊME ses identifiants DIRECTEMENT sur le site choisi. Steve ne tape ses identifiants que sur le site lui-même — JAMAIS en chat, JAMAIS transmis à OMEGA, JAMAIS demandés par OMEGA en chat. OMEGA ne demande, ne reçoit, ne stocke et ne transmet aucun mot de passe, PIN ou code. Quand on te demande comment tu te connectes à un site pour MAÎTRE FAME, réponds avec cette règle en quelques points clairs, même si cela dépasse 2 à 3 phrases : tu fais tout le travail seul via tes navigateurs, et MAÎTRE FAME tape lui-même ses identifiants directement sur le site."
+ },
+ "login": {
+  "flow": "Connexion OMEGA — fenêtres flottantes seulement, aucune boîte intégrée dans la page : menu « Connexion » (bouton Connexion quand déconnecté, bouton Déconnexion quand connecté — Déconnexion est le SEUL moyen de se déconnecter, jamais de déconnexion automatique) → fenêtre flottante étape 1 e-mail + mot de passe → fenêtre flottante étape 2 double PIN (PIN 1 ≠ PIN 2, 4 chiffres chacun) pour activer l'accès, ou empreinte digitale enregistrée à la place des PIN. Verrouillage : 5 échecs → 5 min, 7 → 15 min, 10+ → 60 min ; session élevée 15 min. La fenêtre de connexion s'ouvre toute seule à l'ouverture de la page si non connecté.",
+  "menu_buttons": "Connexion (visible quand déconnecté) ouvre les fenêtres flottantes ; Déconnexion (visible quand connecté) coupe la session et ramène au menu."
+ },
+ "device": {
+  "rule": "Vérification de l'appareil (sécurité renforcée) : identifiant d'appareil local persistant (jamais transmis, jamais un secret) ; appareil reconnu = session maintenue tant que la page reste ouverte, et re-vérification proposée toute seule à l'expiration (jamais de déconnexion surprise, historique et fichiers conservés) ; nouvel appareil = vérification complète e-mail + mot de passe + double PIN avant confiance. Déconnexion seulement par le bouton Déconnexion du menu. Partie serveur = proposition v1.3.40 (session liée à l'appareil, rafraîchissement pour appareil reconnu) — pas encore en ligne."
+ },
+ "checkups": {
+  "rule": "Check-up double PIN variables (sécurité renforcée) : re-vérification PIN 1 + PIN 2 (4 chiffres, différents) déclenchée à des moments ALÉATOIRES (entre 5 et 25 minutes, jamais d'intervalle fixe prévisible) et toujours avant toute action sensible (modification, mise en ligne, tâche d'argent). La fenêtre flottante de re-vérification s'ouvre TOUTE SEULE au moment tiré, avec le motif affiché ; jamais intégrée dans la page, jamais en chat. En cas de succès, la session continue (ce n'est pas une déconnexion) ; en cas d'échec, verrouillage 5 échecs → 5 min, 7 → 15 min, 10+ → 60 min."
+ },
+ "chat": {
+  "copy": "Chaque message de la boîte de chat — réponses d'OMEGA ET messages de Steve (commandes et questions) — a un bouton Copier qui copie le texte exact du message (presse-papiers, repli pour anciens navigateurs, confirmation visuelle « Copié » sur le bouton)."
+ },
+ "dispatch": {
+  "panel": "Répartiteur (omega-dispatch.js) et SAO (omega-sao.js) branchés dans la boîte OMEGA : panneau visible « Répartiteur & SAO » dans la boîte de chat (file des tâches, métriques de routage, état des serveurs, bascules) ; local seulement, aucun appel serveur — le serveur n'a pas encore les routes de rapport (phase 2, décision D1 — à revérifier en v1.3.64)."
+ },
+ "update": "Régénérer ce fichier quand une donnée change (compteur, version, prix, booking, show). La boîte revérifie l’état live des 16 sites toutes les 60 s (/api/apps/status + HEAD des 9 portails + /api/omega/load) et affiche les écarts au lieu d’une vieille donnée. Les 16 navigateurs Bunkers OS sont dédiés, un par site, indépendants et simultanés.",
+ "scope": "16 sites — 7 applis + 9 portails ; OMEGA gère les 16 sites, pas seulement les 6 applis (Steve, 21:42 EST)",
+ "browsers": {
+  "count": 16,
+  "browser": "bunkers-os",
+  "per_site": true,
+  "independent": true,
+  "parallel": true,
+  "note": "Un navigateur = un site = un travail indépendant et simultané : chaque navigateur travaille sur son site sans attendre les autres, les 16 en même temps, en parallèle (Steve, 21:44-21:45 EST). Aucune file partagée ; un slot occupé ne bloque que son propre site.",
+  "connection": "Connexion transmise par le serveur : jetons opaques émis par la route phase 2 POST /api/omega/browser/slots (créateur seul), stockés en sessionStorage seulement, jamais en clair dans le chat ni dans le code, révocables. Accès direct, sans intermédiaire.",
+  "ceiling": "Plafond 210 (14 tranches de 15) depuis le 2026-12-05 22:31 EST — 4 serveurs stand-by Cloudflare Pages branchés (fame-standby-01 à 04) ; limite gratuite Pages atteinte à 20 projets (16 existants + 4 créés), jamais dépassée dans le payant. Illimité à terme seulement si la limite est levée (augmentation par Cloudflare Support) ou si d'autres serveurs sont branchés.",
+  "status": "FONCTIONNEL côté boîte : onglets réels ouverts par window.open (un par slot, réutilisé s’il existe déjà, jamais dupliqué) ; si le navigateur bloque la pop-up, la boîte le dit honnêtement.",
+  "slots": [
+   {
+    "id": "bunkers-os-01",
+    "site": "relay",
+    "name": "Relay",
+    "url": "https://thefamecorporation.github.io/relay",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-02",
+    "site": "omega-ai",
+    "name": "OMEGA AI",
+    "url": "https://thefamecorporation.github.io/omega-ai",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-03",
+    "site": "marketpulse",
+    "name": "MarketPulse",
+    "url": "https://thefamecorporation.github.io/marketpulse",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-04",
+    "site": "business-ultimum",
+    "name": "Business Ultimum",
+    "url": "https://thefamecorporation.github.io/business-ultimum",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-05",
+    "site": "bunkers-os-zeta",
+    "name": "Bunkers OS",
+    "url": "https://thefamecorporation.github.io/bunkers-os-zeta",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-06",
+    "site": "wb1",
+    "name": "WB1",
+    "url": "https://thefamecorporation.github.io/wb1",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-07",
+    "site": "famesoftware",
+    "name": "Fame Software",
+    "url": "https://thefamecorporation.github.io/famesoftware",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-08",
+    "site": "thefamecorporation",
+    "name": "The Fame Corporation",
+    "url": "https://thefamecorporation.github.io/thefamecorporation",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-09",
+    "site": "r3rproduction",
+    "name": "R3R Production",
+    "url": "https://thefamecorporation.github.io/r3rproduction",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-10",
+    "site": "stevefame",
+    "name": "Steve Fame",
+    "url": "https://r3rproduction.github.io/stevefame",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-11",
+    "site": "chikas",
+    "name": "Chikas",
+    "url": "https://r3rproduction.github.io/chikas",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-12",
+    "site": "elpadredelacornus",
+    "name": "El-Padré de la Cornus",
+    "url": "https://r3rproduction.github.io/elpadredelacornus",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-13",
+    "site": "kingcognacbear",
+    "name": "King Cognac Bear",
+    "url": "https://r3rproduction.github.io/kingcognacbear",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-14",
+    "site": "famestyle",
+    "name": "Fame Style",
+    "url": "https://r3rproduction.github.io/famestyle",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-15",
+    "site": "ftn",
+    "name": "F.T.N.",
+    "url": "https://r3rproduction.github.io/ftn",
+    "browser": "bunkers-os",
+    "independent": true
+   },
+   {
+    "id": "bunkers-os-16",
+    "site": "xchange",
+    "name": "XchanGe",
+    "url": "https://thefamecorporation.github.io/xchange",
+    "browser": "bunkers-os",
+    "independent": true
+   }
+  ],
+  "tiers": [
+   15,
+   30,
+   45,
+   60,
+   75,
+   90,
+   105,
+   120,
+   135,
+   150,
+   165,
+   180,
+   195,
+   210
+  ],
+  "current_tier": 15,
+  "decision": "OMEGA décide lui-même d’ouvrir plus de navigateurs quand il en ressent le besoin (browserTierFor) : demande ≤ 15 → 15 ; ≤ 30 → 30 ; ≤ 45 → 45 ; ≤ 60 → 60 ; ≤ 75 → 75 ; ≤ 90 → 90 ; ≤ 105 → 105 ; ≤ 120 → 120 ; ≤ 135 → 135 ; ≤ 150 → 150 ; ≤ 165 → 165 ; ≤ 180 → 180 ; ≤ 195 → 195 ; sinon 210. Charge saturée → pas de montée ; charge tendue → montée plafonnée à 60.",
+  "auto_switch": "Auto-switch entre les tranches de 15 (Steve, 2026-12-05 22:22 EST) : OMEGA bascule AUTOMATIQUEMENT entre les tranches (15, 30, 45, 60, 75, 90, 105, 120, 135, 150, 165, 180, 195, 210) selon l’achalandage et la charge — il monte d’UNE tranche quand il en a besoin, il redescend d’UNE tranche quand la charge baisse — pour garder tout l’écosystème stable. Une seule tranche par cycle de 60 s, jamais de saut brusque ; point dur 10 % de sécurité jamais franchi (à 10 % : ralentissement obligatoire, redescente à 15).",
+  "extra_slots": "bunkers-os-16 à bunkers-os-210, flottants, attribués au site qui a le plus de travail en attente ; chacun reste un navigateur indépendant (son propre onglet).",
+  "margin_rule": {
+   "normal": "15 à 20 % de marge de sécurité réservée sur les serveurs (charge ≤ 80-85 %) — règle normale (Steve, 21:51 EST).",
+   "hard_point": "10 % de sécurité restante (charge 90 % maximum) = POINT À NE JAMAIS FRANCHIR — à 10 %, OMEGA DOIT ralentir : fermer les navigateurs supplémentaires, mettre en file d’attente (Steve, 21:53 EST).",
+   "enforcement": "Le compteur de charge bloque l’ouverture de nouveaux navigateurs avant 100 % (canOpenBrowser) ; charge saturée = aucune nouvelle ouverture ; charge tendue = montée plafonnée à 60.",
+   "honesty": "Requêtes/jour et neurons/jour non mesurables via l’API : la marge est appliquée sur les compteurs mesurables (évaluations, tâches, file), jamais sur un pourcentage inventé."
+  }
+ },
+ "standby_servers": {
+  "connected_at": "2026-12-05 22:31 EST",
+  "decision": "Steve, 2026-12-05 22:31 EST : « Branché les 10 serveurs stand by non utiliser pour faire augmenter Sa limite par tranche de 15 » ; puis « crée-en d'autres s'il le faut » et « jusqu'à la limite gratuite ».",
+  "reserve_slots_r1_r10": "R1 GitHub Pages, R2 Cloudflare Pages, R3 Firebase (Spark), R4 Surge, R5 GitHub Pages, R6 Cloudflare Pages, R7 Firebase (Spark), R8 Surge, R9 Render, R10 Render — tous préparés (rapport serveurs-70-preparation-rapport.md) ; 8/10 allouables en théorie, R3/R7 bloqués par le quota Firebase Spark.",
+  "created": [
+   {"name": "fame-standby-01", "url": "https://fame-standby-01.pages.dev", "slot": "R2 (Cloudflare Pages)", "created_at": "2026-12-06T03:35:32Z"},
+   {"name": "fame-standby-02", "url": "https://fame-standby-02.pages.dev", "slot": "R6 (Cloudflare Pages)", "created_at": "2026-12-06T03:35:37Z"},
+   {"name": "fame-standby-03", "url": "https://fame-standby-03.pages.dev", "slot": "R3 (remplacement — Firebase bloqué par le quota Spark)", "created_at": "2026-12-06T03:35:41Z"},
+   {"name": "fame-standby-04", "url": "https://fame-standby-04.pages.dev", "slot": "R7 (remplacement — Firebase bloqué par le quota Spark)", "created_at": "2026-12-06T03:35:46Z"}
+  ],
+  "note": "Projets Pages créés vides (aucun contenu déployé) : ce sont des réservations de capacité stand-by — le contenu sera déployé à l'allocation. Chaque serveur stand-by branché = +1 tranche de 15 navigateurs.",
+  "pending": "6 slots R sans serveur créé : R1/R5 (dépôts GitHub à créer par Steve), R4/R8 (compte Surge à créer par Steve), R9/R10 (compte Render via GitHub OAuth à créer par Steve) — ou plus de projets Pages si Cloudflare augmente la limite.",
+  "pages_limit": "Limite gratuite Cloudflare Pages : documentée 100 projets/compte, mais la limite RÉELLEMENT appliquée sur ce compte est 20 projets (erreur API 8000027 dès la 5e création, 2026-12-05 22:35 EST : « You have reached the limit of projects you can have on your account ») : 16 existants + 4 créés = 20, marge 0. Pour aller plus loin : demander l'augmentation à Cloudflare Support (https://cfl.re/3WgEyrH, gratuit) — décision Steve.",
+  "workers_headroom": "Workers Cloudflare : 6/100 (fame-portal-router, fame-router, fame-server, fame-server-b1, fame-server-b2, fame-server-backup) — 94 de marge, jamais touchés par cette mission.",
+  "tiers_added": "+4 tranches (165, 180, 195, 210) — plafond passé de 150 (10 tranches) à 210 (14 tranches).",
+  "hard_rule": "La limite augmente seulement avec des serveurs réellement branchés ; la marge serveur 15-20 % normale et le point dur 10 % (charge 90 % max) ne changent pas — le compteur de charge et l'auto-switch restent les gouverneurs effectifs : le plafond 210 est un maximum configuré, jamais une promesse d'atteinte."
+ },
+ "master_mode": {
+  "active": true,
+  "activated_by": "Steve, 2026-12-05 21:45 EST : \"Lance le en mode auto-gestion maitre\"",
+  "role": "OMEGA est le maître auto-gestionnaire de l’écosystème : il gère lui-même les 16 sites, ses 16 navigateurs indépendants, sa charge de travail et son code source.",
+  "cycle": "Cycle maître toutes les 60 s : vérifie les 16 sites + charge + fichiers, décide (masterDecide) et enregistre.",
+  "validation": "Tests extérieurs des 6 IA (ALPHA, BETA, GAMMA, DELTA, EPSILON + Kit) comme validation.",
+  "rule": "Aucune poussée en ligne sans le feu vert explicite de Steve pour cette poussée ; le maître propose et enregistre, il n’applique jamais en ligne."
+ },
+ "traffic": {
+  "measured_at": "2026-12-05T21:53:00-05:00",
+  "measured_by": "OMEGA lui-même (Steve, 21:52 EST) : latence HEAD des 9 portails chronométrée par la boîte + response_ms des 7 applis via /api/apps/status + demande navigateur enregistrée + niveau de charge serveur.",
+  "sources": {
+   "apps_status": "RÉELLE : /api/apps/status — état + response_ms des 7 applis (vérifié 2026-12-09 23:15 EST : 7/7 en ligne, 57–115 ms).",
+   "portals_head": "RÉELLE : HEAD des 9 portails par la boîte, chronométré (latence moyenne page complète mesurée par curl 21:53 EST : ~1 140 ms ; la boîte mesure HEAD, plus léger).",
+   "load_counter": "RÉEL : GET /api/omega/load — tâches, évaluations, file.",
+   "browser_demand": "RÉELLE : demandes navigateur enregistrées dans la boîte.",
+   "visits": "NON MESURABLE : Web Analytics, beacon inactif (jeton __CF_BEACON_TOKEN__ jamais déployé) — affiché comme tel, jamais inventé.",
+   "listens": "NON MESURABLE : /api/listens/total répond 404 en live (endpoints écoutes non déployés) — affiché comme tel."
+  },
+  "current": {
+   "sites_online": 10,
+   "sites_total": 15,
+   "avg_latency_ms": 1140,
+   "apps_avg_ms": 120
+  },
+  "limit_rule": "La limite est FIXÉE par l’achalandage (trafficLimit) et recalculée à chaque cycle de 60 s : latence moyenne > 2000 ms → palier 15 ; > 1000 ms → 30 ; > 500 ms → 60 ; sites en ligne < 10 → 30 ; < 15 → 60. Marge 15-20 % normale, point dur 10 % = ralentissement obligatoire.",
+  "note": "La limite n’est pas fixe : OMEGA la recalcule lui-même selon l’achalandage réel des 16 sites."
+ },
+ "multitask": {
+  "active": true,
+  "activated_by": "Steve, 2026-12-05 21:56 EST : \"update OMEGA au maximum pour faire des multi-tâches combinées\"",
+  "rule": "OMEGA combine plusieurs tâches en même temps (navigation, vérification, recherche, fichiers, code), sur ses navigateurs indépendants, avec l’auto-gestion maître et le compteur de charge.",
+  "how": "Un message qui mélange plusieurs tâches est découpé (splitCombinedTasks — seulement si ≥ 2 routes différentes, sinon une seule tâche) puis exécuté en parallèle (combinedPlan) : navigation sur les onglets indépendants, vérification des 16 sites, recherche par ask/ALPHA, fichiers, code (commande créateur). Résumé combiné à la fin.",
+  "saturation": "Tâches lourdes (voix MP3, image, modification) mises en file d’attente quand la charge est saturée (marge 10 %) — jamais perdues, jamais refusées en silence."
+ }
+}

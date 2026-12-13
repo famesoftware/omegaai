@@ -1,0 +1,771 @@
+{
+ "assistants": {
+  "bunkers-os-zeta": {
+   "accepts": [
+    "open_browsers",
+    "close_idle_tabs",
+    "analyze_url",
+    "check_connectors",
+    "fetch_quotes",
+    "report_sessions",
+    "report_status",
+    "web_search"
+   ],
+   "delegates": {
+    "marchés": "marketpulse",
+    "questions": "relay"
+   },
+   "domain": "Navigateur d'OMEGA, 15 navigateurs, sécurité",
+   "id": "bunkers-os-zeta",
+   "load": "unknown",
+   "maxConcurrent": 3,
+   "module": "../bunkers-os-zeta/assets/bunkers-autogestion.js",
+   "name": "Bunkers OS — Assistant Navigateur & Sécurité",
+   "specialties": [
+    "navigateur",
+    "sécurité",
+    "onglets"
+   ],
+   "status": "staging",
+   "fallbackFor": [
+    "ask_omega",
+    "ask_question",
+    "verify_site",
+    "verify_links",
+    "fetch_url"
+   ],
+   "expertise": [
+    "open_browsers",
+    "close_idle_tabs",
+    "analyze_url",
+    "check_connectors",
+    "fetch_quotes",
+    "report_sessions",
+    "report_status",
+    "web_search"
+   ],
+   "searchAngle": "navigateurs, sécurité et liens"
+  },
+  "business-ultimum": {
+   "accepts": [
+    "calc_quote",
+    "monthly_analysis",
+    "r3r_payments",
+    "sync_clients",
+    "paypal_check",
+    "report_monthly",
+    "report_status",
+    "web_search"
+   ],
+   "delegates": {
+    "argent": "wb1",
+    "marchés": "marketpulse"
+   },
+   "domain": "Gestion The Fame Corporation / Fame Software / R3R Production",
+   "id": "business-ultimum",
+   "load": "unknown",
+   "maxConcurrent": 2,
+   "module": "../business-ultimum/assets/bu-assistant.js",
+   "name": "Business Ultimum — Assistant Gestion",
+   "specialties": [
+    "gestion",
+    "devis",
+    "abonnements",
+    "factures"
+   ],
+   "status": "staging",
+   "fallbackFor": [
+    "health_check",
+    "verify_server",
+    "check_connectors",
+    "verify_site",
+    "verify_links",
+    "fetch_quotes"
+   ],
+   "expertise": [
+    "calc_quote",
+    "monthly_analysis",
+    "r3r_payments",
+    "sync_clients",
+    "paypal_check",
+    "report_monthly",
+    "report_status",
+    "web_search"
+   ],
+   "searchAngle": "gestion, entreprises et abonnements"
+  },
+  "marketpulse": {
+   "accepts": [
+    "ndax_tick",
+    "refresh_quotes",
+    "decide_trade",
+    "ledger_report",
+    "killswitch_check",
+    "report_status",
+    "web_search"
+   ],
+   "delegates": {
+    "communication": "relay",
+    "navigateur": "bunkers-os-zeta"
+   },
+   "domain": "Marchés + auto-trade NDAX (ordres seulement, jamais de retraits)",
+   "id": "marketpulse",
+   "load": "unknown",
+   "maxConcurrent": 2,
+   "module": "../marketpulse/assets/marketpulse-assistant.js",
+   "name": "MarketPulse — Assistant Marchés",
+   "specialties": [
+    "marchés",
+    "cours",
+    "auto_trade"
+   ],
+   "status": "staging",
+   "fallbackFor": [
+    "fetch_quotes",
+    "get_quotes",
+    "health_check",
+    "verify_server",
+    "check_connectors",
+    "verify_site",
+    "verify_links"
+   ],
+   "expertise": [
+    "ndax_tick",
+    "refresh_quotes",
+    "decide_trade",
+    "ledger_report",
+    "killswitch_check",
+    "report_status",
+    "web_search"
+   ],
+   "searchAngle": "marchés, cours et auto-trade"
+  },
+  "relay": {
+   "accepts": [
+    "check_connectors",
+    "verify_server",
+    "ask_omega",
+    "sync_notes",
+    "report_status",
+    "web_search"
+   ],
+   "delegates": {
+    "argent": "wb1",
+    "gestion": "business-ultimum",
+    "marchés": "marketpulse",
+    "navigateur": "bunkers-os-zeta"
+   },
+   "domain": "Relais, notes, connecteurs, boîte aux lettres des 6 services",
+   "id": "relay",
+   "load": "unknown",
+   "maxConcurrent": 2,
+   "module": "../relay/assets/relay-assistant.js",
+   "name": "Relay — Assistant Communication",
+   "specialties": [
+    "connecteurs",
+    "notes",
+    "questions_omega"
+   ],
+   "status": "staging",
+   "fallbackFor": [
+    "get_quotes",
+    "check_load",
+    "get_omega_load",
+    "get_apps_status",
+    "read_capabilities",
+    "read_evolution_log",
+    "read_evolution_status",
+    "verify_site"
+   ],
+   "expertise": [
+    "check_connectors",
+    "verify_server",
+    "ask_omega",
+    "sync_notes",
+    "report_status",
+    "web_search"
+   ],
+   "searchAngle": "connecteurs, notes et actualités des services"
+  },
+  "wb1": {
+   "accepts": [
+    "check_balance",
+    "watch_deposit",
+    "calc_interest",
+    "health_check",
+    "report_account",
+    "report_status",
+    "web_search",
+    "pay_via_wb1"
+   ],
+   "delegates": {
+    "gestion": "business-ultimum",
+    "marchés": "marketpulse"
+   },
+   "domain": "Dossier client, solde PayPal réel, dépôts (WB1 n'est pas une banque agréée, ne détient aucun fonds)",
+   "id": "wb1",
+   "load": "unknown",
+   "maxConcurrent": 2,
+   "module": "../wb1/assets/wb1-autogestion.js",
+   "name": "WB1 — Assistant Banque",
+   "specialties": [
+    "banque",
+    "soldes",
+    "dépôts"
+   ],
+   "status": "staging",
+   "fallbackFor": [
+    "ping",
+    "check_server",
+    "report_load"
+   ],
+   "expertise": [
+    "check_balance",
+    "watch_deposit",
+    "calc_interest",
+    "health_check",
+    "report_account",
+    "report_status",
+    "web_search",
+    "pay_via_wb1"
+   ],
+   "searchAngle": "banques, soldes et dépôts"
+  }
+ },
+ "envelope_v1": {
+  "createdAt": "ISO-8601",
+  "from": "omega | <assistant-id> | steve",
+  "id": "task-<app>-<yyyymmdd>-<seq>",
+  "idempotencyKey": "<type>:<yyyymmdd>:<cible>:<seq> — FORMAT UNIQUE (décision coordinateur 2026-12-06) ; seq tiré de l'id de l'enveloppe ; ancien format sans seq rejeté comme invalide",
+  "payload": "{...}",
+  "priority": "low | normal | high | critical",
+  "reportedAt": "null | ISO-8601",
+  "result": "null | {...}",
+  "server": "<server-id d'origine — ajouté par le répartiteur>",
+  "serverHistory": "[<server-id> ...] — serveurs traversés par la tâche, dans l'ordre",
+  "status": "queued | accepted | running | done | failed | refused",
+  "to": "<assistant-id>",
+  "type": "<type>",
+  "fallback": "bool — annotation du répartiteur, true si la tâche est routée HORS RÔLE (secours) ; posé à la fois sur env.fallback et env.payload.fallback (signal canonique, voir fallback_signal) ; le site le signale dans son rapport (champ fallback: true)",
+  "originalTo": "<assistant-id d'origine — posé par le répartiteur quand env.to est réécrit vers le secours>",
+  "routedTo": "<assistant-id exécutant — posé par le répartiteur (égal à env.to après réécriture secours)>"
+ },
+ "idempotency": {
+  "format": "<type>:<yyyymmdd>:<cible>:<seq>",
+  "decision": "Format UNIQUE décidé par le coordinateur 2026-12-06, appliqué partout : répartiteur (omega-dispatch.js), 5 assistants, 4 portails + 5 portails artistes — cible = env.to partout (alignement v1.2, 2026-12-06).",
+  "seq": "seq tiré de l'id de l'enveloppe \"task-<app>-<yyyymmdd>-<seq>\" (dernière partie, chiffres).",
+  "target": "cible = destinataire de l'enveloppe (env.to), avec repli sur le slug du site — JAMAIS les champs du payload (payload.url / symbol / target / account) : le répartiteur génère la clé avec dispatchIdempotencyKey(type, to, …). Alignement 2026-12-06 (décision coordinateur) ; l'ancienne règle targetOf() (champs payload d'abord) est abandonnée.",
+  "date": "yyyymmdd = date telle qu'écrite dans createdAt (fuseau de l'émetteur), jamais convertie en UTC — un createdAt 2026-12-05T23:30:00-05:00 donne 20261205, pas 20261206.",
+  "replay": "Même enveloppe renvoyée (même id) → même clé → résultat rejoué sans ré-exécution.",
+  "distinct": "Tâche distincte (seq différent, même type+date+cible) → clé distincte → exécutée.",
+  "break": "L'ancien format sans seq (répartiteur : \"idem-<type>-<yyyymmdd>-<cible>\" ; modules : \"<type>:<yyyymmdd>:<cible>\") est rejeté comme invalide — rupture propre : rien n'est en ligne.",
+  "retransmit": "Une tâche retransmise d'un serveur à l'autre garde le MÊME idempotencyKey — jamais de double exécution. 0 retry automatique sur les POST."
+ },
+ "routing_metrics": {
+  "note": "Métriques de routage MESURÉES par le répartiteur (patch 2026-12-06) — local seulement, aucun appel serveur. Exposées par dispatchRoutingMetrics() et OmegaDispatch.status().",
+  "decisions": "nombre de décisions de routage (routeTask) depuis le démarrage / la dernière réinitialisation",
+  "routed": "tâches routées vers un site (dont fallbacks = routées hors rôle, en secours)",
+  "queued": "tâches mises en file honnêtement (sites éligibles saturés / hors ligne, ou aucun serveur disponible)",
+  "refused": "tâches refusées (type inconnu, refus durs argent / mise en ligne / secret — « Steve requis »)",
+  "decisionMsLast": "latence de la dernière décision de routage, en ms (mesurée, jamais estimée)",
+  "decisionMsAvg": "latence moyenne des décisions de routage, en ms",
+  "decisionMsMax": "latence maximale des décisions de routage, en ms",
+  "switchAttempts": "tentatives de bascule serveur (switchServer) ; switchOk = réussies, switchFailed = impossibles (ex. écriture, seul le secours GET-only reste)",
+  "queueDepth": "profondeur courante de la file du répartiteur (OmegaDispatch.status().queueDepth)"
+ },
+ "generated_at": "2026-12-06T01:13:59-05:00",
+ "layers": {
+  "layer1": "informations — registre, charges, rapports, états serveurs (lecture seule, sans risque d'argent)",
+  "layer2": "opérationnel — exécution, file, bascule, retransmission (agit ; écritures seulement sur serveurs d'écriture)"
+ },
+ "money_rule": "Une tâche d'argent (argent, banque, soldes, dépôts, ordre NDAX, paiement) n'est JAMAIS re-routée vers un autre assistant et n'est JAMAIS basculée sans validation : si le spécialiste est saturé ou hors ligne, elle est REFUSÉE avec « Steve requis » (session + double PIN).",
+ "note": "Registre des 5 assistants virtuels + OMEGA superviseur + serveurs de bascule. STAGING seulement — rien poussé en ligne, serveur non touché. Les charges (\"load\") et les états serveurs (\"status\") sont \"unknown\" tant qu'ils n'ont pas été MESURÉS : jamais inventés. OMEGA contrôle et valide, l'appli exécute (Steve, 2026-12-05 22:36 EST). Règle d'or : aucune mise en ligne sans feu vert explicite de Steve pour CETTE poussée-là. v1.3 (correctifs ronde 5 IA, 2026-12-06) : fallbackFor = FALLBACK_TYPES réels et exécutables par module (vérifiés par exécution) ; signal de secours canonique env.fallback + payload.fallback ; The Fame Corporation → staging (racine 404) ; stand-by = réservations vides, exclus de la bascule (primaire ↔ secours seulement) ; web_search + searchAngle sur les 14 sites ; chemins module résolvables depuis la racine du dépôt ; livraison des tâches par canal local documentée.",
+ "server_policy": {
+  "browser_max": 210,
+  "browser_tier_at_hard_point": 15,
+  "browser_tiers": [
+   15,
+   30,
+   45,
+   60,
+   75,
+   90,
+   105,
+   120,
+   135,
+   150,
+   165,
+   180,
+   195,
+   210
+  ],
+  "failover_note": "Le secours (backup) est le DERNIER recours et ne sert que la LECTURE (GET-only) : une tâche d'écriture ne bascule jamais vers lui — elle est mise en file en attendant le retour d'un serveur d'écriture. Une tâche de lecture peut basculer vers lui. Les 4 stand-by sont des réservations VIDES (aucun hôte) : exclus de la bascule, jamais promis comme secours.",
+  "failover_order": [
+   "primary",
+   "backup"
+  ],
+  "hard_point_10pct": "charge 90 % (marge restante 10 %) = RALENTISSEMENT OBLIGATOIRE : redescente immédiate au palier 15, file d'attente — jamais franchi",
+  "latency_tier_15": "latence moyenne > 3000 ms",
+  "latency_tier_30": "latence moyenne 1500-3000 ms",
+  "latency_tier_demand": "latence moyenne < 1500 ms → palier par demande, max 150 (210 plafond absolu)",
+  "load_ok": "évals < 15/j, < 5 tâches en cours, file < 10",
+  "load_sature": "évals >= 20/j, ou >= 10 tâches en cours, ou file pleine → file d'attente + message honnête, navigateurs max 15",
+  "load_tendu": "évals >= 15/j, ou >= 5 tâches en cours, ou >= 10 en file → ralentir (500 ms entre morceaux, navigateurs max 60, priorité créateur)",
+  "margin_normal": "charge <= 80-85 % (marge 15-20 % réservée aux clients)",
+  "retransmit": "Une tâche retransmise d'un serveur à l'autre garde le MÊME idempotencyKey — jamais de double exécution. 0 retry automatique sur les POST.",
+  "single_writer": "Un seul écrivain par donnée ; bail D1 3 min ; garde de créneau 15 min."
+ },
+ "servers": {
+  "backup": {
+   "host": "fame-server-backup.thastevefame.workers.dev",
+   "id": "backup",
+   "latencyMs": null,
+   "load": "unknown",
+   "name": "fame-server-backup (secours)",
+   "note": "GET-only — refuse tous les POST (405 backup_read_only), sans PayPal ni admin. Ne reçoit JAMAIS d'écriture. 27 versions de retard sur le primaire v1.3.39.",
+   "role": "backup",
+   "status": "unknown",
+   "version": "1.3.12",
+   "writes": false
+  },
+  "primary": {
+   "host": "fame-server.thastevefame.workers.dev",
+   "id": "primary",
+   "latencyMs": null,
+   "load": "unknown",
+   "name": "fame-server (primaire)",
+   "role": "primary",
+   "status": "unknown",
+   "version": "1.3.39",
+   "writes": true
+  },
+  "standby-01": {
+   "id": "standby-01",
+   "latencyMs": null,
+   "load": "unknown",
+   "name": "fame-standby-01",
+   "role": "standby",
+   "status": "unknown",
+   "writes": false,
+   "host": null,
+   "note": "Réservation vide — aucun hôte, aucun contenu ; exclu de la bascule (registre v1.3, ALPHA B4). La bascule réelle est primaire ↔ secours seulement."
+  },
+  "standby-02": {
+   "id": "standby-02",
+   "latencyMs": null,
+   "load": "unknown",
+   "name": "fame-standby-02",
+   "role": "standby",
+   "status": "unknown",
+   "writes": false,
+   "host": null,
+   "note": "Réservation vide — aucun hôte, aucun contenu ; exclu de la bascule (registre v1.3, ALPHA B4). La bascule réelle est primaire ↔ secours seulement."
+  },
+  "standby-03": {
+   "id": "standby-03",
+   "latencyMs": null,
+   "load": "unknown",
+   "name": "fame-standby-03",
+   "role": "standby",
+   "status": "unknown",
+   "writes": false,
+   "host": null,
+   "note": "Réservation vide — aucun hôte, aucun contenu ; exclu de la bascule (registre v1.3, ALPHA B4). La bascule réelle est primaire ↔ secours seulement."
+  },
+  "standby-04": {
+   "id": "standby-04",
+   "latencyMs": null,
+   "load": "unknown",
+   "name": "fame-standby-04",
+   "role": "standby",
+   "status": "unknown",
+   "writes": false,
+   "host": null,
+   "note": "Réservation vide — aucun hôte, aucun contenu ; exclu de la bascule (registre v1.3, ALPHA B4). La bascule réelle est primaire ↔ secours seulement."
+  }
+ },
+ "status": "staging",
+ "subAssistants": {
+  "chikas": {
+   "accepts": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "domain": "Portail artiste Chikas : EP FUSION PURE, MP3, compteurs",
+   "id": "chikas",
+   "load": "unknown",
+   "maxConcurrent": 1,
+   "name": "Chikas — Sous-assistant Portail",
+   "note": "Dépôt GitHub inexistant (404 live) — staging seulement, répond honnêtement « non en ligne » pour toute tâche live.",
+   "role": "sub-assistant",
+   "status": "staging",
+   "supervisor": "omega-ai",
+   "fallbackFor": [
+    "verify_page",
+    "check_link",
+    "link_audit",
+    "health_check",
+    "verify_discography",
+    "audit_catalogue"
+   ],
+   "expertise": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "module": "../chikas/assets/chikas-subassistant.js",
+   "searchAngle": "EP FUSION PURE et discographie Chikas"
+  },
+  "elpadredelacornus": {
+   "accepts": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "domain": "Portail artiste El-Padré de la Cornus : Zone du Gourou, MP3, compteurs",
+   "id": "elpadredelacornus",
+   "load": "unknown",
+   "maxConcurrent": 1,
+   "name": "El-Padré de la Cornus — Sous-assistant Portail",
+   "note": "Dépôt GitHub inexistant (404 live) — staging seulement, répond honnêtement « non en ligne » pour toute tâche live.",
+   "role": "sub-assistant",
+   "status": "staging",
+   "supervisor": "omega-ai",
+   "fallbackFor": [
+    "verify_page",
+    "check_link",
+    "link_audit",
+    "health_check",
+    "verify_discography",
+    "audit_catalogue"
+   ],
+   "expertise": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "module": "../el-padre-de-la-cornus/assets/elpadredelacornus-subassistant.js",
+   "searchAngle": "Zone du Gourou et discographie El-Padré"
+  },
+  "famesoftware": {
+   "accepts": [
+    "verify_links",
+    "check_versions",
+    "check_badge",
+    "report_status",
+    "web_search"
+   ],
+   "domain": "Portail des 6 applications : versions, prix, liens",
+   "id": "famesoftware",
+   "load": "unknown",
+   "maxConcurrent": 1,
+   "name": "Fame Software — Sous-assistant Portail",
+   "role": "sub-assistant",
+   "status": "live",
+   "supervisor": "omega-ai",
+   "fallbackFor": [
+    "health_check",
+    "probe_url",
+    "check_documents"
+   ],
+   "expertise": [
+    "verify_links",
+    "check_versions",
+    "check_badge",
+    "report_status",
+    "web_search"
+   ],
+   "module": "../famesoftware/assets/famesoftware-subassistant.js",
+   "searchAngle": "applications Fame Software (versions, prix)",
+   "note": "Portail live, module staging — branché en staging, non poussé (correctifs ronde 5 IA en staging seulement)."
+  },
+  "famestyle": {
+   "accepts": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "domain": "Portail artiste Fame Style : 28 chansons, compilations Pt.1–Pt.3, MP3, compteurs",
+   "id": "famestyle",
+   "load": "unknown",
+   "maxConcurrent": 1,
+   "name": "Fame Style — Sous-assistant Portail",
+   "note": "Dépôt GitHub inexistant (404 live) — staging seulement, répond honnêtement « non en ligne » pour toute tâche live.",
+   "role": "sub-assistant",
+   "status": "staging",
+   "supervisor": "omega-ai",
+   "fallbackFor": [
+    "verify_page",
+    "check_link",
+    "link_audit",
+    "health_check",
+    "verify_discography",
+    "audit_catalogue"
+   ],
+   "expertise": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "module": "../fame-style/assets/famestyle-subassistant.js",
+   "searchAngle": "compilations et discographie Fame Style"
+  },
+  "ftn": {
+   "accepts": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "domain": "Portail groupe F.T.N. : formation 5 membres, albums, MP3, compteurs",
+   "id": "ftn",
+   "load": "unknown",
+   "maxConcurrent": 1,
+   "name": "F.T.N. — Sous-assistant Portail",
+   "note": "Dépôt GitHub inexistant (404 live) — staging seulement, répond honnêtement « non en ligne » pour toute tâche live.",
+   "role": "sub-assistant",
+   "status": "staging",
+   "supervisor": "omega-ai",
+   "fallbackFor": [
+    "verify_page",
+    "check_link",
+    "link_audit",
+    "health_check",
+    "verify_discography",
+    "audit_catalogue"
+   ],
+   "expertise": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "module": "../ftn/assets/ftn-subassistant.js",
+   "searchAngle": "groupe F.T.N., formation et albums"
+  },
+  "kingcognacbear": {
+   "accepts": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "domain": "Portail artiste King Cognac Bear : singles FR, vidéos, MP3, compteurs",
+   "id": "kingcognacbear",
+   "load": "unknown",
+   "maxConcurrent": 1,
+   "name": "King Cognac Bear — Sous-assistant Portail",
+   "note": "Dépôt GitHub inexistant (404 live) — staging seulement, répond honnêtement « non en ligne » pour toute tâche live.",
+   "role": "sub-assistant",
+   "status": "staging",
+   "supervisor": "omega-ai",
+   "fallbackFor": [
+    "verify_page",
+    "check_link",
+    "link_audit",
+    "health_check",
+    "verify_discography",
+    "audit_catalogue"
+   ],
+   "expertise": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "report_status",
+    "web_search"
+   ],
+   "module": "../king-cognac-bear/assets/kingcognacbear-subassistant.js",
+   "searchAngle": "singles et vidéos King Cognac Bear"
+  },
+  "r3rproduction": {
+   "accepts": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "check_badge",
+    "report_status",
+    "web_search"
+   ],
+   "domain": "Label : artistes, téléchargements MP3, compteurs",
+   "id": "r3rproduction",
+   "load": "unknown",
+   "maxConcurrent": 1,
+   "name": "R3R Production — Sous-assistant Portail",
+   "role": "sub-assistant",
+   "status": "live",
+   "supervisor": "omega-ai",
+   "fallbackFor": [
+    "verify_site",
+    "check_server_health",
+    "check_omega",
+    "fetch_public_status"
+   ],
+   "expertise": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "check_badge",
+    "report_status",
+    "web_search"
+   ],
+   "module": "../r3rproduction/assets/r3rproduction-subassistant.js",
+   "searchAngle": "label R3R, artistes et MP3",
+   "note": "Portail live, module staging — branché en staging, non poussé (correctifs ronde 5 IA en staging seulement)."
+  },
+  "stevefame": {
+   "accepts": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "manage_player",
+    "report_status",
+    "web_search"
+   ],
+   "domain": "Portail artiste : lecteur 45 tours, discographie, compteurs, Top 25, Booking",
+   "id": "stevefame",
+   "load": "unknown",
+   "maxConcurrent": 1,
+   "name": "Steve Fame — Sous-assistant Portail",
+   "role": "sub-assistant",
+   "status": "live",
+   "supervisor": "omega-ai",
+   "fallbackFor": [
+    "verify_site",
+    "check_server_health",
+    "check_omega",
+    "fetch_public_status",
+    "check_badge"
+   ],
+   "expertise": [
+    "verify_links",
+    "verify_mp3",
+    "check_counters",
+    "manage_player",
+    "report_status",
+    "web_search"
+   ],
+   "module": "../stevefame/assets/stevefame-subassistant.js",
+   "searchAngle": "discographie, concerts et lecteur Steve Fame",
+   "note": "Portail live, module staging — branché en staging, non poussé (correctifs ronde 5 IA en staging seulement)."
+  },
+  "thefamecorporation": {
+   "accepts": [
+    "verify_links",
+    "check_badge",
+    "report_status",
+    "web_search"
+   ],
+   "domain": "Portail groupe : plan de développement, documents",
+   "id": "thefamecorporation",
+   "load": "unknown",
+   "maxConcurrent": 1,
+   "name": "The Fame Corporation — Sous-assistant Portail",
+   "role": "sub-assistant",
+   "status": "staging",
+   "supervisor": "omega-ai",
+   "fallbackFor": [
+    "health_check",
+    "probe_url"
+   ],
+   "expertise": [
+    "verify_links",
+    "check_badge",
+    "report_status",
+    "web_search"
+   ],
+   "module": "../thefamecorporation/assets/thefamecorporation-subassistant.js",
+   "searchAngle": "groupe, plan de développement et documents",
+   "note": "Racine du portail en 404 (vérifié 2026-12-04) — portail non en ligne ; module staging seulement, répond honnêtement « non en ligne » pour toute tâche live."
+  }
+ },
+ "supervisor": {
+  "domain": "Supervision, validation, répartition, bascule serveurs",
+  "id": "omega-ai",
+  "load": "unknown",
+  "name": "OMEGA AI — Superviseur",
+  "role": "Superviseur — contrôle et valide, n'exécute pas à la place des applis",
+  "server_version": "1.3.39",
+  "status": "staging",
+  "expertise": [
+   "supervise",
+   "validate_reports",
+   "dispatch",
+   "failover",
+   "master_cycle",
+   "verify_sites",
+   "measure_traffic",
+   "evolution"
+  ]
+ },
+ "version": "1.3",
+ "fallbackOrder": [
+  "relay",
+  "marketpulse",
+  "business-ultimum",
+  "bunkers-os-zeta",
+  "wb1",
+  "famesoftware",
+  "thefamecorporation",
+  "r3rproduction",
+  "stevefame",
+  "chikas",
+  "elpadredelacornus",
+  "kingcognacbear",
+  "famestyle",
+  "ftn"
+ ],
+ "routing_universal": {
+  "rule": "Chaque site est éligible aux types qu'il peut VRAIMENT exécuter en secours (fallbackFor = FALLBACK_TYPES réels du module, vérifiés par exécution — registre v1.3, correctif ronde 5 IA) : sa spécialité reste sa PRIORITÉ, il ne prend une tâche hors de son rôle que si le type est dans son fallbackFor. Tout autre type est refusé honnêtement avec le spécialiste nommé, jamais perdu.",
+  "priority": "1) spécialiste (accepts) — 2) délégué du spécialiste — 3) autres assistants (fallbackFor, ordre fallbackOrder) — 4) portails en ligne (fallbackFor) — 5) portails artistes staging (fallbackFor, vérification en staging seulement, jamais de tâche live)",
+  "hard_refusals": "argent, mise en ligne, secret, écriture GitHub — toujours « Steve requis », quel que soit le site",
+  "fallback_report": "un site hors rôle qui accepte une tâche le signale dans son rapport (champ fallback: true + fallbackReason) ; OMEGA rejette un rapport hors rôle sans ce champ"
+ },
+ "databank": {
+  "key": "omega.bank.<site-id>.v1 (localStorage, local seulement)",
+  "maxEntries": 200,
+  "entry": {
+   "taskType": "type de la tâche exécutée",
+   "result": "résultat RÉEL : { status, checksOk, checksTotal, metrics, fallback } — jamais inventé",
+   "source": "site exécutant + id de la tâche (ex. marketpulse/task-marketpulse-20261205-001)",
+   "measuredAt": "horodatage RÉEL de la mesure (ISO 8601, celui du rapport validé) — jamais l\"heure de l\"envoi"
+  },
+  "growth": "La banque ne grandit QUE par les tâches terminées et validées par OMEGA (validateReport ok) + les mesures vérifiées ; une entrée par tâche validée, jamais plus ; quand le plafond de 200 est atteint, la plus ancienne entrée est effacée.",
+  "layer": "couche 1 — OMEGA LIT les banques (lecture seule), jamais d\"écriture dans la banque d\"un autre site",
+  "note": "Tant que POST /api/omega/app-report n\"existe pas (v1.3.39, D1), les banques restent locales ; leur envoi serveur attend la route."
+ },
+ "fallback_signal": {
+  "canonical": "env.fallback === true ET env.payload.fallback === true (les deux posés par le répartiteur ; un module accepte le signal dès qu'IL EST PRÉSENT dans l'un ou l'autre — env.fallback ou payload.fallback — et le signale dans son rapport par le champ fallback: true).",
+  "fields": "env.fallback (bool), env.payload.fallback (bool), env.payload.fallbackReason (string, ex. « specialist_unavailable: relay, marketpulse — secours hors rôle vers wb1 »), env.originalTo (destination d'origine), env.routedTo (site exécutant), env.idempotencyKey (RECALCULÉE avec la nouvelle cible, même seq, même date as-written).",
+  "rule": "Un module qui reçoit une tâche avec le signal de secours n'exécute QUE les types de son fallbackFor (types réellement exécutables, vérifiés par exécution). Tout autre type est REFUSÉ honnêtement avec le spécialiste nommé, jamais perdu, jamais exécuté hors rôle."
+ },
+ "delivery": {
+  "channel": "omega-dispatch",
+  "protocol": "ÉMETTEUR (répartiteur, OmegaDispatch.dispatch/deliver) : écrit l'enveloppe dans la boîte locale du site (localStorage omega.dispatch.inbox.<site>.v1, 50 max), diffuse sur BroadcastChannel « omega-dispatch », postMessage au parent si présent, et remet en mémoire aux récepteurs enregistrés. RÉCEPTEUR (module, listenDelivery(siteId, handler)) : s'abonne au BroadcastChannel, à l'événement storage et au polling (5 s, repli) ; déduplique par idempotencyKey (boîte omega.dispatch.seen.<site>.v1, 200 max) ; appelle receiveTask(enveloppe) ; accuse réception par ackDelivery(result, envelope) — un refus remet la tâche en file, jamais perdue, jamais doublée. Voir l'en-tête de omega-dispatch.js (section LIVRAISON DES TÂCHES).",
+  "pollMs": 5000,
+  "inboxMax": 50,
+  "seenMax": 200,
+  "outboxMax": 200
+ },
+ "web_search": {
+  "type": "web_search",
+  "payload": "{ query: requête, angle: angle du site (searchAngle), searchId, partIndex, partCount, endpoint: URL du moteur (null = aucun moteur configuré) }",
+  "rule": "Chaque recherche est découpée par le répartiteur et répartie en parallèle entre les sites reliés (indépendants + reliés : chaque site exécute sa part seul — sa propre exécution, sa propre banque, sans attendre les autres — tous reliés par le canal de livraison et le registre). OMEGA fusionne (déduplication par URL normalisée, classement, sources citées — jamais de résultat inventé, jamais de source non vérifiée). Une part sans endpoint échoue honnêtement (jamais inventée). Une recherche en secours ne va que vers un site qui peut vraiment l'exécuter (fallbackFor). Chaque part est enregistrée dans la banque du site.",
+  "metrics": "Métriques de routage (dispatchSearchMetrics) : searches, parts, partsOk, partsFailed, parallelMsTotal, sequentialMsTotal, speedupAvg — mesurés, jamais estimés."
+ }
+}

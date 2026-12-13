@@ -1,0 +1,574 @@
+{
+  "build": "ecosysteme-complet",
+  "version": "1.0.0",
+  "date": "2026-12-08",
+  "principe": "Un seul chantier cohérent : OMEGA AI conduit, les 16 sites exécutent, les connecteurs gratuits servent les tâches propres de chaque site spécialiste. Rien de simulé, rien d’inventé, aucun compte créé, rien dépensé, aucune clé en clair.",
+  "conducteur": "omega-ai",
+  "sites": [
+    {
+      "slug": "famesoftware",
+      "nom": "Fame Software",
+      "url_live": "https://thefamecorporation.github.io/famesoftware/",
+      "categorie": "portail-logiciels",
+      "specialite": "Catalogue des 6 applications : prix, versions, nouveautes, connecteurs (6/300).",
+      "taches_propres": [
+        "Mettre a jour les prix et versions des 6 applications",
+        "Tenir la section Multi-connecteurs et le registre des 300 connecteurs",
+        "Publier les nouveautes logicielles",
+        "Comparer les 6 applications et donner le prix exact"
+      ],
+      "connecteurs": [
+        "dummyimage",
+        "github",
+        "gitlab",
+        "google-fonts",
+        "placehold",
+        "thecolorapi"
+      ],
+      "connecteursSecondaires": [],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "thefamecorporation",
+      "nom": "The Fame Corporation",
+      "url_live": "https://thefamecorporation.github.io/thefamecorporation/",
+      "categorie": "portail-groupe",
+      "specialite": "Vitrine du groupe : identite, vision, feuille de route, coherence des prix et des chiffres.",
+      "taches_propres": [
+        "Tenir la vision et la feuille de route strategique",
+        "Arbitrer la coherence des prix et des chiffres entre les 16 sites",
+        "Presenter les 16 sites du groupe",
+        "Annoncer les grandes decisions"
+      ],
+      "connecteurs": [
+        "vam"
+      ],
+      "connecteursSecondaires": [
+        "artic",
+        "cleveland",
+        "dummyimage",
+        "google-fonts",
+        "met",
+        "placehold",
+        "smk",
+        "thecolorapi"
+      ],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "r3rproduction",
+      "nom": "R3R Production",
+      "url_live": "https://thefamecorporation.github.io/r3rproduction/",
+      "categorie": "portail-label",
+      "specialite": "Label : les 6 artistes ensemble, sorties, catalogue MP3 collectif.",
+      "taches_propres": [
+        "Annoncer les sorties du label",
+        "Tenir le catalogue MP3 collectif et la grille MP3",
+        "Tenir les fiches des 6 artistes",
+        "Coordonner une sortie multi-artistes"
+      ],
+      "connecteurs": [
+        "artic",
+        "cleveland",
+        "cloudflare-workers-ai",
+        "itunes",
+        "jamendo",
+        "met",
+        "musicbrainz",
+        "pollinations",
+        "smk",
+        "unsplash"
+      ],
+      "connecteursSecondaires": [
+        "google-fonts",
+        "internet-archive",
+        "nasa",
+        "openverse",
+        "pexels",
+        "picsum",
+        "pixabay",
+        "thecolorapi",
+        "vam",
+        "wikimedia-commons"
+      ],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "stevefame",
+      "nom": "Steve Fame",
+      "url_live": "https://r3rproduction.github.io/stevefame/",
+      "categorie": "portail-artiste-fondateur",
+      "specialite": "Artiste fondateur : biographie, discographie (504 chansons), booking, spectacles.",
+      "taches_propres": [
+        "Gerage des demandes de booking (750 $ / 1 500 $ / 2 500 $ / 5 000 $ CA, acompte 50 %)",
+        "Tenir la discographie (13 albums, 504 chansons)",
+        "Annoncer les spectacles",
+        "Tenir le Top 25"
+      ],
+      "connecteurs": [
+        "spotify",
+        "theaudiodb"
+      ],
+      "connecteursSecondaires": [
+        "artic",
+        "cleveland",
+        "cloudflare-workers-ai",
+        "met",
+        "pollinations",
+        "smk",
+        "unsplash"
+      ],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "relay",
+      "nom": "Relay",
+      "url_live": "https://thefamecorporation.github.io/relay",
+      "categorie": "application-communication",
+      "specialite": "Communication unifiee : tous les canaux, une seule boite. Diffuse les publications organiques.",
+      "taches_propres": [
+        "Recevoir, trier et repondre aux messages de tous les canaux",
+        "Diffuser les publications organiques (Facebook, Instagram, Threads)",
+        "Preparer les reponses et les diffusions",
+        "Signaler les messages qui exigent Steve"
+      ],
+      "connecteurs": [
+        "discord",
+        "freesound",
+        "giphy",
+        "matrix",
+        "nombres",
+        "nostr",
+        "open-trivia-db",
+        "openverse",
+        "publication-organique",
+        "radiobrowser",
+        "slack",
+        "telegram",
+        "themealdb",
+        "tvmaze"
+      ],
+      "connecteursSecondaires": [
+        "coverr",
+        "dicebear",
+        "loremflickr",
+        "openverse",
+        "pexels",
+        "picsum",
+        "pixabay"
+      ],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "omega-ai",
+      "nom": "OMEGA AI",
+      "url_live": "https://thefamecorporation.github.io/omega-ai",
+      "categorie": "application-conversation-conducteur",
+      "specialite": "CONDUCTEUR de l'ecosysteme : dialogue, raisonnement, classification des demandes, orchestration des 16 sites, synthese. Ne genere pas de fichiers seul : il delegue la generation au serveur.",
+      "taches_propres": [
+        "Recevoir chaque demande en langage naturel et la classer",
+        "Router chaque tache vers son site specialiste",
+        "Suivre la file de taches et relancer les taches bloquees",
+        "Rediger les resumes, brouillons et syntheses",
+        "Escalader vers Steve quand aucun site ne peut aider"
+      ],
+      "connecteurs": [],
+      "connecteursSecondaires": [],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "marketpulse",
+      "nom": "MarketPulse",
+      "url_live": "https://thefamecorporation.github.io/marketpulse/",
+      "categorie": "application-marches",
+      "specialite": "Marches et trading : cours en direct, simulation, encadrement des ordres.",
+      "taches_propres": [
+        "Afficher les cours en direct",
+        "Gerage de la simulation (1 000 $ fictifs)",
+        "Encadrer les ordres tests reels (max 10 $ par ordre, 5 ordres/jour, retraits interdits)",
+        "Signaler une anomalie de cours ou de kill switch"
+      ],
+      "connecteurs": [
+        "coingecko",
+        "frankfurter"
+      ],
+      "connecteursSecondaires": [],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "business-ultimum",
+      "nom": "Business Ultimum",
+      "url_live": "https://thefamecorporation.github.io/business-ultimum/",
+      "categorie": "application-gestion",
+      "specialite": "Gestion d'entreprise : clients, devis, factures, projets, abonnements.",
+      "taches_propres": [
+        "Creer et suivre devis et factures",
+        "Suivre clients et projets",
+        "Suivre abonnements et paiements mensuels",
+        "Tenir le tableau de bord d'une entreprise cliente"
+      ],
+      "connecteurs": [
+        "airtable",
+        "asana",
+        "nager-date",
+        "notion",
+        "open-meteo",
+        "sunrise-sunset",
+        "todoist",
+        "trello",
+        "worldtimeapi"
+      ],
+      "connecteursSecondaires": [
+        "ui-avatars"
+      ],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "bunkers-os-zeta",
+      "nom": "Bunkers OS Zeta",
+      "url_live": "https://thefamecorporation.github.io/bunkers-os-zeta/",
+      "categorie": "application-securite-recherche",
+      "specialite": "Securite et RECHERCHE EN LIGNE : Bouclier d'analyse de liens, acces directs de recherche, verification des sources avant publication.",
+      "taches_propres": [
+        "Analyser les liens suspects avec le Bouclier",
+        "Recherche en ligne securisee (Qwant, DuckDuckGo, Wikipedia, OpenStreetMap, Ecosia, Archive.org)",
+        "Verifier une source avant publication ou reprise",
+        "Signaler un lien mort, suspect ou contradictoire"
+      ],
+      "connecteurs": [
+        "archive",
+        "arxiv",
+        "crossref",
+        "datamuse",
+        "devto",
+        "dictionnaire",
+        "gdelt",
+        "google-books",
+        "hacker-news",
+        "internet-archive",
+        "ip-api",
+        "nasa",
+        "nominatim",
+        "open-library",
+        "open-notify",
+        "openalex",
+        "rest-countries",
+        "rss",
+        "spaceflight-news",
+        "stackexchange",
+        "wayback",
+        "wikimedia-commons",
+        "wikipedia"
+      ],
+      "connecteursSecondaires": [],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "wb1",
+      "nom": "WB1",
+      "url_live": "https://thefamecorporation.github.io/wb1/",
+      "categorie": "application-finances",
+      "specialite": "Finances cote client : suivi des comptes et des depots, sans etre une banque.",
+      "taches_propres": [
+        "Suivre les depots en attente de confirmation",
+        "Attribuer les numeros de compte et tenir les profils",
+        "Expliquer les comptes (Personnel 4,99 $ CA / Entreprise 19,99 $ CA / Premium 24,99 $ CA par mois)",
+        "Preparer les cartes a venir (sans les promettre)"
+      ],
+      "connecteurs": [],
+      "connecteursSecondaires": [
+        "coingecko",
+        "frankfurter",
+        "ui-avatars"
+      ],
+      "responsable": "Kit1"
+    },
+    {
+      "slug": "famestyle",
+      "nom": "Fame Style",
+      "url_live": "https://r3rproduction.github.io/famestyle/",
+      "categorie": "portail-artiste",
+      "specialite": "Artiste Fame Style : 27 chansons, compilations, remixes et covers rock.",
+      "taches_propres": [
+        "Tenir la discographie (27 chansons, compilations Pt.1-3)",
+        "Tenir les chiffres Spotify (1 368 auditeurs/mois, 5 dec. 2026)",
+        "Tenir les MP3 (13 verifies) et la grille MP3",
+        "Annoncer les sorties de remixes et de covers"
+      ],
+      "connecteurs": [
+        "deezer",
+        "musixmatch"
+      ],
+      "connecteursSecondaires": [
+        "pollinations"
+      ],
+      "responsable": "Kit"
+    },
+    {
+      "slug": "chikas",
+      "nom": "Chikas",
+      "url_live": "https://r3rproduction.github.io/chikas/",
+      "categorie": "portail-artiste",
+      "specialite": "Artiste Chikas (IA) : EP FUSION PURE, 5 titres, lecteur 45 tours.",
+      "taches_propres": [
+        "Presenter l'EP FUSION PURE (5 titres, 13 min 19 s, 4 dec. 2026)",
+        "Publier les paroles des 5 titres (traduction incluse)",
+        "Tenir le lecteur 45 tours et les videos",
+        "Tenir les chiffres d'ecoute"
+      ],
+      "connecteurs": [
+        "genius",
+        "lastfm"
+      ],
+      "connecteursSecondaires": [
+        "coverr",
+        "pollinations"
+      ],
+      "responsable": "Kit"
+    },
+    {
+      "slug": "elpadredelacornus",
+      "nom": "El-Padré de la Cornus",
+      "url_live": "https://r3rproduction.github.io/elpadredelacornus/",
+      "categorie": "portail-artiste",
+      "specialite": "Artiste El-Padré de la Cornus : album Zone du Gourou, 20 titres, rap sans contenu explicite.",
+      "taches_propres": [
+        "Presenter l'album Zone du Gourou (20 titres, 57:07, 4 dec. 2026)",
+        "Retrouver les 16 titres manquants (4 reperes sur YouTube)",
+        "Tenir la grille MP3",
+        "Tenir la biographie (Keven F Gelinas)"
+      ],
+      "connecteurs": [
+        "lyricsovh",
+        "piped"
+      ],
+      "connecteursSecondaires": [
+        "pollinations"
+      ],
+      "responsable": "Kit"
+    },
+    {
+      "slug": "kingcognacbear",
+      "nom": "King Cognac Bear",
+      "url_live": "https://r3rproduction.github.io/kingcognacbear/",
+      "categorie": "portail-artiste",
+      "specialite": "Artiste King Cognac Bear : 2 singles.",
+      "taches_propres": [
+        "Presenter les 2 singles et leurs MP3",
+        "Tenir la chaine YouTube Topic",
+        "Clarifier les auditeurs mensuels Spotify (non mesurables)"
+      ],
+      "connecteurs": [
+        "listenbrainz"
+      ],
+      "connecteursSecondaires": [
+        "pollinations"
+      ],
+      "responsable": "Kit"
+    },
+    {
+      "slug": "ftn",
+      "nom": "F.T.N.",
+      "url_live": "https://r3rproduction.github.io/ftn/",
+      "categorie": "portail-artiste",
+      "specialite": "Groupe rock/metal F.T.N. : 3 albums, 31 titres.",
+      "taches_propres": [
+        "Presenter les 3 albums et les 31 titres",
+        "Tenir la formation (5 membres) et le repertoire rock/metal",
+        "Tenir la grille MP3",
+        "Tenir les chiffres YouTube"
+      ],
+      "connecteurs": [
+        "discogs",
+        "youtube"
+      ],
+      "connecteursSecondaires": [
+        "pollinations"
+      ],
+      "responsable": "Kit"
+    },
+    {
+      "slug": "xchange",
+      "nom": "XchanGe",
+      "url_live": "https://thefamecorporation.github.io/xchange/",
+      "categorie": "application-reseau-social",
+      "specialite": "Reseau social : badges (diamant, or, argent, bleu, blanc, vert), identifiants bloques et verifies, fil par badge, traduction FR/EN, posts originaux toujours affiches.",
+      "taches_propres": [
+        "Gerage des badges et des prix (diamant 49,99 $ CA/mois, or 19,99 $, argent 9,99 $, bleu 24,99 $, blanc gratuit, vert gratuit)",
+        "Bloquer les identifiants reserves et les deverrouiller apres verification approuvee par le compte createur",
+        "Classer le fil par badge (algorithme xchange-feed-algorithm.js)",
+        "Auto-traduire FR/EN en affichant toujours les posts originaux",
+        "Tenir les comptes des 16 produits en badge diamant et les 95+ personnes historiques en badge vert"
+      ],
+      "connecteurs": [
+        "audius",
+        "bluesky",
+        "coverr",
+        "dailymotion",
+        "dicebear",
+        "lemmy",
+        "loremflickr",
+        "mastodon",
+        "mymemory",
+        "peertube",
+        "pexels",
+        "picsum",
+        "pixabay",
+        "reddit",
+        "ui-avatars"
+      ],
+      "connecteursSecondaires": [
+        "cloudflare-workers-ai",
+        "giphy",
+        "internet-archive",
+        "nasa",
+        "pollinations",
+        "unsplash",
+        "wikimedia-commons"
+      ],
+      "responsable": "Kit"
+    }
+  ],
+  "connecteursGratuits": {
+    "totalClients": 97,
+    "servicesUniques": 91,
+    "activablesSansCle": 63,
+    "avecCleGratuiteServeur": 28,
+    "bloquesNouvelleActivation": [
+      {
+        "id": "lastfm",
+        "nom": "Last.fm",
+        "statut": "bloque"
+      },
+      {
+        "id": "pexels",
+        "nom": "Pexels",
+        "statut": "bloque-nouvelle-cle"
+      }
+    ],
+    "parSite": {
+      "business-ultimum": 9,
+      "bunkers-os-zeta": 23,
+      "r3rproduction": 10,
+      "xchange": 15,
+      "marketpulse": 2,
+      "famestyle": 2,
+      "ftn": 2,
+      "relay": 14,
+      "famesoftware": 6,
+      "chikas": 2,
+      "kingcognacbear": 1,
+      "elpadredelacornus": 2,
+      "stevefame": 2,
+      "thefamecorporation": 1
+    },
+    "parDossier": {
+      "musique-video": {
+        "total": 21,
+        "locaux": 14,
+        "serveur": 7
+      },
+      "images-design": {
+        "total": 24,
+        "locaux": 18,
+        "serveur": 6
+      },
+      "savoir-utilitaires": {
+        "total": 30,
+        "locaux": 24,
+        "serveur": 6
+      },
+      "social-productivite": {
+        "total": 22,
+        "locaux": 11,
+        "serveur": 11
+      }
+    }
+  },
+  "inventaire": {
+    "version": "2.2",
+    "totalOptions": 180,
+    "dontConnecteurs": 91
+  },
+  "modules": [
+    {
+      "id": "autogestion-omega-16",
+      "version": "2.2",
+      "dossier": "autogestion-omega-16/",
+      "etat": "pret-local",
+      "tests": [
+        "tests/test-autogestion.js (43)",
+        "tests/test-calibration.js (38)",
+        "tests/test-assistants-gratuits.js (22)"
+      ],
+      "description": "OMEGA AI conducteur, 16 sites assistants, routeur v2, file de tâches, calibration 180 options."
+    },
+    {
+      "id": "generation-gratuite",
+      "version": "1.0",
+      "dossier": "omega-generation-gratuite/",
+      "etat": "pret-local (generation reelle : serveur Kit1)",
+      "tests": [
+        "tests/test-hub-gratuit.js (22)",
+        "tests/test-optimiseur.js (14)"
+      ],
+      "description": "Hub gratuit : MusicOrb, Jam Jam, optimiseur de calibration. Génération réelle en 404 côté serveur."
+    },
+    {
+      "id": "orshot",
+      "version": "1.0",
+      "dossier": "omega-orshot/",
+      "etat": "pret-local (cle Orshot : serveur Kit1)",
+      "tests": [
+        "tests/test-orshot-connector.js (28)"
+      ],
+      "description": "Orshot : images/vidéos/audios, budget créateur, pont OMEGA AI."
+    },
+    {
+      "id": "canva",
+      "version": "1.0",
+      "dossier": "omega-canva/",
+      "etat": "pret-local (Canva Connect : serveur Kit1)",
+      "tests": [
+        "tests/test-canva-connector.js (28)"
+      ],
+      "description": "Connecteur Canva : export MP4/JPG, pont OMEGA AI. La connexion Canva de Muse n’est pas réutilisable par OMEGA AI."
+    },
+    {
+      "id": "kit2-bridge",
+      "version": "1.0.3",
+      "dossier": "kit2-omega-bridge/",
+      "etat": "pret-local (route /api/kit2/tasks : serveur Kit1)",
+      "tests": [
+        "tests/test-kit2-bridge.js (8)"
+      ],
+      "description": "Kit2 comme assistant gratuit d’OMEGA AI : tâches déléguées, file, statuts."
+    },
+    {
+      "id": "connecteurs-gratuits",
+      "version": "1.0.0",
+      "dossier": "omega-connecteurs-gratuits/",
+      "etat": "pret-local (28 cles gratuites : serveur Kit1)",
+      "tests": [
+        "tests/test-musique-video.js",
+        "tests/test-social.js",
+        "tests/test-images-design.js (125)",
+        "tests/test-savoir-utilitaires.js (155)"
+      ],
+      "description": "97 clients, 91 services uniques, 63 sans clé, 28 avec clé gratuite côté serveur, 2 bloqués (lastfm, pexels)."
+    }
+  ],
+  "dependancesBackendKit1": [
+    "POST /api/omega/generate (image/song/video) et /api/omega/master — génération réelle + hyper-mastering (404 aujourd’hui)",
+    "GET /api/kit2/tasks, POST /api/kit2/tasks — file de tâches Kit2",
+    "POST /api/accounts/refresh — sessions 15 min -> 1 h (404 aujourd’hui)",
+    "POST /api/devices/register — appareils de confiance (404 aujourd’hui)",
+    "GET /api/accounts/role — rôle owner de Steve (renvoie client aujourd’hui)",
+    "Clés API côté serveur (jamais en dur) : Orshot, MusicOrb, Jam Jam, Canva Connect, Spotify, YouTube, Genius, Jamendo, Freesound, Musixmatch, Pixabay, Unsplash, Giphy, Coverr, Cloudflare Workers AI"
+  ],
+  "blocagesConnus": [
+    "GitHub 403 (r3rproduction) : chikas, ftn, stevefame, famestyle, elpadredelacornus, kingcognacbear — paquets prêts dans push-ready-r3r/ (téléversement navigateur)",
+    "Last.fm : nouvelle clé réservée Pro (4,99 €/mois) depuis le 1er déc. 2026 — remplaçant gratuit : ListenBrainz",
+    "Pexels : nouvelles clés en pause — utilisable avec une clé existante seulement"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "omega-ai",
+  "name": "OMEGA AI",
+  "category": "application",
+  "url": "https://thefamecorporation.github.io/omega-ai/",
+  "tagline": {
+    "fr": "OMEGA AI — le cœur de l'écosystème Fame Software.",
+    "en": "OMEGA AI — the heart of the Fame Software ecosystem."
+  },
+  "status": "en ligne",
+  "updatedAt": "2026-12-08T02:40:36Z",
+  "source": "Page en ligne vérifiée 8 déc. 2026 ; capacités 5/7 (serveur v1.3.44, 7 déc. 2026)",
+  "prices": [
+    {
+      "label": "Pro",
+      "price": "1,99 $/mois"
+    },
+    {
+      "label": "Chansons",
+      "price": "0,19 $/min — À VENIR"
+    },
+    {
+      "label": "Vidéo",
+      "price": "0,99 $/min — À VENIR"
+    }
+  ],
+  "releases": [],
+  "counts": {
+    "capabilitiesLive": 5,
+    "capabilitiesTotal": 7
+  },
+  "links": {},
+  "generatedAt": "2026-12-08T03:15:00-05:00",
+  "dataPath": "assets/js/site-data.json",
+  "repo": "thefamecorporation/omega-ai"
+}

@@ -1,0 +1,121 @@
+/* OMEGA AI — prototype local. Thème OMEGA : noir, lettrage serif blanc,
+   mêmes conventions que la page omega-ai en ligne (Georgia, boutons
+   blancs à texte noir dans la rangée d'usage). */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #000000;
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { position: static; color: #fff; }
+h1 { font-size: 2rem; letter-spacing: .12em; margin: 8px 0 4px; }
+h2 { font-size: 1.2rem; margin: 0 0 10px; }
+.sub, .hint { color: #d8d8d8; }
+.omega-hero { border-bottom: 1px solid #ffffff; padding-bottom: 12px; margin-bottom: 16px; }
+
+/* Mode Compte créateur : interrupteur + indicateur visible quand actif. */
+.creator-row { display: flex; align-items: center; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+.creator-badge {
+  background: #ffd700;
+  color: #000000 !important;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 8px 14px;
+  font-size: 1rem;
+}
+.creator-note { color: #d8d8d8; font-size: .85rem; margin: 8px 0 0; }
+body.creator-mode .creator-badge { box-shadow: 0 0 0 2px #ffffff; }
+#creatorLog { color: #d8d8d8; font-size: .9rem; padding-left: 20px; }
+#creatorLog li { margin-bottom: 4px; word-break: break-all; }
+
+/* Rangée des modes : 4 boutons, largeurs égales, comme la rangée d'usage
+   de la vraie page (flex:1 1 0, hauteur fixe). */
+.mode-row { display: flex; gap: 8px; margin: 16px 0; flex-wrap: wrap; }
+.mode-row .btn { flex: 1 1 0; min-width: 140px; height: 56px; }
+.btn {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 1.05rem;
+  background: #ffffff;
+  color: #000000 !important;
+  border: 1px solid #ffffff;
+  border-radius: 16px;
+  padding: 0 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
+}
+.btn:hover { background: #e8e8e8; }
+.btn.mode.active { background: #000000; color: #ffffff !important; border-color: #ffffff; }
+.btn.primary { width: 100%; height: 56px; font-size: 1.15rem; margin-top: 12px; }
+.btn.small { height: 40px; font-size: .95rem; border-radius: 12px; padding: 0 14px; }
+.btn:disabled, .btn[aria-disabled="true"] {
+  opacity: .45;
+  cursor: not-allowed;
+  background: #888888;
+  color: #222222 !important;
+  border-color: #888888;
+}
+.btn:disabled:hover { background: #888888; }
+
+.panel {
+  background: #000000;
+  border: 1px solid #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 16px 0;
+}
+.field { display: grid; gap: 6px; margin-bottom: 12px; font-size: .95rem; }
+.field span { color: #ffffff; }
+.field input, .field select, .field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #ffffff;
+  background: #000000;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+}
+.field input[type="file"] { padding: 8px; cursor: pointer; }
+.file-note { color: #d8d8d8; font-size: .85rem; }
+.settings { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+.estimate { color: #ffd700; font-size: .95rem; min-height: 1.2em; }
+
+.progress { margin-top: 12px; }
+.progress-bar {
+  height: 12px; border: 1px solid #ffffff; border-radius: 8px;
+  background: linear-gradient(90deg, #ffffff var(--p, 0%), #000000 var(--p, 0%));
+}
+.progress-label { color: #d8d8d8; font-size: .9rem; }
+
+/* Rangée Copier / Téléchargement / FR-EN — ordre réel de la page omega-ai :
+   Copier à gauche, Téléchargement entre Copier et FR, groupe FR/EN à droite. */
+.copy-last-row {
+  margin: 16px 0 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.copy-last-row .lang-group { display: flex; gap: 8px; }
+.btn.lang.active { background: #000000; color: #ffffff !important; border-color: #ffffff; }
+.download-status { color: #d8d8d8; font-size: .9rem; margin: 0 0 8px; }
+
+#resultPreview audio, #resultPreview video, #resultPreview img,
+#resultPreview canvas { max-width: 100%; border: 1px solid #ffffff; border-radius: 12px; display: block; margin: 8px 0; }
+.result-meta { color: #d8d8d8; font-size: .9rem; word-break: break-all; }
+.sim-note { color: #ffb3b3; font-size: .85rem; border: 1px dashed #ffb3b3; border-radius: 12px; padding: 10px; }
+footer { color: #999999; font-size: .85rem; margin-top: 24px; }
+
+@media (max-width: 600px) {
+  .settings { grid-template-columns: 1fr; }
+  .mode-row .btn { font-size: .8rem; min-width: 0; padding: 0 4px; }
+  .btn.small { font-size: .8rem; padding: 0 8px; }
+}

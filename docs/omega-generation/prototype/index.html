@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OMEGA AI — Prototype génération MP3 / JPG / MP4</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../../../assets/bunker-protocol.css">
+</head>
+<body data-app-page="omega">
+<a href="#main" class="skip-link">Aller au contenu</a>
+<div class="wrap" id="main">
+  <header class="omega-hero">
+    <h1>OMEGA AI</h1>
+    <p class="sub">Prototype local — génération MP3, JPG et MP4, et Hyper-Mastering (simulation, aucun vrai fichier généré)</p>
+    <!-- Mode Compte créateur (Steve) : interrupteur + indicateur visible quand le mode est actif.
+         En production, le rôle créateur est vérifié côté serveur (compte owner) : ce bouton ne fait que simuler l'interface. -->
+    <div class="creator-row">
+      <button type="button" class="btn small" id="creatorToggle" aria-pressed="false">Activer le mode Compte créateur</button>
+      <span id="creatorBadge" class="creator-badge" hidden>👑 Compte créateur</span>
+    </div>
+    <p class="creator-note">Compte créateur : aucune restriction OMEGA ne bloque tes commandes (quotas, limites de débit et filtres levés pour ton compte seulement). Tes actions sont journalisées.</p>
+  </header>
+
+  <!-- Modes de génération -->
+  <div class="mode-row" role="tablist" aria-label="Type de création">
+    <button type="button" class="btn mode active" data-mode="mp3" role="tab" aria-selected="true">🎵 MP3 — Chanson</button>
+    <button type="button" class="btn mode" data-mode="jpg" role="tab" aria-selected="false">🖼️ JPG — Image</button>
+    <button type="button" class="btn mode" data-mode="mp4" role="tab" aria-selected="false">🎬 MP4 — Vidéo</button>
+    <button type="button" class="btn mode" data-mode="master" role="tab" aria-selected="false">⚡ Hyper-Mastering</button>
+  </div>
+
+  <!-- Formulaire de génération -->
+  <section class="panel" aria-label="Demande de génération">
+    <label class="field" id="promptField">
+      <span id="promptLabel">Ta demande à OMEGA</span>
+      <textarea id="prompt" rows="3" placeholder="Ex. : rap québécois énergique, années 90, refrain accrocheur…"></textarea>
+    </label>
+
+    <label class="field">
+      <span>Titre de la création (nom du fichier)</span>
+      <input id="title" type="text" placeholder="Ex. : rap-quebecois" maxlength="60">
+    </label>
+
+    <div class="settings" id="settings-mp3">
+      <label class="field"><span>Mode</span>
+        <select id="mp3Mode"><option value="voix">Chanson avec voix</option><option value="instru">Instrumental seul</option></select>
+      </label>
+      <label class="field"><span>Genre</span>
+        <select id="mp3Genre"><option>Rap</option><option>Hip-hop</option><option>Rock</option><option>Pop</option><option>Électro</option><option>R&amp;B</option><option>Métal</option><option>Folk</option></select>
+      </label>
+      <label class="field"><span>Durée</span>
+        <select id="mp3Duration"><option value="30">30 s (extrait)</option><option value="60">1 min</option><option value="120">2 min</option><option value="180" selected>3 min</option><option value="240">4 min (max)</option></select>
+      </label>
+      <label class="field"><span>Langue des paroles</span>
+        <select id="mp3Lang"><option value="fr">Français</option><option value="en">Anglais</option></select>
+      </label>
+    </div>
+
+    <div class="settings" id="settings-jpg" hidden>
+      <label class="field"><span>Format</span>
+        <select id="jpgFormat"><option value="1024x1024" selected>Carré 1024×1024 (pochette)</option><option value="1024x1536">Portrait 1024×1536</option><option value="1536x1024">Paysage 1536×1024</option></select>
+      </label>
+      <label class="field"><span>Qualité</span>
+        <select id="jpgQuality"><option value="standard" selected>Standard — 0,49 $</option><option value="hd">HD — 0,99 $</option></select>
+      </label>
+      <label class="field"><span>Style</span>
+        <select id="jpgStyle"><option>Pochette d'album</option><option>Photo</option><option>Illustration</option><option>Logo</option><option>Affiche</option></select>
+      </label>
+    </div>
+
+    <div class="settings" id="settings-mp4" hidden>
+      <label class="field"><span>Durée du clip</span>
+        <select id="mp4Duration"><option value="5" selected>5 s</option><option value="8">8 s</option><option value="10">10 s (max)</option></select>
+      </label>
+      <label class="field"><span>Résolution</span>
+        <select id="mp4Res"><option value="720p" selected>720p</option><option value="1080p">1080p (Pro)</option></select>
+      </label>
+      <label class="field"><span>Son</span>
+        <select id="mp4Sound"><option value="son" selected>Avec son</option><option value="muet">Muet</option></select>
+      </label>
+      <label class="field"><span>Format</span>
+        <select id="mp4Ratio"><option value="16:9" selected>16:9 paysage</option><option value="9:16">9:16 vertical</option><option value="1:1">1:1 carré</option></select>
+      </label>
+    </div>
+
+    <div class="settings" id="settings-master" hidden>
+      <label class="field"><span>Fichier audio à masteriser</span>
+        <input id="masterFile" type="file" accept=".mp3,.wav,.flac,.aiff,audio/mpeg,audio/wav,audio/flac,audio/aiff">
+        <span class="file-note" id="masterFileNote">MP3, WAV, FLAC ou AIFF — 10 min / 200 Mo maximum. Aucun envoi : le fichier reste dans ton navigateur (simulation).</span>
+      </label>
+      <label class="field"><span>Genre</span>
+        <select id="masterGenre"><option>Rap</option><option>Hip-hop</option><option>Rock</option><option>Pop</option><option>Électro</option><option>R&amp;B</option><option>Métal</option><option>Folk</option></select>
+      </label>
+      <label class="field"><span>Intensité</span>
+        <select id="masterIntensity"><option value="doux">Doux (dynamique préservée)</option><option value="equilibre" selected>Équilibré</option><option value="fort">Fort (streaming / club)</option></select>
+      </label>
+      <label class="field"><span>Cible de volume (loudness)</span>
+        <select id="masterLoudness"><option value="-14" selected>Streaming −14 LUFS</option><option value="-9">Fort −9 LUFS</option><option value="-16">Podcast / voix −16 LUFS</option></select>
+      </label>
+      <label class="field"><span>Format de sortie</span>
+        <select id="masterFormat"><option value="mp3" selected>MP3 320 kbps — 4,99 $</option><option value="wav16">WAV 16-bit 44,1 kHz — 5,99 $</option><option value="wav24">WAV 24-bit 48 kHz (HD) — 6,99 $</option></select>
+      </label>
+    </div>
+
+    <p class="estimate" id="estimate" aria-live="polite"></p>
+
+    <button type="button" class="btn primary" id="generateBtn">Générer</button>
+    <div class="progress" id="progress" hidden>
+      <div class="progress-bar" id="progressBar"></div>
+      <p class="progress-label" id="progressLabel" aria-live="polite">Génération en cours…</p>
+    </div>
+  </section>
+
+  <!-- Rangée Copier / Téléchargement / FR-EN — ordre réel vérifié sur la page OMEGA AI en ligne (7 déc. 2026) :
+       <div class="copy-last-row"><button id="omegaSimpleCopyLast">Copier</button><span class="lang-group"><button id="omegaLangFR">FR</button><button id="omegaLangEN">EN</button></span></div>
+       Le bouton Téléchargement est inséré exactement entre « Copier » et le groupe de langue (FR). -->
+  <div class="copy-last-row">
+    <button type="button" class="btn small" id="omegaSimpleCopyLast">Copier</button>
+    <button type="button" class="btn small" id="omegaDownloadLast" disabled aria-disabled="true" title="Aucune création prête — génère d'abord un fichier">Téléchargement</button>
+    <span class="lang-group">
+      <button type="button" class="btn small lang active" id="omegaLangFR" aria-pressed="true">FR</button>
+      <button type="button" class="btn small lang" id="omegaLangEN" aria-pressed="false">EN</button>
+    </span>
+  </div>
+  <p class="download-status" id="downloadStatus" aria-live="polite">Aucune création prête à télécharger.</p>
+
+  <!-- Résultat -->
+  <section class="panel" id="resultPanel" aria-label="Dernière création">
+    <h2>Dernière création</h2>
+    <p class="hint" id="resultHint">Rien pour l'instant. Lance une génération pour voir apparaître ici l'aperçu et le fichier d'exemple.</p>
+    <div id="resultPreview"></div>
+    <p class="result-meta" id="resultMeta"></p>
+    <p class="sim-note">SIMULATION — le fichier proposé en téléchargement est un exemple créé localement dans ton navigateur (ton de test, image dessinée, animation enregistrée, ou ton fichier audio traité localement : compression + gain). Ce n'est pas un vrai fichier généré par OMEGA AI.</p>
+  </section>
+
+  <!-- Journal du compte créateur : visible seulement quand le mode est actif. -->
+  <section class="panel" id="creatorJournalPanel" aria-label="Journal du compte créateur" hidden>
+    <h2>Journal du compte créateur</h2>
+    <ul id="creatorLog"></ul>
+    <p class="hint">Chaque action du compte créateur est journalisée (heure, action, fichier). En production, ce journal est conservé côté serveur et ne peut pas être effacé depuis le navigateur.</p>
+  </section>
+
+  <footer>
+    <p>Prototype local OMEGA AI — 7 déc. 2026. Aucun appel réseau, aucune clé, rien n'est envoyé nulle part.</p>
+  </footer>
+</div>
+<script src="app.js"></script>
+<script>window.BUNKER_SITE_SLUG = "omega-ai";</script>
+<script src="../../../assets/bunker-protocol.js" defer></script>
+<a class="bunker-badge" data-bunker-badge href="https://thefamecorporation.github.io/famesoftware#buy-bunker">
+  <span class="bunker-badge-line">PROTOCOLE BUNKER v4 | ENCRYPTION: AES-512-QUANTUM</span>
+  <span class="bunker-badge-sub">Moteur: ML-KEM-1024 + ML-DSA-87 + AES-256-GCM + PBKDF2</span>
+</a>
+</body>
+</html>

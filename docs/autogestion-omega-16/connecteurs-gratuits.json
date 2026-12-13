@@ -1,0 +1,2365 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-08",
+  "architecture": "autogestion-omega-16",
+  "principe": "Chaque connecteur gratuit est rattaché à son site spécialiste (un seul). Les services présents dans deux dossiers (openverse, musicbrainz, nasa, wikipedia, hacker-news, itunes) comptent une seule fois dans l’inventaire, avec leurs deux implémentations listées. Mode local = utilisable sans clé ni compte ; mode serveur = clé/token/compte gratuit côté serveur (Kit1), jamais en dur, jamais dans le navigateur.",
+  "totalClients": 97,
+  "servicesUniques": 91,
+  "activablesSansCle": 63,
+  "avecCleGratuiteServeur": 28,
+  "bloquesNouvelleActivation": [
+    {
+      "id": "lastfm",
+      "nom": "Last.fm",
+      "statut": "bloque"
+    },
+    {
+      "id": "pexels",
+      "nom": "Pexels",
+      "statut": "bloque-nouvelle-cle"
+    }
+  ],
+  "parSite": {
+    "business-ultimum": 9,
+    "bunkers-os-zeta": 23,
+    "r3rproduction": 10,
+    "xchange": 15,
+    "marketpulse": 2,
+    "famestyle": 2,
+    "ftn": 2,
+    "relay": 14,
+    "famesoftware": 6,
+    "chikas": 2,
+    "kingcognacbear": 1,
+    "elpadredelacornus": 2,
+    "stevefame": 2,
+    "thefamecorporation": 1
+  },
+  "parDossier": {
+    "musique-video": {
+      "total": 21,
+      "locaux": 14,
+      "serveur": 7
+    },
+    "images-design": {
+      "total": 24,
+      "locaux": 18,
+      "serveur": 6
+    },
+    "savoir-utilitaires": {
+      "total": 30,
+      "locaux": 24,
+      "serveur": 6
+    },
+    "social-productivite": {
+      "total": 22,
+      "locaux": 11,
+      "serveur": 11
+    }
+  },
+  "services": [
+    {
+      "id": "airtable",
+      "nom": "Airtable Web API",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "business-ultimum",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : tenir de petites bases de données (suivis, listes) quand 1 000 appels/mois suffisent.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/airtable.js",
+          "siteSpecialiste": "business-ultimum",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Tenir le tableau de bord d'une entreprise cliente."
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "nom": "Internet Archive",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Concerts live, disques 78 tours, films du domaine public, archives : le fonds gratuit le plus profond, avec fichiers téléchargeables.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/archive.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Spécialité : recherche en ligne sécurisée — Archive.org est nommée dans ses propres outils de recherche, et il vérifie chaque source avant publication."
+        }
+      ]
+    },
+    {
+      "id": "artic",
+      "nom": "Art Institute of Chicago",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [
+        "thefamecorporation",
+        "stevefame"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Œuvres d’art (CC0) + images IIIF — visuels artistiques pour pochettes et design.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/artic.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [
+            "thefamecorporation",
+            "stevefame"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "R3R Production : visuels d’art classiques libres (CC0) pour les pochettes et l’identité visuelle du label."
+        }
+      ]
+    },
+    {
+      "id": "arxiv",
+      "nom": "arXiv",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Recherche de prépublications (titre, auteur, résumé, catégorie, date), fiche par ID arXiv, avec résumés complets.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/arxiv.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Prépublications scientifiques : recherche documentaire, Bunkers OS Zeta."
+        }
+      ]
+    },
+    {
+      "id": "asana",
+      "nom": "Asana REST API v1",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "business-ultimum",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : gérer tâches et projets d'équipe, avec plus de structure que Todoist.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/asana.js",
+          "siteSpecialiste": "business-ultimum",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Suivre clients et projets."
+        }
+      ]
+    },
+    {
+      "id": "audius",
+      "nom": "Audius",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Catalogue décentralisé avec STREAMING INTÉGRAL des titres (is_streamable) + tendances + playlists : le seul vrai lecteur complet gratuit.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/audius.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Réseau social : titres entiers à écouter et partager dans le fil (posts avec musique, visibilité par badge)."
+        }
+      ]
+    },
+    {
+      "id": "bluesky",
+      "nom": "Bluesky / AT Protocol",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : veille sur les comptes et fils publics Bluesky, sans clé, sans révision d'app.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/bluesky.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Classer le fil par badge ; tenir les comptes des 16 produits."
+        }
+      ]
+    },
+    {
+      "id": "cleveland",
+      "nom": "Cleveland Museum of Art",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [
+        "thefamecorporation",
+        "stevefame"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Œuvres d’art CC0 + liens d’images directs (web/print) — visuels artistiques pour pochettes et design.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/cleveland.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [
+            "thefamecorporation",
+            "stevefame"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "R3R Production : visuels d’art classiques libres (CC0) pour les pochettes et l’identité visuelle du label."
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "nom": "Cloudflare Workers AI (FLUX)",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [
+        "stevefame",
+        "xchange"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Génération d’images IA de qualité (FLUX.1-schnell) avec un vrai quota quotidien gratuit — pochettes en série (jusqu’à ~173/jour).",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/cloudflare-workers-ai.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [
+            "stevefame",
+            "xchange"
+          ],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "R3R Production : générer les pochettes en série (FLUX) quand Pollinations est trop lent (45 s/image)."
+        }
+      ]
+    },
+    {
+      "id": "coingecko",
+      "nom": "CoinGecko",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "marketpulse",
+      "sitesSecondaires": [
+        "wb1"
+      ],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Prix crypto en direct (BTC, ETH…), capitalisation, volume 24 h, variation 24 h, en USD/CAD/EUR.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/coingecko.js",
+          "siteSpecialiste": "marketpulse",
+          "sitesSecondaires": [
+            "wb1"
+          ],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Prix crypto en direct : MarketPulse est le site des marchés et des cours."
+        }
+      ]
+    },
+    {
+      "id": "coverr",
+      "nom": "Coverr",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [
+        "relay",
+        "chikas"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Vidéos stock gratuites (HD/4K) — fonds vidéo, clips, posts.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/coverr.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [
+            "relay",
+            "chikas"
+          ],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "XchanGe : trouver une vidéo de fond gratuite pour un post (et Chikas pour ses vidéos)."
+        }
+      ]
+    },
+    {
+      "id": "crossref",
+      "nom": "Crossref",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Recherche d’articles scientifiques par mots-clés, fiche par DOI (titre, auteurs, revue, citations, éditeur).",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/crossref.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Métadonnées scientifiques (DOI) : recherche documentaire vérifiable, Bunkers OS Zeta."
+        }
+      ]
+    },
+    {
+      "id": "dailymotion",
+      "nom": "Dailymotion",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Recherche vidéo et métadonnées (vues, durée, vignettes, URL d’intégration) sans clé Google ni quota journalier.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/dailymotion.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Réseau social : vidéos publiques à partager dans le fil (posts vidéo, visibilité par badge)."
+        }
+      ]
+    },
+    {
+      "id": "datamuse",
+      "nom": "Datamuse",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Synonymes, antonymes, mots associés, rimes (parfaites/approchées), mots qui sonnent pareil, autocomplétion — utile pour écrire (paroles, publications).",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/datamuse.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Mots, synonymes, rimes : aide à l’écriture et à la recherche, Bunkers OS Zeta."
+        }
+      ]
+    },
+    {
+      "id": "deezer",
+      "nom": "Deezer (API publique)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "famestyle",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Catalogue de 90 M+ titres avec extraits 30 s, BPM, ISRC, contributeurs, pochettes HD : la recherche la plus riche sans clé.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/deezer.js",
+          "siteSpecialiste": "famestyle",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Tient 27 chansons (compilations, remixes, covers rock) + ses MP3 : extraits 30 s, BPM et pochettes pour chaque titre."
+        }
+      ]
+    },
+    {
+      "id": "devto",
+      "nom": "DEV.to (Forem)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : veille développeurs / IA, articles, commentaires, profils publics.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/devto.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Recherche en ligne sécurisée."
+        }
+      ]
+    },
+    {
+      "id": "dicebear",
+      "nom": "DiceBear",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [
+        "relay"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Avatars illustrés déterministes (même seed = même avatar), dizaines de styles, pour les profils XchanGe.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/dicebear.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [
+            "relay"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "XchanGe : avatars illustrés uniques par compte (seed = identifiant), sans photo réelle."
+        }
+      ]
+    },
+    {
+      "id": "dictionnaire",
+      "nom": "Dictionnaire (Free Dictionary API + Wiktionary)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Définitions anglaises (phonétique, audio, exemples, synonymes, antonymes) + définitions Wiktionary multilingues en repli.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/dictionnaire.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Définitions et langue : outil de recherche et de vérification, Bunkers OS Zeta."
+        }
+      ]
+    },
+    {
+      "id": "discogs",
+      "nom": "Discogs",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "ftn",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "La plus profonde base de sorties physiques (vinyles, pressings, crédits, prix du marché) : discographies et pochettes de pressings.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/discogs.js",
+          "siteSpecialiste": "ftn",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Groupe rock/metal, 3 albums, 31 titres : Discogs est la référence des sorties physiques rock/metal et de leurs pressings."
+        }
+      ]
+    },
+    {
+      "id": "discord",
+      "nom": "Discord (webhook entrant)",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : envoyer alertes et résumés dans un canal Discord de l'équipe, sans héberger de bot.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/discord.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Recevoir, trier et répondre aux messages de tous les canaux."
+        }
+      ]
+    },
+    {
+      "id": "dummyimage",
+      "nom": "DummyImage",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "famesoftware",
+      "sitesSecondaires": [
+        "thefamecorporation"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Images de remplacement unies (couleur + texte) pour les maquettes et les tests visuels.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/dummyimage.js",
+          "siteSpecialiste": "famesoftware",
+          "sitesSecondaires": [
+            "thefamecorporation"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Fame Software : visuels d’attente raster (PNG/JPG) pour les fiches des 6 applications."
+        }
+      ]
+    },
+    {
+      "id": "frankfurter",
+      "nom": "Frankfurter",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "marketpulse",
+      "sitesSecondaires": [
+        "wb1"
+      ],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Taux du jour, conversion de montants, liste des devises, historique par période — idéal pour afficher des prix en devise du visiteur.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/frankfurter.js",
+          "siteSpecialiste": "marketpulse",
+          "sitesSecondaires": [
+            "wb1"
+          ],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Taux de change = cours : MarketPulse est le site des marchés et des cours."
+        }
+      ]
+    },
+    {
+      "id": "freesound",
+      "nom": "Freesound",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Millions d’effets sonores, samples et ambiances CC (avec analyse audio et recherche par similarité) pour habiller les vidéos.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/freesound.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Diffuse les publications organiques (vidéos comprises) : effets sonores et ambiances libres pour les clips diffusés."
+        }
+      ]
+    },
+    {
+      "id": "gdelt",
+      "nom": "GDELT DOC 2.0",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Recherche d’articles dans la presse de 100+ pays, 65+ langues, avec filtres (langue, pays source, domaine, thème, ton).",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/gdelt.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Veille presse mondiale : Bunkers OS Zeta, site de recherche en ligne et de vérification des sources."
+        }
+      ]
+    },
+    {
+      "id": "genius",
+      "nom": "Genius",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "chikas",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Métadonnées de titres + annotations communautaires ligne par ligne + URL de la page paroles : le savoir autour des paroles.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/genius.js",
+          "siteSpecialiste": "chikas",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Publie les paroles des 5 titres de l’EP FUSION PURE (traduction incluse) : Genius donne annotations et pages paroles."
+        }
+      ]
+    },
+    {
+      "id": "giphy",
+      "nom": "GIPHY",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [
+        "xchange"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "GIFs et stickers animés pour les publications organiques et les posts.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/giphy.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [
+            "xchange"
+          ],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Relay : ajouter un GIF pertinent à une publication organique (Facebook, Instagram, Threads)."
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "nom": "GitHub REST API publique",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "famesoftware",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : suivre les 16 dépôts de l'écosystème (commits, issues, versions), alimenter le registre des 300 connecteurs.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/github.js",
+          "siteSpecialiste": "famesoftware",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Tenir la section Multi-connecteurs et le registre des 300 connecteurs ; mettre à jour prix et versions."
+        }
+      ]
+    },
+    {
+      "id": "gitlab",
+      "nom": "GitLab API v4 publique",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "famesoftware",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : miroir de GitHub pour les projets hébergés sur GitLab, même lecture publique.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/gitlab.js",
+          "siteSpecialiste": "famesoftware",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Tenir la section Multi-connecteurs et le registre des 300 connecteurs."
+        }
+      ]
+    },
+    {
+      "id": "google-books",
+      "nom": "Google Books",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Recherche de 40M+ volumes (titre, auteur, ISBN, sujet), fiches riches (description, pages, catégories, couvertures, aperçu).",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/google-books.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Recherche de livres (complément d’Open Library) : Bunkers OS Zeta, site de recherche en ligne."
+        }
+      ]
+    },
+    {
+      "id": "google-fonts",
+      "nom": "Google Fonts (CSS2)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "famesoftware",
+      "sitesSecondaires": [
+        "thefamecorporation",
+        "r3rproduction"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Typographie libre pour les sites, les pochettes et les posts (feuille de style à coller, ou CSS récupéré côté serveur).",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/google-fonts.js",
+          "siteSpecialiste": "famesoftware",
+          "sitesSecondaires": [
+            "thefamecorporation",
+            "r3rproduction"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Fame Software : choisir et charger les polices des 6 applications et des vitrines."
+        }
+      ]
+    },
+    {
+      "id": "hacker-news",
+      "nom": "Hacker News",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Actualités tech en temps réel (top, nouveautés, meilleures, Ask/Show), recherche plein texte, profils.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/hacker-news.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Actualités tech à vérifier avant reprise : Bunkers OS Zeta est le site de recherche en ligne et de vérification des sources."
+        },
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/hackernews.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Recherche en ligne sécurisée."
+        }
+      ]
+    },
+    {
+      "id": "internet-archive",
+      "nom": "Internet Archive",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [
+        "r3rproduction",
+        "xchange"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Films, audios, textes et images d’archive (souvent domaine public) — clips d’archive, samples, visuels rétro.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/internet-archive.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [
+            "r3rproduction",
+            "xchange"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Bunkers OS Zeta : retrouver un film ou un audio d’archive vérifié (domaine public) pour un clip ou un post."
+        }
+      ]
+    },
+    {
+      "id": "ip-api",
+      "nom": "ip-api.com",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Géolocalisation d’une IP ou d’un domaine (pays, région, ville, coordonnées, fuseau, FAI, ASN) — utile au Bouclier pour situer un lien suspect.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/ip-api.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Géolocalisation d’IP = outil de sécurité (Bouclier d’analyse de liens) : Bunkers OS Zeta, site sécurité."
+        }
+      ]
+    },
+    {
+      "id": "itunes",
+      "nom": "iTunes Search API",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Recherche titres/albums/artistes/clips + extraits 30 s + pochettes + liens Apple Music, sans rien installer.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/itunes.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Tient le catalogue MP3 collectif des 6 artistes : recherche titres/albums/artistes + extraits 30 s pour tout le label."
+        },
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/itunes-search.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Catalogue musical Apple (titres, albums, pochettes, aperçus 30 s) : le label R3R Production tient le catalogue et les sorties."
+        }
+      ]
+    },
+    {
+      "id": "jamendo",
+      "nom": "Jamendo",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "~500 000 titres indépendants sous Creative Commons, en STREAMING INTÉGRAL + téléchargement (si autorisé) : bandes-son libres pour les vidéos du label.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/jamendo.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Coordonne les sorties multi-artistes : musique CC libre pour les bandes-son des vidéos et teasers du label."
+        }
+      ]
+    },
+    {
+      "id": "lastfm",
+      "nom": "Last.fm",
+      "mode": "serveur",
+      "gratuit": false,
+      "siteSpecialiste": "chikas",
+      "sitesSecondaires": [],
+      "statut": "bloque",
+      "bloque": true,
+      "apporte": "Historique d’écoute (scrobbles), stats artistes, artistes similaires, tags communautaires — SI Pro payé.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/lastfm.js",
+          "siteSpecialiste": "chikas",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "bloque",
+          "gratuit": false,
+          "tache": "Tient les chiffres d’écoute de l’EP FUSION PURE — SI Last.fm Pro était un jour payé (sinon : ListenBrainz, rang 8)."
+        }
+      ]
+    },
+    {
+      "id": "lemmy",
+      "nom": "Lemmy (fédéré, type Reddit libre)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : l'alternative libre à Reddit — discussions et communautés lisibles sans clé, là où Reddit a fermé.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/lemmy.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Classer le fil par badge ; tenir les comptes des 16 produits."
+        }
+      ]
+    },
+    {
+      "id": "listenbrainz",
+      "nom": "ListenBrainz",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "kingcognacbear",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Statistiques d’écoute publiques (top artistes/titres, titre en cours, total) sans clé — le remplaçant gratuit de Last.fm, lié aux MBID MusicBrainz.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/listenbrainz.js",
+          "siteSpecialiste": "kingcognacbear",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Doit clarifier ses auditeurs mensuels Spotify (non mesurables) : ListenBrainz donne des chiffres d’écoute publics vérifiables."
+        }
+      ]
+    },
+    {
+      "id": "loremflickr",
+      "nom": "LoremFlickr",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [
+        "relay"
+      ],
+      "statut": "pret-mais-instable",
+      "bloque": false,
+      "apporte": "Vraies photos par mot-clé (Flickr) pour une maquette, sans compte ni clé.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/loremflickr.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [
+            "relay"
+          ],
+          "mode": "local",
+          "statut": "pret-mais-instable",
+          "gratuit": true,
+          "tache": "XchanGe : photo d’illustration par mot-clé pour une maquette de post (prototype seulement)."
+        }
+      ]
+    },
+    {
+      "id": "lyricsovh",
+      "nom": "Lyrics.ovh",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "elpadredelacornus",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Paroles INTÉGRALES (texte brut) par artiste + titre — ce que Genius refuse de donner via son API.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/lyricsovh.js",
+          "siteSpecialiste": "elpadredelacornus",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Tient l’album Zone du Gourou (20 titres, rap sans contenu explicite) : les paroles des titres sont sa matière première."
+        }
+      ]
+    },
+    {
+      "id": "mastodon",
+      "nom": "Mastodon (fédéré)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : veille sociale fédérée, tendances, timelines publiques par instance — sans clé.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/mastodon.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Classer le fil par badge ; auto-traduire FR/EN en affichant toujours les posts originaux."
+        }
+      ]
+    },
+    {
+      "id": "matrix",
+      "nom": "Matrix (Client-Server API)",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : messagerie ouverte et fédérée, salons publics lisibles sans compte.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/matrix.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Recevoir, trier et répondre aux messages de tous les canaux."
+        }
+      ]
+    },
+    {
+      "id": "met",
+      "nom": "The Met",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [
+        "thefamecorporation",
+        "stevefame"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Œuvres d’art du Met en domaine public (CC0), haute résolution — visuels artistiques pour pochettes et design.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/met.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [
+            "thefamecorporation",
+            "stevefame"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "R3R Production : puiser des visuels d’art classiques libres (CC0) pour les pochettes et l’identité visuelle du label."
+        }
+      ]
+    },
+    {
+      "id": "musicbrainz",
+      "nom": "MusicBrainz",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Identité canonique de la musique (MBID) : déduplique artistes/titres/albums et relie Cover Art Archive, ListenBrainz, TheAudioDB.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/musicbrainz.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Tient le catalogue MP3 collectif et les fiches des 6 artistes : les MBID sont la clé d’identité unique du catalogue du label."
+        },
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/musicbrainz.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Base ouverte de la musique (artistes, enregistrements, MBID) : le label R3R Production tient le catalogue et les sorties."
+        }
+      ]
+    },
+    {
+      "id": "musixmatch",
+      "nom": "Musixmatch",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "famestyle",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "La plus grande base de paroles LICENCIÉE au monde (Spotify, Apple Music l’utilisent) : la seule voie légale pour afficher des paroles en production.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/musixmatch.js",
+          "siteSpecialiste": "famestyle",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Tient compilations, remixes et covers rock : aperçus de paroles licenciées pour les covers."
+        }
+      ]
+    },
+    {
+      "id": "mymemory",
+      "nom": "MyMemory",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Traduction FR ↔ EN (et 100+ paires), avec alternatives classées par qualité — moteur de l’auto-traduction XchanGe.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/mymemory.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Traduction FR/EN : XchanGe auto-traduit déjà FR/EN en affichant toujours les posts originaux — MyMemory est son moteur de traduction."
+        }
+      ]
+    },
+    {
+      "id": "nager-date",
+      "nom": "Nager.Date",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "business-ultimum",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Jours fériés par pays et année (nom local + anglais, férié national ou régional), prochains fériés, test « aujourd’hui est-il férié ? ».",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/nager-date.js",
+          "siteSpecialiste": "business-ultimum",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Jours fériés = utilitaire de gestion (calendrier d’entreprise, projets, clients) : Business Ultimum."
+        }
+      ]
+    },
+    {
+      "id": "nasa",
+      "nom": "NASA Image and Video Library",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [
+        "xchange",
+        "r3rproduction"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Photos, vidéos et audios de la NASA (espace, missions, histoire) — visuels spectaculaires pour posts et pochettes.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/nasa.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [
+            "xchange",
+            "r3rproduction"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Bunkers OS Zeta : trouver un média NASA documenté et vérifié pour un post ou un visuel."
+        },
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/nasa.js",
+          "siteSpecialiste": "omega-ai",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Image astronomique du jour + explication : contenu de synthèse quotidienne du conducteur OMEGA AI."
+        }
+      ]
+    },
+    {
+      "id": "nombres",
+      "nom": "Numbers API",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Faits trivia, mathématiques, historiques (année) et de date, en une phrase — parfait pour une publication du jour.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/nombres.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Faits amusants sur les nombres et les dates = contenu léger pour les publications organiques diffusées par Relay."
+        }
+      ]
+    },
+    {
+      "id": "nominatim",
+      "nom": "OpenStreetMap Nominatim",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Géocodage (adresse → coordonnées) et géocodage inverse (coordonnées → adresse détaillée), dans le monde entier.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/nominatim.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "OpenStreetMap est nommée dans les outils propres de Bunkers OS Zeta (recherche en ligne)."
+        }
+      ]
+    },
+    {
+      "id": "nostr",
+      "nom": "Nostr (relais publics, WebSocket)",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret-partiel",
+      "bloque": false,
+      "apporte": "À OMEGA AI : veille sur un réseau social sans entreprise au milieu, sans compte, sans clé.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/nostr.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret-partiel",
+          "gratuit": true,
+          "tache": "Recevoir, trier et répondre aux messages de tous les canaux."
+        }
+      ]
+    },
+    {
+      "id": "notion",
+      "nom": "Notion API",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "business-ultimum",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : lire / créer des pages et des bases (docs, suivis, tableaux) pour l'entreprise.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/notion.js",
+          "siteSpecialiste": "business-ultimum",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Suivre clients et projets ; tenir le tableau de bord d'une entreprise cliente."
+        }
+      ]
+    },
+    {
+      "id": "open-library",
+      "nom": "Open Library",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Recherche de livres (titre, auteur, sujet), fiche par ISBN, fiche d’œuvre, couvertures.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/open-library.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Recherche documentaire (livres) : Bunkers OS Zeta, site de recherche en ligne."
+        }
+      ]
+    },
+    {
+      "id": "open-meteo",
+      "nom": "Open-Meteo",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "business-ultimum",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Météo actuelle + 16 jours, géocodage de lieux, codes WMO traduits en français.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/open-meteo.js",
+          "siteSpecialiste": "business-ultimum",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Météo = utilitaire de gestion quotidienne (planification, déplacements, événements) : Business Ultimum."
+        }
+      ]
+    },
+    {
+      "id": "open-notify",
+      "nom": "Open Notify (ISS)",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Position de l’ISS en direct (latitude, longitude) et liste des personnes dans l’espace (ISS + Tiangong).",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/open-notify.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Données spatiales en direct (position ISS, équipage) : recherche et culture scientifique, Bunkers OS Zeta."
+        }
+      ]
+    },
+    {
+      "id": "open-trivia-db",
+      "nom": "Open Trivia DB",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Questions de quiz (24 catégories, 3 difficultés, choix multiples ou vrai/faux), réponses décodées, jetons de session anti-répétition.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/open-trivia-db.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Quiz et culture générale = matière pour les publications organiques que Relay diffuse (Facebook, Instagram, Threads)."
+        }
+      ]
+    },
+    {
+      "id": "openalex",
+      "nom": "OpenAlex",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Recherche de 250M+ travaux scientifiques (titre, auteurs, année, revue, citations, libre accès), fiches par ID/DOI, recherche d’auteurs.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/openalex.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Catalogue de recherche académique : Bunkers OS Zeta, site de recherche en ligne."
+        }
+      ]
+    },
+    {
+      "id": "openverse",
+      "nom": "Openverse",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [
+        "relay",
+        "r3rproduction"
+      ],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Images et audios libres de droits (Jamendo, Freesound, Flickr, NASA...) avec licence et texte d’attribution, prêts à réutiliser.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/openverse.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Diffuse les publications organiques (Facebook, Instagram, Threads) : images et musiques libres de droits pour illustrer chaque publication."
+        },
+        {
+          "dossier": "images-design",
+          "fichier": "clients/openverse.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [
+            "relay",
+            "r3rproduction"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "XchanGe : trouver une image libre (et un audio libre pour une vidéo) pour illustrer un post, avec sa licence et son attribution."
+        }
+      ]
+    },
+    {
+      "id": "peertube",
+      "nom": "PeerTube / SepiaSearch",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Recherche vidéo fédérée libre (PeerTube) : alternative décentralisée à YouTube, sans clé ni quota.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/peertube.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Réseau social : vidéos libres et fédérées à partager dans le fil, sans dépendre de YouTube."
+        }
+      ]
+    },
+    {
+      "id": "pexels",
+      "nom": "Pexels",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [
+        "relay",
+        "r3rproduction"
+      ],
+      "statut": "bloque-nouvelle-cle",
+      "bloque": true,
+      "apporte": "Photos + vidéos libres de droits, même clé — le meilleur rapport photos/vidéos si une clé existe déjà.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/pexels.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [
+            "relay",
+            "r3rproduction"
+          ],
+          "mode": "serveur",
+          "statut": "bloque-nouvelle-cle",
+          "gratuit": true,
+          "tache": "XchanGe : trouver une photo ou une vidéo libre pour illustrer un post (si une clé Pexels existe déjà chez Steve)."
+        }
+      ]
+    },
+    {
+      "id": "picsum",
+      "nom": "Lorem Picsum",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [
+        "relay",
+        "r3rproduction"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Vraies photos de remplacement (aléatoires, par id ou par seed) pour illustrer un post ou une maquette sans chercher.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/picsum.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [
+            "relay",
+            "r3rproduction"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "XchanGe : illustrer vite un post avec une vraie photo quand aucune image libre ciblée n’est nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "piped",
+      "nom": "Piped",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "elpadredelacornus",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Recherche et métadonnées YouTube SANS clé Google et SANS quota de 10 000 unités/jour (via extraction NewPipe).",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/piped.js",
+          "siteSpecialiste": "elpadredelacornus",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Doit retrouver 16 titres manquants (4 repérés sur YouTube) : recherche YouTube sans quota Google pour les retrouver."
+        }
+      ]
+    },
+    {
+      "id": "pixabay",
+      "nom": "Pixabay",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [
+        "relay",
+        "r3rproduction"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Photos, illustrations, vecteurs + vidéos libres, une seule clé — le couteau suisse images/vidéos pour posts et pochettes.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/pixabay.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [
+            "relay",
+            "r3rproduction"
+          ],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "XchanGe : trouver une photo ou une vidéo libre pour illustrer un post (le plus généreux en quota : 100/min)."
+        }
+      ]
+    },
+    {
+      "id": "placehold",
+      "nom": "Placehold.co",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "famesoftware",
+      "sitesSecondaires": [
+        "thefamecorporation"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Images de remplacement unies (couleur + texte) pour les maquettes et les fiches en attente de vrais visuels.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/placehold.js",
+          "siteSpecialiste": "famesoftware",
+          "sitesSecondaires": [
+            "thefamecorporation"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Fame Software : remplir les emplacements d’images des fiches des 6 applications en attendant les visuels définitifs."
+        }
+      ]
+    },
+    {
+      "id": "pollinations",
+      "nom": "Pollinations (Classic API)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [
+        "stevefame",
+        "famestyle",
+        "chikas",
+        "elpadredelacornus",
+        "kingcognacbear",
+        "ftn",
+        "xchange"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Génération d’images par IA sans compte ni clé : pochettes, visuels, illustrations de posts.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/pollinations.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [
+            "stevefame",
+            "famestyle",
+            "chikas",
+            "elpadredelacornus",
+            "kingcognacbear",
+            "ftn",
+            "xchange"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "R3R Production : générer les pochettes et visuels des 6 artistes (et de Steve Fame) quand aucune photo libre ne convient."
+        }
+      ]
+    },
+    {
+      "id": "publication-organique",
+      "nom": "Publication organique (via Muse)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : préparer des publications organiques valides (Facebook, Instagram, Threads) sans recréer d'app Meta.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/publication-organique.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Diffuser les publications organiques (Facebook, Instagram, Threads)."
+        }
+      ]
+    },
+    {
+      "id": "radiobrowser",
+      "nom": "Radio Browser",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Annuaire mondial de radios internet avec flux directs jouables dans <audio> : une radio intégrée sans clé.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/radiobrowser.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Diffuse les publications organiques : stations et flux audio à relayer/partager dans les publications."
+        }
+      ]
+    },
+    {
+      "id": "reddit",
+      "nom": "Reddit Data API (OAuth UNIQUEMENT)",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [],
+      "statut": "pret-oauth",
+      "bloque": false,
+      "apporte": "À OMEGA AI : veille sur les communautés Reddit (musique, marketing, tech) — une fois l'OAuth en place.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/reddit.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret-oauth",
+          "gratuit": true,
+          "tache": "Classer le fil par badge."
+        }
+      ]
+    },
+    {
+      "id": "rest-countries",
+      "nom": "REST Countries",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Fiches pays (noms, capitales, population, superficie, langues, monnaies, drapeaux), listes par région, 250 pays en un appel.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/rest-countries.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Données pays (capitales, monnaies, langues) : recherche de référence, Bunkers OS Zeta."
+        }
+      ]
+    },
+    {
+      "id": "rss",
+      "nom": "RSS / Atom générique",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : veille sur n'importe quel blog / média / communiqué, sans compte. Alimente les brouillons et les annonces.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/rss.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Recherche en ligne sécurisée ; vérifier une source avant publication ou reprise."
+        }
+      ]
+    },
+    {
+      "id": "slack",
+      "nom": "Slack (incoming webhook)",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : envoyer alertes et résumés dans un canal Slack, sans bot à héberger.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/slack.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Recevoir, trier et répondre aux messages de tous les canaux."
+        }
+      ]
+    },
+    {
+      "id": "smk",
+      "nom": "SMK (National Gallery of Denmark)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [
+        "thefamecorporation",
+        "stevefame"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Œuvres de la galerie nationale du Danemark (souvent domaine public) + images IIIF — visuels artistiques pour pochettes et design.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/smk.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [
+            "thefamecorporation",
+            "stevefame"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "R3R Production : visuels d’art classiques libres pour les pochettes et l’identité visuelle du label."
+        }
+      ]
+    },
+    {
+      "id": "spaceflight-news",
+      "nom": "Spaceflight News",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Derniers articles, blogues et rapports spatiaux (NASA, ESA, SpaceX…), recherche plein texte, pagination.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/spaceflight-news.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Actualités spatiales à vérifier avant reprise : Bunkers OS Zeta, site de recherche et de vérification."
+        }
+      ]
+    },
+    {
+      "id": "spotify",
+      "nom": "Spotify Web API",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "stevefame",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Catalogue Spotify (100 M+ titres) : recherche, métadonnées publiques, extraits 30 s — la référence d’écoute du label.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/spotify.js",
+          "siteSpecialiste": "stevefame",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Tient la discographie (13 albums, 504 chansons) et le Top 25 : Spotify est la source de ses chiffres d’écoute et de ses extraits."
+        }
+      ]
+    },
+    {
+      "id": "stackexchange",
+      "nom": "Stack Exchange (Stack Overflow)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : réponses techniques vérifiées (code, erreurs, outils) pour aider au développement des 16 sites.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/stackexchange.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Recherche en ligne sécurisée."
+        }
+      ]
+    },
+    {
+      "id": "sunrise-sunset",
+      "nom": "Sunrise-Sunset",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "business-ultimum",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Lever/coucher du soleil, midi solaire, durée du jour, crépuscules (civil, nautique, astronomique) pour des coordonnées et une date.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/sunrise-sunset.js",
+          "siteSpecialiste": "business-ultimum",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Lever/coucher du soleil = utilitaire de planification (événements, tournages, sorties) : Business Ultimum."
+        }
+      ]
+    },
+    {
+      "id": "telegram",
+      "nom": "Telegram Bot API",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : envoyer des alertes et répondre aux utilisateurs Telegram ; lire les messages reçus (getUpdates). Canal déjà listé dans les outils propres de Relay.",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/telegram.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Recevoir, trier et répondre aux messages de tous les canaux."
+        }
+      ]
+    },
+    {
+      "id": "theaudiodb",
+      "nom": "TheAudioDB",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "stevefame",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Bios d’artistes, pochettes, fanart, bannières, logos, discographies, clips : l’enrichissement visuel des fiches artistes.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/theaudiodb.js",
+          "siteSpecialiste": "stevefame",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Tient la discographie (13 albums, 504 chansons) : bios, pochettes et fanart pour enrichir chaque fiche."
+        }
+      ]
+    },
+    {
+      "id": "thecolorapi",
+      "nom": "The Color API",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "famesoftware",
+      "sitesSecondaires": [
+        "thefamecorporation",
+        "r3rproduction"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Noms de couleurs, conversions (hex/RGB/HSL/CMYK…) et palettes harmonieuses pour le design des sites et des pochettes.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/thecolorapi.js",
+          "siteSpecialiste": "famesoftware",
+          "sitesSecondaires": [
+            "thefamecorporation",
+            "r3rproduction"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Fame Software : construire les palettes et les thèmes de couleur des 6 applications et des vitrines."
+        }
+      ]
+    },
+    {
+      "id": "themealdb",
+      "nom": "TheMealDB",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Recettes complètes (ingrédients mesurés, instructions, photo, vidéo), recherche, hasard, filtres par catégorie/cuisine/ingrédient.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/themealdb.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Recettes = contenu de vie quotidienne pour les publications organiques diffusées par Relay."
+        }
+      ]
+    },
+    {
+      "id": "todoist",
+      "nom": "Todoist API v1",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "business-ultimum",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : gérer les tâches de Steve et de l'équipe (créer, lister, fermer).",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/todoist.js",
+          "siteSpecialiste": "business-ultimum",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Suivre clients et projets."
+        }
+      ]
+    },
+    {
+      "id": "trello",
+      "nom": "Trello REST API",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "business-ultimum",
+      "sitesSecondaires": [],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "À OMEGA AI : lire / créer des cartes sur les tableaux de suivi (sorties, tâches, publications).",
+      "implementations": [
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/trello.js",
+          "siteSpecialiste": "business-ultimum",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Suivre clients et projets."
+        }
+      ]
+    },
+    {
+      "id": "tvmaze",
+      "nom": "TVMaze",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "relay",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Recherche de séries, fiches (genres, statut, note, image), épisodes, grille de diffusion par pays et date.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/tvmaze.js",
+          "siteSpecialiste": "relay",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Séries TV = matière culturelle pour les publications organiques diffusées par Relay."
+        }
+      ]
+    },
+    {
+      "id": "ui-avatars",
+      "nom": "UI Avatars",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "xchange",
+      "sitesSecondaires": [
+        "wb1",
+        "business-ultimum"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Avatars avec initiales pour les profils sans photo (comptes XchanGe, auteurs de posts).",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/ui-avatars.js",
+          "siteSpecialiste": "xchange",
+          "sitesSecondaires": [
+            "wb1",
+            "business-ultimum"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "XchanGe : photo de profil par défaut (initiales) pour chaque compte sans photo."
+        }
+      ]
+    },
+    {
+      "id": "unsplash",
+      "nom": "Unsplash",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "r3rproduction",
+      "sitesSecondaires": [
+        "stevefame",
+        "xchange"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Photos éditoriales haute qualité — les plus belles photos pour pochettes et visuels.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/unsplash.js",
+          "siteSpecialiste": "r3rproduction",
+          "sitesSecondaires": [
+            "stevefame",
+            "xchange"
+          ],
+          "mode": "serveur",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "R3R Production : trouver la plus belle photo possible pour une pochette ou un visuel du label."
+        }
+      ]
+    },
+    {
+      "id": "vam",
+      "nom": "V&A (Victoria and Albert Museum)",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "thefamecorporation",
+      "sitesSecondaires": [
+        "r3rproduction"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Objets de musée (1,4 M+) + images IIIF — visuels pour la vitrine du groupe.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/vam.js",
+          "siteSpecialiste": "thefamecorporation",
+          "sitesSecondaires": [
+            "r3rproduction"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "The Fame Corporation : illustrer la vitrine du groupe (usage non commercial) avec des objets de musée."
+        }
+      ]
+    },
+    {
+      "id": "wayback",
+      "nom": "Wayback Machine",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Capture archivée la plus proche d’une URL et d’une date ; liste complète des captures (CDX) pour vérifier un lien mort ou une ancienne version.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/wayback.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Archive.org est nommée dans les outils propres de Bunkers OS Zeta (vérification des sources, liens morts)."
+        }
+      ]
+    },
+    {
+      "id": "wikimedia-commons",
+      "nom": "Wikimedia Commons",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [
+        "r3rproduction",
+        "xchange"
+      ],
+      "statut": "pret",
+      "bloque": false,
+      "apporte": "Images, vidéos et audios libres (Wikipédia) avec licence et auteur par fichier — visuels documentaires, clips d’archive.",
+      "implementations": [
+        {
+          "dossier": "images-design",
+          "fichier": "clients/wikimedia-commons.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [
+            "r3rproduction",
+            "xchange"
+          ],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Bunkers OS Zeta : vérifier une source et trouver un média libre documenté avant publication ou reprise."
+        }
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "nom": "Wikipédia + Wikidata SPARQL",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "bunkers-os-zeta",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Résumés d’articles FR/EN, recherche plein texte, article au hasard, requêtes SPARQL structurées (faits, dates, entités Q...). Déjà utilisé comme moteur par OMEGA AI — ce client est le connecteur propre, sans refaire le travail existant.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/wikipedia.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Wikipédia est nommée dans les outils propres de Bunkers OS Zeta (recherche en ligne, vérification des sources)."
+        },
+        {
+          "dossier": "social-productivite",
+          "fichier": "clients/wikipedia.js",
+          "siteSpecialiste": "bunkers-os-zeta",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret",
+          "gratuit": true,
+          "tache": "Recherche en ligne sécurisée ; vérifier une source avant publication ou reprise."
+        }
+      ]
+    },
+    {
+      "id": "worldtimeapi",
+      "nom": "WorldTimeAPI",
+      "mode": "local",
+      "gratuit": true,
+      "siteSpecialiste": "business-ultimum",
+      "sitesSecondaires": [],
+      "statut": "pret-local",
+      "bloque": false,
+      "apporte": "Heure actuelle par fuseau (décalage UTC, heure d’été, semaine, jour de l’année), liste des fuseaux, heure selon l’IP.",
+      "implementations": [
+        {
+          "dossier": "savoir-utilitaires",
+          "fichier": "clients/worldtimeapi.js",
+          "siteSpecialiste": "business-ultimum",
+          "sitesSecondaires": [],
+          "mode": "local",
+          "statut": "pret-local",
+          "gratuit": true,
+          "tache": "Heure mondiale et fuseaux = utilitaire de gestion (planification, clients internationaux) : Business Ultimum."
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "nom": "YouTube Data API v3",
+      "mode": "serveur",
+      "gratuit": true,
+      "siteSpecialiste": "ftn",
+      "sitesSecondaires": [],
+      "statut": "actif",
+      "bloque": false,
+      "apporte": "Recherche vidéo, détails, chaînes, playlists, statistiques officielles YouTube : la source de référence pour les chiffres vidéo.",
+      "implementations": [
+        {
+          "dossier": "musique-video",
+          "fichier": "clients/youtube.js",
+          "siteSpecialiste": "ftn",
+          "sitesSecondaires": [],
+          "mode": "serveur",
+          "statut": "actif",
+          "gratuit": true,
+          "tache": "Sa tâche propre : tenir les chiffres YouTube (@officialftn) — l’API officielle est la source de ces chiffres."
+        }
+      ]
+    }
+  ]
+}

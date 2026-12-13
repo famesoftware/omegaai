@@ -1,0 +1,483 @@
+{
+ "autogestion": {
+  "apps": [
+   {
+    "done_by_itself": [
+     "Vérifier ses connecteurs et l'état du serveur à l'ouverture (GET /api/apps/status + /api/health)",
+     "Envoyer une question à OMEGA — essai ALPHA sans compte (POST /api/omega/ask)",
+     "Sauvegarder / effacer les notes localement",
+     "Afficher les capacités OMEGA en direct (GET /api/omega/capabilities)",
+     "Authentifier : email + mot de passe + double PIN 2x4 chiffres + empreinte WebAuthn"
+    ],
+    "missing": [
+     "Rendre compte à OMEGA (aucun POST de rapport ; le canal n'existe pas côté serveur)",
+     "Se vérifier en continu (vérification seulement quand la page est ouverte)",
+     "Se corriger elle-même",
+     "Se mettre à jour elle-même (via evolution/propose + feu vert Steve)",
+     "Synchroniser ses données côté serveur (notes locales seulement)"
+    ],
+    "name": "Relay",
+    "report_frequency": "toutes les heures quand la page est ouverte ; 1 fois/jour via cron serveur quand il existera",
+    "score": "5/10",
+    "slug": "relay"
+   },
+   {
+    "done_by_itself": [
+     "Boucle auto-trade autonome : tick toutes les 15 min sans humain (cron */15, ndaxAutoTickCycle, NDAX_AUTO_LOOP_ACTIVE=true)",
+     "Décider seule acheter / vendre / attendre (critères V8 : TP +3 % / SL -1 % / 72 h, données natives NDAX)",
+     "Gérer seule son profil de risque (mode ultime : descente rapide vers Prudent, remontée lente 2 cycles)",
+     "Se protéger seule : kill switch armé par défaut, taille d'ordre 20 % du capital",
+     "Tenir seule son journal : décisions + ledger + P&L par compte (/api/ndax/decisions, /api/ndax/ledger)",
+     "Rafraîchir seule ses cours (tickers en parallèle + cache 30 s) et afficher le solde NDAX",
+     "Simuler des trades localement (argent fictif, navigateur seulement — jamais du trading réel)"
+    ],
+    "missing": [
+     "Placer un ordre réel — AUCUN ordre réel placé à ce jour ; ordre test 5 $ non placé (exige session Steve + élévation double PIN, B6)",
+     "Rendre compte à OMEGA (écrit en D1, n'envoie rien ; OMEGA peut seulement lire /api/ndax/decisions par poll)",
+     "S'auto-corriger (échec de tick = enregistré, attente du cycle suivant)",
+     "Se mettre à jour elle-même",
+     "Décision B10 ouverte (Steve)",
+     "Cohérence d'affichage : kill switch en 3 formulations contradictoires en live ; 4 scripts synchrones"
+    ],
+    "name": "MarketPulse",
+    "report_frequency": "chaque tick (15 min) + immédiat si ordre placé / erreur NDAX",
+    "score": "7/13",
+    "slug": "marketpulse"
+   },
+   {
+    "done_by_itself": [
+     "Calculer seule devis, mensuels, répartition R3R, analyse Fame Software",
+     "Synchroniser seule clients / projets / factures / abonnements (/api/bu/*, /api/subscriptions)",
+     "Vérifier seule le connecteur PayPal",
+     "Poser seule une question à OMEGA (POST /api/omega/ask)",
+     "Afficher seule son état de synchronisation"
+    ],
+    "missing": [
+     "Analyser les abonnements Fame Software chaque mois, seule (aucun déclenchement mensuel serveur)",
+     "Calculer les paiements R3R Production (montants 72,80 € / 29,24 € saisis manuellement par Steve)",
+     "Rendre compte à OMEGA (aucun rapport mensuel envoyé)",
+     "S'auto-corriger (incohérence « v4 » vs « Version 5 » non corrigée)",
+     "Finaliser son admin (PIN admin partiel — migration admin email + mot de passe en attente)",
+     "Se mettre à jour elle-même"
+    ],
+    "name": "Business Ultimum",
+    "report_frequency": "1 fois/jour + rapport mensuel automatique quand le déclenchement existera",
+    "score": "5/11",
+    "slug": "business-ultimum"
+   },
+   {
+    "done_by_itself": [
+     "Naviguer seule : onglets, historique, rechargement, navigation privée",
+     "Analyser seule une URL (risque, contenu)",
+     "Vérifier seule ses connecteurs et les capacités serveur",
+     "Récupérer seule les cours et les garder en cache local",
+     "Ouvrir seule les 16 onglets navigateurs côté boîte OMEGA (onglets réels, paliers 15 à 150, auto-switch)",
+     "Poser seule une question à OMEGA"
+    ],
+    "missing": [
+     "Être pilotée par le serveur — pont POST /api/omega/browser/tasks + /slots INEXISTANT (phase 2)",
+     "Rendre compte à OMEGA (browsers.open = 0 dans /api/omega/load, phase 2)",
+     "Gérer seule ses sessions côté serveur (fermeture inactifs, slots flottants 17 à 150)",
+     "S'auto-corriger / se mettre à jour"
+    ],
+    "name": "Bunkers OS Zeta",
+    "report_frequency": "toutes les heures quand la page est ouverte",
+    "score": "6/10",
+    "slug": "bunkers-os-zeta"
+   },
+   {
+    "done_by_itself": [
+     "Ouvrir et afficher seule le dossier client via le serveur (GET /api/wb1/accounts)",
+     "Afficher seule le solde réel PayPal (2,30 $ CA) et le dépôt en attente (72,80 €)",
+     "Calculer et afficher seule les intérêts via les frais d'abonnements",
+     "Masquer seule le jeton par défaut + double PIN + empreinte",
+     "Surveiller seule la santé du serveur (primaire + secours)"
+    ],
+    "missing": [
+     "Confirmer seule un dépôt en live (circuit prouvé EN LOCAL seulement ; dépôt 72,80 € toujours en attente)",
+     "Redistribution quotidienne — NON active",
+     "Auto-invest réel — section affichée, mécanisme non prouvé actif",
+     "Rendre compte à OMEGA",
+     "S'auto-vérifier (synchro solde PayPal seulement à l'ouverture de la page)",
+     "Se mettre à jour / s'auto-corriger"
+    ],
+    "name": "WB1",
+    "note": "WB1 n'est pas une banque agréée, ne détient aucun fonds.",
+    "report_frequency": "toutes les heures quand la page est ouverte + immédiat si dépôt reçu",
+    "score": "5/11",
+    "slug": "wb1"
+   },
+   {
+    "done_by_itself": [
+     "Cycle maître toutes les 60 s : vérifier les 16 sites + charge + fichiers, décider, enregistrer",
+     "Mesurer elle-même l'achalandage et fixer elle-même la limite (trafficLimit, recalculé chaque cycle)",
+     "Auto-switch entre les tranches de 15 (une tranche par cycle)",
+     "Se protéger : marge 15-20 % normale, point dur 10 % = ralentissement obligatoire",
+     "Compteur de charge en direct (GET /api/omega/load)",
+     "Multi-tâches combiné (découpage + exécution parallèle)",
+     "Connaissance parfaite + vérification contre le réel (verifyAgainstKnowledge)",
+     "Recevoir et stocker les fichiers du créateur (dépôt par morceaux R2, créateur seul)",
+     "Enregistrer les commandes de modification en staging (omega_tasks, cycle d'évolution, brouillons seulement)",
+     "Lire GitHub quand configuré (GET /api/omega/github/read — répond 503 aujourd'hui, GITHUB_READ_TOKEN non posé)",
+     "Répondre honnêtement quand elle ne sait pas (règle du manque, jamais inventé)",
+     "S'adresser à Steve uniquement comme « MAÎTRE FAME »"
+    ],
+    "missing": [
+     "Modifier elle-même son propre code (phase 2 : commande enregistrée seulement)",
+     "Banc de tests 6 IA branché à la boîte",
+     "Recevoir les comptes-rendus des applis — AUCUNE route d'envoi n'existe (GET /api/omega/tasks lecture seule Steve)",
+     "Lire GitHub directement — PAT « OMEGA-AI-lecture » à créer par Steve + secret GITHUB_READ_TOKEN à poser",
+     "Mesurer visites et écoutes (beacon inactif ; /api/listens/total 404 en live)",
+     "Appliquer une évolution validée sans feu vert (par conception : jamais automatique)",
+     "Vérifier en exécutant, pas seulement en listant (test 21:17 EST : liste sans exécution)"
+    ],
+    "name": "OMEGA AI",
+    "report_frequency": "chaque cycle maître (60 s), en local ; envoi serveur quand le canal existera",
+    "role": "Superviseur — contrôle et valide, n'exécute pas à la place des applis",
+    "score": "12/19",
+    "slug": "omega-ai"
+   }
+  ],
+  "generated_at": "2026-12-05T22:46:00-05:00",
+  "golden_rule": "AUCUNE mise en ligne sans feu vert explicite de Steve pour CETTE poussée-là — même en auto-gestion complète, même si OMEGA a tout vérifié et que les 6 IA ont validé. Le maître propose et enregistre, il n'applique jamais en ligne.",
+  "note": "FICHIER SÉPARÉ — tranche 6, restructuration écosystème Fame (auto-gestion supervisée). Ne pas écraser omega-knowledge.json : un autre coordinateur y travaille. À fusionner dans omega-knowledge.json sous la clé « autogestion » par le coordinateur qui en a la charge, puis poussée OMEGA AI uniquement avec le feu vert explicite de MAÎTRE FAME pour cette poussée. Tout ici est vérifié dans le code staging + serveur v1.3.39 ; les propositions sont marquées « proposed ».",
+  "overall_score": {
+   "bunkers-os-zeta": "6/10",
+   "business-ultimum": "5/11",
+   "marketpulse": "7/13",
+   "omega-ai": "12/19",
+   "reading": "La moitié du chemin est faite. Manquent partout : le compte-rendu (canal inexistant), l'auto-correction, et l'auto-mise à jour.",
+   "relay": "5/10",
+   "total_apps": "40/74 (54 %)",
+   "wb1": "5/11"
+  },
+  "portals": [
+   {
+    "done_by_itself": [
+     "Versions + prix des 7 applis (data-live 13/13)",
+     "Badge OMEGA en direct (omega-live.js : /api/health + /api/omega/capabilities, secours backup, timeout 8 s)",
+     "Vérification HEAD des liens sortants"
+    ],
+    "missing": [
+     "Compte-rendu à OMEGA",
+     "Auto-mise à jour versions/prix",
+     "Beacon sans jeton"
+    ],
+    "slug": "famesoftware"
+   },
+   {
+    "done_by_itself": [
+     "Badge OMEGA + vérification liens (omega-live.js)",
+     "Plan de développement + PDF en ligne"
+    ],
+    "missing": [
+     "Racine thefamecorporation.github.io/ → 404 (dépôt racine à créer par Steve)",
+     "QR Instagram staging seulement (404 live)",
+     "Compte-rendu à OMEGA"
+    ],
+    "slug": "thefamecorporation"
+   },
+   {
+    "done_by_itself": [
+     "Section Téléchargement MP3 (6 artistes, code promo 7779steva)",
+     "Boutons Écouter avant Télécharger (lecteur 45 tours)"
+    ],
+    "missing": [
+     "Compteur label 7 883 000 absent du HTML — affichage à confirmer",
+     "Compte-rendu à OMEGA",
+     "Synchro distributeur"
+    ],
+    "slug": "r3rproduction"
+   },
+   {
+    "done_by_itself": [
+     "Lecteur 45 tours auto-géré : lecture automatique, totale, aléatoire, sans répétition avant fin de cycle (Fisher-Yates)",
+     "113 cartes discographie ; 667 titres / 442 jouables"
+    ],
+    "missing": [
+     "Compteurs / Top 25 / Booking / Stronger / remaster = staging seulement, non poussés",
+     "/api/listens/total, /api/listens/play, /api/promo/validate 404 en live",
+     "2 lignes périmées",
+     "Compte-rendu à OMEGA"
+    ],
+    "slug": "stevefame"
+   },
+   {
+    "done_by_itself": [
+     "Contenu prêt en staging : EP FUSION PURE 5 titres, 5/5 MP3 vérifiés 200"
+    ],
+    "missing": [
+     "Dépôt GitHub inexistant (404) — rien en ligne ; création 403"
+    ],
+    "slug": "chikas"
+   },
+   {
+    "done_by_itself": [
+     "Contenu prêt en staging : Zone du Gourou 20 titres, 20/20 MP3 vérifiés"
+    ],
+    "missing": [
+     "Dépôt inexistant (404)",
+     "URL finale à confirmer (elpadredelacornus, sans tirets)"
+    ],
+    "slug": "elpadredelacornus"
+   },
+   {
+    "done_by_itself": [
+     "Contenu prêt en staging : 2 singles FR, 2 vidéos, 2 MP3"
+    ],
+    "missing": [
+     "Dépôt inexistant (404)",
+     "Manifeste périmé à re-vérifier"
+    ],
+    "slug": "kingcognacbear"
+   },
+   {
+    "done_by_itself": [
+     "Contenu prêt en staging : 28 chansons, compilations Pt.1–Pt.3 (24 chansons), buzz Brésil 6,07 M UGC / 30 j"
+    ],
+    "missing": [
+     "Dépôt inexistant (404)",
+     "Conflit LOT 5 « NE PAS POUSSER » non confirmé résolu",
+     "2 titres hors compilations à trancher"
+    ],
+    "slug": "famestyle"
+   },
+   {
+    "done_by_itself": [
+     "Contenu prêt en staging : formation complète 5 membres, 5 photos, 3 albums"
+    ],
+    "missing": [
+     "Dépôt inexistant (404)",
+     "README-STAGING.md interne à exclure de la poussée",
+     "Total 40 vs 41 titres à trancher"
+    ],
+    "slug": "ftn"
+   }
+  ],
+  "principle": "Chaque application accomplit ELLE-MÊME toutes ses tâches (mises à jour, vérifications, données, corrections), sous supervision d'OMEGA qui contrôle et valide. OMEGA contrôle et valide, l'appli exécute. (Steve, 2026-12-05 22:36 EST.)",
+  "reporting_protocol": {
+   "body": {
+    "app": "slug (relay | marketpulse | business-ultimum | omega-ai | bunkers-os-zeta | wb1 | famesoftware | thefamecorporation | r3rproduction | stevefame | chikas | elpadredelacornus | kingcognacbear | famestyle | ftn)",
+    "at": "horodatage réel de la mesure (ISO 8601, -05:00)",
+    "checks": [
+     {
+      "detail": "texte factuel",
+      "name": "nom de la vérification faite PAR L'APPLI",
+      "ok": true
+     }
+    ],
+    "metrics": "nombres RÉELS SEULEMENT, jamais estimés",
+    "needs": [
+     "ce que l'appli ne peut pas faire seule"
+    ],
+    "next_action": "prochaine action prévue ou « aucune »",
+    "status": "ok | degraded | down | unknown",
+    "version": "version de l'appli"
+   },
+   "route": "POST /api/omega/app-report (créateur/owner seul, session + double PIN)",
+   "rules": [
+    "Réel seulement : chiffre non mesuré = champ absent + status unknown, jamais 0 inventé ni estimation",
+    "L'appli dit ce qu'elle a fait, ce qu'elle n'a pas pu faire, et ce qu'elle attend (needs)",
+    "Aucun secret dans un rapport : jamais clé, PIN, mot de passe, jeton",
+    "Horodatage réel : at = heure de la mesure, pas heure de l'envoi",
+    "OMEGA accuse réception : rapport sans accusé = renvoyé au cycle suivant, jamais de silence"
+   ],
+   "status": "proposed — phase 2, la route n'existe PAS dans v1.3.39",
+   "until_channel_exists": "OMEGA LIT ce qui existe (apps/status, HEAD portails, omega/load, ndax/decisions, evolution/log, uploads) ; ce qui n'est pas lisible est affiché « non mesurable », jamais inventé."
+  },
+  "steve_decisions_required": [
+   "D1 — Créer POST /api/omega/app-report (serveur v1.3.40+, feu vert séparé pour le déploiement) ?",
+   "D2 — Ordre test MarketPulse 5 $ : Steve le place lui-même (session + 2 PIN) ?",
+   "D3 — B10 (MarketPulse) : trancher ?",
+   "D4 — PAT GitHub « OMEGA-AI-lecture » + secret GITHUB_READ_TOKEN (formulaire sécurisé, jamais en chat) ?",
+   "D5 — Créer les 5 dépôts artistes + le dépôt racine thefamecorporation.github.io ?",
+   "D6 — Pont navigateur serveur (POST /api/omega/browser/tasks + /slots), phase 2 ?",
+   "D7 — Banc de tests 6 IA branché à la boîte OMEGA ?",
+   "D8 — Rapport mensuel BU automatique (analyse Fame Software + paiements R3R) ?",
+   "D9 — Jeton Web Analytics (__CF_BEACON_TOKEN__) : déployer le vrai ou retirer le beacon ?",
+   "D10 — Fusionner ce fichier dans omega-knowledge.json (clé autogestion) + poussée OMEGA AI (feu vert explicite pour CETTE poussée) ?"
+  ],
+  "supervision": {
+   "cycle_seconds": 60,
+   "intervene_vs_let_manage": {
+    "app_alone": [
+     "tâche normale réussie",
+     "tâche échouée 1 fois (réessaie au cycle suivant)"
+    ],
+    "omega_proposes": [
+     "modification de code → staging → tests 6 IA → feu vert Steve → application"
+    ],
+    "omega_reports": [
+     "tâche échouée 3 fois de suite (carte d'incident, l'appli continue d'essayer)"
+    ],
+    "omega_slows_down": [
+     "charge tendue / saturée",
+     "point dur 10 % atteint (imposé)"
+    ],
+    "omega_states_honestly": [
+     "secret manquant (jamais demandé en chat)",
+     "contenu manquant (section vide / « Bientôt disponible »)"
+    ],
+    "steve_validates": [
+     "argent réel (ordre, dépôt, paiement) — session + double PIN"
+    ]
+   },
+   "sources": {
+    "apps_status": "GET /api/apps/status (7 applis, cache 60 s)",
+    "evolution": "GET /api/omega/evolution/log",
+    "health": "GET /api/health (version, bindings D1/KV/R2/AI/PayPal)",
+    "load": "GET /api/omega/load (tâches, évals, file, navigateurs)",
+    "ndax": "GET /api/ndax/decisions + /api/ndax/ledger + /api/ndax/status (poll, MarketPulse)",
+    "not_measurable": [
+     "visites (beacon inactif)",
+     "écoutes (/api/listens/total 404)",
+     "requêtes/jour",
+     "neurons/jour",
+     "usage R2"
+    ],
+    "portals_head": "HEAD des 9 portails par la boîte",
+    "uploads": "GET /api/omega/uploads (créateur)"
+   },
+   "thresholds": {
+    "hard_point_10pct": "charge 90 % (marge restante 10 %) = RALENTISSEMENT OBLIGATOIRE : fermer navigateurs supplémentaires, redescente immédiate palier 15 — jamais franchi",
+    "latency_tier_15": "latence moyenne > 3000 ms",
+    "latency_tier_30": "latence moyenne 1500-3000 ms",
+    "latency_tier_demand": "latence moyenne < 1500 ms → palier par demande, max 150",
+    "load_ok": "évals < 15/j, < 5 tâches en cours, file < 10",
+    "load_sature": "évals >= 20/j, ou >= 10 tâches en cours, ou file pleine → file d'attente + message honnête, navigateurs max 15",
+    "load_tendu": "évals >= 15/j, ou >= 5 tâches en cours, ou >= 10 en file → ralentir (500 ms entre morceaux, navigateurs max 60, priorité créateur)",
+    "margin_normal": "charge <= 80-85 % (marge 15-20 % réservée aux clients)",
+    "repeated_failure": "même vérification en échec 3 cycles de suite (3 min) → carte d'incident pour Steve",
+    "site_down": "appli 200 → non-200, ou portail 200 → autre que 200/404-attendu → décision maître « incident »",
+    "sites_online_lt_10": "sites en ligne < 10/16 → palier 30",
+    "sites_online_lt_16": "sites en ligne < 16/16 → palier 60",
+    "tick_missed": "MarketPulse : aucun tick à la borne :00/:15/:30/:45 UTC → signalé, OMEGA ne place pas d'ordre à la place"
+   }
+  },
+  "version": "1",
+  "measured": {
+   "at": "2026-12-05T22:46:00-05:00",
+   "method": "curl, une passe par URL (page complète / endpoint), pas une moyenne journalière",
+   "pages_ms": {
+    "relay": 1175,
+    "marketpulse": 1070,
+    "business-ultimum": 971,
+    "omega-ai": 730,
+    "bunkers-os-zeta": 790,
+    "wb1": 1082,
+    "famesoftware": 880,
+    "thefamecorporation": 897,
+    "r3rproduction": 722,
+    "stevefame": 1195,
+    "chikas": 703,
+    "elpadredelacornus": 778,
+    "kingcognacbear": 672,
+    "famestyle": 571,
+    "ftn": 671
+   },
+   "pages_avg_ms_online_10": 951,
+   "pages_avg_ms_all_15": 861,
+   "pages_avg_ms_previous_2143": 1140,
+   "server_ms": {
+    "/api/health": 748,
+    "/api/apps/status": 1227,
+    "/api/omega/load": 902,
+    "/api/omega/capabilities": 795,
+    "/api/quotes": 1933,
+    "POST /api/omega/ask": 1588
+   },
+   "apps_status_response_ms": {
+    "omega-ai": 90,
+    "relay": 90,
+    "marketpulse": 111,
+    "business-ultimum": 86,
+    "bunkers-os-zeta": 88,
+    "wb1": 90
+   },
+   "ask_history_ms": [
+    4090,
+    7700,
+    1588
+   ],
+   "slowest_endpoint": "/api/quotes 1933 ms (fetch amont)",
+   "health": {
+    "status": "ok",
+    "version": "1.3.39",
+    "bindings": {
+     "d1": true,
+     "kv": true,
+     "ai": true
+    },
+    "paypal_configured": true,
+    "ndax_owner_configured": true
+   },
+   "load": {
+    "level": "ok",
+    "tasks_queued": 0,
+    "tasks_running": 0,
+    "eval_today": 0,
+    "eval_cap": 20,
+    "browsers_open": 0
+   },
+   "ndax_routes": "401 sans session owner (attendu) — état de la boucle auto-trade non vérifiable publiquement",
+   "functional": {
+    "online_10_15": true,
+    "partial": [
+     "marketpulse",
+     "bunkers-os-zeta"
+    ],
+    "offline_artist_portals_5": true
+   },
+   "auto_operation_pct": {
+    "relay": 50,
+    "marketpulse": 54,
+    "business-ultimum": 45,
+    "bunkers-os-zeta": 60,
+    "wb1": 45,
+    "omega-ai": 63,
+    "portals_online_4": 30,
+    "portals_artists_5": 0,
+    "ecosystem_6_apps": 54
+   },
+   "roadmap_to_100": [
+    {
+     "step": 1,
+     "action": "Canal de compte-rendu POST /api/omega/app-report (D1)",
+     "pct_after": 62
+    },
+    {
+     "step": 2,
+     "action": "Dépôts artistes + racine (D5, Steve)",
+     "pct_after": 68
+    },
+    {
+     "step": 3,
+     "action": "Ordre test MarketPulse 5 $ (D2, Steve + PIN)",
+     "pct_after": 72
+    },
+    {
+     "step": 4,
+     "action": "Pont navigateur serveur (D6)",
+     "pct_after": 78
+    },
+    {
+     "step": 5,
+     "action": "PAT GitHub + banc de tests 6 IA (D4, D7)",
+     "pct_after": 85
+    },
+    {
+     "step": 6,
+     "action": "Auto-correction par appli (staging, jamais en ligne sans feu vert)",
+     "pct_after": 93
+    },
+    {
+     "step": 7,
+     "action": "Rapport mensuel BU automatique + confirmation dépôt WB1 en live (D8)",
+     "pct_after": 100
+    }
+   ],
+   "golden_rule_holds_at_100": true,
+   "note": "100 % auto-opérationnel = aucune tâche manuelle dans le fonctionnement courant. La mise en ligne reste une décision humaine (feu vert explicite de Steve pour CETTE poussée), par conception, pour toujours."
+  }
+ }
+}
